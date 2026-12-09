@@ -17,5 +17,8 @@ load from Google Fonts. All illustrations in `img/` are hand-drawn SVG engraving
 | `fixtures.html` | Season 1900–01 fixtures and results |
 | `emporium.html` | Mufflers, rosettes, rattles and other wares with prices, sold at the Club Offices |
 
-The history follows the Club's record. The 1900–01 scores and attendances, the adverts, the
-dinner and the shop prices are invented for the occasion, as the site's footer says.
+The history follows the Club's record. The 1900–01 results, the final First Division table and
+the season's home attendance are real: they come from the RSSSF 1900–01 results grid
+(rsssf.org/engpaul/FLA/1900-01.html), englishfootballleaguetables.co.uk and Wikipedia's
+1900–01 FA Cup page, and all of them agree. The anniversary dinner, the visitors' book, the adverts
+and the Emporium's prices are invented for the occasion, as the site's footer says.

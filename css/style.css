@@ -497,3 +497,7 @@ footer.colophon .modern {
 /* Keep the fixtures ledger legible on narrow screens: scroll sideways rather than squeeze */
 .table-scroll table.ledger { min-width: 720px; }
 .columns h3.col-head { break-after: avoid; break-inside: avoid; }
+
+/* The day of the Queen's funeral: a mourning band across the ledger */
+table.ledger tr.mourning td { border-top: 3px solid var(--ink); border-bottom: 3px solid var(--ink); text-align: center; padding: 6px 8px; }
+table.ledger.standings tr.home td { background: rgba(79,134,184,.16); font-weight: bold; }
