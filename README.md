@@ -5,13 +5,13 @@ arrived by 1900, published for the Club's Silver Jubilee (5 November 1875 – 5 
 and styled after the broadsheet newspapers and advertising bills of the day.
 
 Open `index.html` in a browser. Plain static HTML and CSS, no build step; the period typefaces
-load from Google Fonts. All illustrations in `img/` are hand-drawn SVG engravings.
+load from Google Fonts. The illustrations in `img/` are hand-drawn SVG engravings. The player portraits and the 1884 team photograph in `img/photos/` are public-domain photographs from Wikimedia Commons, cropped and toned sepia; each is credited and linked at the foot of the Famous Players page.
 
 | Page | Contents |
 | --- | --- |
 | `index.html` | Front page: the anniversary leader, roll of honour, latest result, notices, adverts |
 | `annals.html` | Club history and the FA Cup finals of 1882, 1884–86, 1890 and 1891; Lancashire Cup roll |
-| `players.html` | Silhouette portraits of famous Rovers |
+| `players.html` | Famous Rovers: period photographs, with silhouettes for Brown and Lofthouse, of whom no free photograph was found |
 | `grounds.html` | Oozehead, Pleasington, Alexandra Meadows, Leamington Road and Ewood Park |
 | `colours.html` | The blue and white halves, the Maltese cross and the motto |
 | `fixtures.html` | Season 1900–01 fixtures and results |
