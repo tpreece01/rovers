@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" role="img" aria-label="Fashion plate of the Club's colours: a jersey of blue and white halves, white knickerbockers and dark stockings">
+  <defs>
+    <pattern id="az" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1.5H4" stroke="#1e1a15" stroke-width=".9"/></pattern>
+    <pattern id="sable" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1.5H4M1.5 0V4" stroke="#1e1a15" stroke-width=".9"/></pattern>
+    <pattern id="fold" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 1H6" stroke="#1e1a15" stroke-width=".5"/></pattern>
+    <clipPath id="shirt"><path d="M110 40 L140 30 Q160 44 180 30 L210 40 L262 70 L250 120 L222 108 L222 205 L98 205 L98 108 L70 120 L58 70 Z"/></clipPath>
+  </defs>
+  <!-- jersey -->
+  <g clip-path="url(#shirt)">
+    <rect x="40" y="20" width="120" height="200" fill="url(#az)"/>
+    <rect x="40" y="20" width="120" height="200" fill="#4f86b8" opacity=".38"/>
+    <rect x="160" y="20" width="120" height="200" fill="#f4ecd9"/>
+    <path d="M190 120 Q200 160 196 200" stroke="url(#fold)" stroke-width="10" fill="none" opacity=".6"/>
+  </g>
+  <path d="M110 40 L140 30 Q160 44 180 30 L210 40 L262 70 L250 120 L222 108 L222 205 L98 205 L98 108 L70 120 L58 70 Z" fill="none" stroke="#1e1a15" stroke-width="2"/>
+  <path d="M98 108 Q100 90 108 70 M222 108 Q220 90 212 70" fill="none" stroke="#1e1a15" stroke-width="1"/>
+  <!-- collar and lacing -->
+  <path d="M140 30 Q160 44 180 30 L176 42 Q160 54 144 42 Z" fill="#f4ecd9" stroke="#1e1a15" stroke-width="1.4"/>
+  <path d="M160 46 L160 84" stroke="#1e1a15" stroke-width="1.4"/>
+  <path d="M155 52 L165 58 M165 52 L155 58 M155 62 L165 68 M165 62 L155 68 M155 72 L165 78 M165 72 L155 78" stroke="#1e1a15" stroke-width="1"/>
+  <path d="M98 196 H222 M58 70 L70 120 M262 70 L250 120" stroke="#1e1a15" stroke-width="1"/>
+  <path d="M60 78 L254 78" stroke="none"/>
+  <!-- cuffs -->
+  <path d="M60 112 L72 116 M248 116 L260 112" stroke="#1e1a15" stroke-width="3"/>
+  <!-- knickerbockers -->
+  <path d="M104 212 H216 L224 296 L168 300 L160 250 L152 300 L96 296 Z" fill="#f4ecd9" stroke="#1e1a15" stroke-width="2"/>
+  <path d="M104 220 H216" stroke="#1e1a15" stroke-width="1"/>
+  <path d="M112 230 Q118 262 110 290 M206 230 Q202 262 210 290" stroke="url(#fold)" stroke-width="8" fill="none"/>
+  <path d="M98 288 L152 292 M168 292 L222 288" stroke="#1e1a15" stroke-width="2"/>
+  <!-- stockings -->
+  <path d="M100 300 L150 302 L146 380 Q146 396 128 398 L104 398 Q92 396 100 384 Z" fill="url(#sable)" stroke="#1e1a15" stroke-width="2"/>
+  <path d="M170 302 L220 300 L228 384 Q236 396 224 398 L192 398 Q174 396 174 380 Z" fill="url(#sable)" stroke="#1e1a15" stroke-width="2"/>
+  <path d="M100 312 L150 314 M170 314 L220 312" stroke="#f4ecd9" stroke-width="5"/>
+  <path d="M100 312 L150 314 M170 314 L220 312" stroke="#4f86b8" stroke-width="2.5" opacity=".7"/>
+  <!-- labels -->
+  <g font-family="IM Fell English, serif" font-style="italic" font-size="12" fill="#1e1a15">
+    <text x="10" y="150">Azure</text><path d="M44 146 L96 140" stroke="#1e1a15" stroke-width=".6"/>
+    <text x="270" y="150">Argent</text><path d="M268 146 L216 140" stroke="#1e1a15" stroke-width=".6"/>
+    <text x="236" y="262">Knickers,</text><text x="236" y="276">white serge</text>
+    <text x="10" y="352">Stockings,</text><text x="10" y="366">dark worsted</text>
+  </g>
+</svg>

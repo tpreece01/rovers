@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-label="Club jersey of blue and white halves"><defs>
+<pattern id="az" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1.5H4" stroke="#1e1a15" stroke-width=".8"/></pattern>
+<pattern id="hx" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 2H4" stroke="#1e1a15" stroke-width=".7"/></pattern>
+<pattern id="dk" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 1H3M1 0V3" stroke="#1e1a15" stroke-width=".8"/></pattern>
+</defs><g stroke="#1e1a15" stroke-width="1.5" stroke-linejoin="round"><path d="M60 30 L84 22 Q100 32 100 32 V140 H66 V70 L44 80 L32 46 Z" fill="url(#az)"/><path d="M60 30 L84 22 Q100 32 100 32 V140 H66 V70 L44 80 L32 46 Z" fill="#4f86b8" opacity=".35" stroke="none"/><path d="M140 30 L116 22 Q100 32 100 32 V140 H134 V70 L156 80 L168 46 Z" fill="#f4ecd9"/><path d="M84 22 Q100 34 116 22 L112 30 Q100 40 88 30 Z" fill="#f4ecd9"/><path d="M100 36 V60" stroke-width="1.2"/></g></svg>

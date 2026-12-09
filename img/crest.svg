@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="Club device: a Maltese cross within a garter">
+  <defs>
+    <pattern id="az" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1.5H4" stroke="#1e1a15" stroke-width="1.1"/></pattern>
+    <path id="arcTop" d="M30 100 A70 70 0 0 1 170 100"/>
+    <path id="arcBot" d="M38 112 A62 62 0 0 0 162 112"/>
+  </defs>
+  <g fill="none" stroke="#1e1a15">
+    <circle cx="100" cy="100" r="88" stroke-width="3"/>
+    <circle cx="100" cy="100" r="83" stroke-width="1"/>
+    <circle cx="100" cy="100" r="58" stroke-width="1.5"/>
+    <circle cx="100" cy="100" r="54" stroke-width=".8"/>
+  </g>
+  <text font-family="IM Fell English SC, serif" font-size="17" letter-spacing="3" fill="#1e1a15">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">BLACKBURN ROVERS</textPath>
+  </text>
+  <text font-family="IM Fell English SC, serif" font-size="14" letter-spacing="4" fill="#1e1a15">
+    <textPath href="#arcBot" startOffset="50%" text-anchor="middle">· FOOTBALL CLUB ·</textPath>
+  </text>
+  <!-- Maltese cross -->
+  <g transform="translate(100 100)">
+    <g id="arm">
+      <path d="M0 -6 L-20 -44 L0 -34 L20 -44 Z" fill="url(#az)" stroke="#1e1a15" stroke-width="1.6"/>
+      <path d="M0 -6 L-20 -44 L0 -34 L20 -44 Z" fill="#4f86b8" opacity=".35"/>
+    </g>
+    <use href="#arm" transform="rotate(90)"/>
+    <use href="#arm" transform="rotate(180)"/>
+    <use href="#arm" transform="rotate(270)"/>
+    <circle r="4" fill="#efe4cc" stroke="#1e1a15"/>
+  </g>
+  <!-- ribbon -->
+  <g stroke="#1e1a15" stroke-width="1.4">
+    <path d="M14 196 L28 186 L28 206 Z" fill="#d9c8a4"/>
+    <path d="M186 196 L172 186 L172 206 Z" fill="#d9c8a4"/>
+    <path d="M28 184 Q100 172 172 184 L172 208 Q100 196 28 208 Z" fill="#efe4cc"/>
+  </g>
+  <text x="100" y="199" text-anchor="middle" font-family="IM Fell English SC, serif" font-size="13" letter-spacing="1.5" fill="#1e1a15">ARTE ET LABORE</text>
+</svg>

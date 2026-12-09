@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 190" role="img" aria-label="Silhouette portrait">
+<rect width="150" height="190" fill="#efe4cc"/>
+<g fill="#1e1a15"><path d="M0 190 L0 172 Q8 152 40 142 Q52 138 54 130 Q40 118 36 96 Q32 64 52 44 Q72 26 98 32 Q114 38 116 58 Q117 66 118 72 Q124 82 128 90 Q129 94 122 95 Q121 99 123 102 Q120 104 120 108 Q121 113 117 117 Q112 124 102 126 Q98 134 100 140 Q124 148 140 162 Q150 172 150 190 Z"/><path d="M44 58 Q56 22 96 26 Q118 30 120 52 Q128 54 140 56 Q132 62 116 62 Q80 60 44 58 Z"/><path d="M110 99 Q124 96 130 104 Q122 104 112 106 Z"/></g>
+<path d="M60 150 Q74 160 98 158 L104 146 Q80 150 62 142 Z" fill="#efe4cc" opacity=".9"/>
+<path d="M0 190 L0 176 Q20 160 54 156 L60 190 Z" fill="#4f86b8" opacity=".55"/>
+<path d="M104 152 Q130 160 150 178 V190 H96 Z" fill="#efe4cc" opacity=".55"/>
+</svg>

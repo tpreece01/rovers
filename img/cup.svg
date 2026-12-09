@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 300" role="img" aria-label="Engraving of the Football Association Challenge Cup">
+  <defs>
+    <linearGradient id="sh" x1="0" x2="1">
+      <stop offset="0" stop-color="#1e1a15" stop-opacity=".55"/><stop offset=".35" stop-color="#1e1a15" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#1e1a15" stop-opacity=".08"/><stop offset="1" stop-color="#1e1a15" stop-opacity=".5"/>
+    </linearGradient>
+    <pattern id="v" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M1 0V3" stroke="#1e1a15" stroke-width=".7"/></pattern>
+  </defs>
+  <g stroke="#1e1a15" stroke-width="1.6">
+    <!-- figure atop lid -->
+    <path d="M106 18 Q104 10 110 8 Q116 10 114 18 Q118 22 116 34 L104 34 Q102 22 106 18 Z" fill="url(#v)"/>
+    <path d="M98 34 H122 L126 44 H94 Z" fill="#efe4cc"/>
+    <!-- lid -->
+    <path d="M78 58 Q110 36 142 58 Z" fill="url(#sh)"/>
+    <path d="M70 58 H150 V66 H70 Z" fill="#efe4cc"/>
+    <!-- bowl -->
+    <path d="M66 66 H154 Q152 132 120 150 H100 Q68 132 66 66 Z" fill="url(#sh)"/>
+    <path d="M66 66 H154 Q152 132 120 150 H100 Q68 132 66 66 Z" fill="none"/>
+    <path d="M76 84 Q110 96 144 84" fill="none" stroke-width="1"/>
+    <path d="M82 110 Q110 120 138 110" fill="none" stroke-width="1"/>
+    <!-- handles -->
+    <path d="M66 74 Q36 76 40 104 Q44 124 76 122" fill="none" stroke-width="3.5"/>
+    <path d="M154 74 Q184 76 180 104 Q176 124 144 122" fill="none" stroke-width="3.5"/>
+    <!-- stem -->
+    <path d="M100 150 H120 L116 176 H104 Z" fill="url(#sh)"/>
+    <ellipse cx="110" cy="178" rx="16" ry="5" fill="#efe4cc"/>
+    <path d="M104 182 H116 L124 214 H96 Z" fill="url(#sh)"/>
+    <!-- foot -->
+    <path d="M78 216 H142 Q150 226 156 232 H64 Q70 226 78 216 Z" fill="url(#sh)"/>
+    <!-- plinth -->
+    <path d="M52 232 H168 V272 H52 Z" fill="#efe4cc"/>
+    <path d="M58 238 H162 V266 H58 Z" fill="none" stroke-width=".8"/>
+    <path d="M44 272 H176 V284 H44 Z" fill="url(#v)"/>
+  </g>
+  <text x="110" y="252" text-anchor="middle" font-family="IM Fell English SC, serif" font-size="12" fill="#1e1a15">1884 · 1885 · 1886</text>
+  <text x="110" y="264" text-anchor="middle" font-family="IM Fell English SC, serif" font-size="10" fill="#1e1a15">1890 · 1891</text>
+</svg>

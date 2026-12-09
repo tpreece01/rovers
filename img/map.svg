@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Plan of the Borough of Blackburn showing the five grounds of the Rovers, 1875 to 1900">
+  <defs>
+    <pattern id="w" width="10" height="5" patternUnits="userSpaceOnUse"><path d="M0 2.5 Q2.5 1 5 2.5 T10 2.5" stroke="#1e1a15" stroke-width=".5" fill="none"/></pattern>
+    <pattern id="town" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 2H4M2 0V4" stroke="#1e1a15" stroke-width=".4"/></pattern>
+    <pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 2H4" stroke="#1e1a15" stroke-width=".5"/></pattern>
+  </defs>
+  <rect x="8" y="8" width="584" height="384" fill="none" stroke="#1e1a15" stroke-width="3"/>
+  <rect x="14" y="14" width="572" height="372" fill="none" stroke="#1e1a15" stroke-width="1"/>
+  <!-- Town centre -->
+  <path d="M250 150 Q300 120 350 150 Q380 190 340 230 Q290 250 250 220 Q225 190 250 150 Z" fill="url(#town)" stroke="#1e1a15"/>
+  <text x="300" y="192" text-anchor="middle" font-family="UnifrakturMaguntia, serif" font-size="26" fill="#1e1a15">Blackburn</text>
+  <!-- Roads -->
+  <g stroke="#1e1a15" stroke-width="2.4" fill="none">
+    <path d="M255 170 Q170 130 30 80"/>       <!-- Preston New Road -->
+    <path d="M330 225 Q360 300 380 380"/>      <!-- Bolton Road -->
+    <path d="M345 160 Q450 130 570 110"/>      <!-- Whalley Road -->
+    <path d="M260 215 Q170 260 30 300"/>       <!-- Livesey Branch -->
+  </g>
+  <g font-family="IM Fell English, serif" font-style="italic" font-size="12" fill="#1e1a15">
+    <text x="90" y="92" transform="rotate(18 90 92)">Preston New Road</text>
+    <text x="356" y="320" transform="rotate(72 356 320)">Bolton Road</text>
+    <text x="440" y="128" transform="rotate(-9 440 128)">to Whalley</text>
+  </g>
+  <!-- River Darwen -->
+  <path d="M590 330 Q470 320 420 290 Q380 266 360 300 Q340 340 250 350 Q150 360 14 340" stroke="#1e1a15" stroke-width="7" fill="none"/>
+  <path d="M590 330 Q470 320 420 290 Q380 266 360 300 Q340 340 250 350 Q150 360 14 340" stroke="#efe4cc" stroke-width="4" fill="none"/>
+  <text x="200" y="372" font-family="IM Fell English, serif" font-style="italic" font-size="13" fill="#1e1a15">River Darwen</text>
+  <!-- Leeds & Liverpool Canal -->
+  <path d="M14 250 Q150 240 240 236 Q330 236 400 210 Q500 180 590 190" stroke="#1e1a15" stroke-width="1.2" stroke-dasharray="6 3" fill="none"/>
+  <text x="430" y="198" font-family="IM Fell English, serif" font-style="italic" font-size="11" fill="#1e1a15" transform="rotate(-10 430 198)">Leeds &amp; Liverpool Canal</text>
+  <!-- grounds -->
+  <g font-family="IM Fell English SC, serif" font-size="13" fill="#1e1a15">
+    <g><circle cx="120" cy="110" r="9" fill="#efe4cc" stroke="#1e1a15" stroke-width="1.5"/><text x="120" y="115" text-anchor="middle">I</text><text x="134" y="138">Oozehead</text></g>
+    <g><circle cx="60" cy="270" r="9" fill="#efe4cc" stroke="#1e1a15" stroke-width="1.5"/><text x="60" y="275" text-anchor="middle" font-size="11">II</text><text x="36" y="296">Pleasington</text></g>
+    <g><circle cx="205" cy="150" r="9" fill="#efe4cc" stroke="#1e1a15" stroke-width="1.5"/><text x="205" y="155" text-anchor="middle" font-size="10">III</text><text x="150" y="176">Alexandra Meadows</text></g>
+    <g><circle cx="225" cy="110" r="9" fill="#efe4cc" stroke="#1e1a15" stroke-width="1.5"/><text x="225" y="115" text-anchor="middle" font-size="10">IV</text><text x="240" y="106">Leamington Road</text></g>
+    <g><rect x="372" y="296" width="30" height="20" fill="url(#h)" stroke="#1e1a15" stroke-width="2"/><circle cx="387" cy="306" r="9" fill="#4f86b8" stroke="#1e1a15" stroke-width="1.5"/><text x="387" y="311" text-anchor="middle" font-size="11">V</text><text x="410" y="320" font-size="16">Ewood Park</text></g>
+  </g>
+  <!-- compass -->
+  <g transform="translate(530 60)" stroke="#1e1a15" fill="#1e1a15">
+    <path d="M0 -28 L6 0 L0 28 L-6 0 Z" fill="#efe4cc"/><path d="M0 -28 L6 0 L-6 0 Z"/>
+    <text y="-32" text-anchor="middle" font-family="IM Fell English SC, serif" font-size="12" stroke="none">N</text>
+  </g>
+  <text x="30" y="40" font-family="IM Fell English SC, serif" font-size="14" fill="#1e1a15">Plan of the Borough</text>
+  <text x="30" y="56" font-family="IM Fell English, serif" font-style="italic" font-size="11" fill="#1e1a15">shewing the Grounds of the Club. Not to scale.</text>
+</svg>

@@ -1,0 +1,499 @@
+/* ==========================================================
+   THE BLACKBURN ROVERS FOOTBALL CLUB
+   Electro-Telegraphic Page  ·  Anniversary Number, 1900
+   ========================================================== */
+
+:root {
+  --paper: #efe4cc;
+  --paper-dark: #e2d3b2;
+  --ink: #1e1a15;
+  --ink-soft: #4a4238;
+  --rule: #2a241d;
+  --blue: #4f86b8;       /* hand-tinted Cambridge blue */
+  --blue-deep: #1f3f63;
+  --red: #8c2a1e;        /* rubricated initials */
+  --measure: 1180px;
+}
+
+* { box-sizing: border-box; }
+
+html { background: #3b342b; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Old Standard TT", "Times New Roman", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.35), transparent 60%),
+    radial-gradient(ellipse at 100% 100%, rgba(120,85,40,.18), transparent 55%),
+    radial-gradient(ellipse at 0% 80%, rgba(120,85,40,.14), transparent 50%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    var(--paper);
+  max-width: var(--measure);
+  margin: 24px auto;
+  padding: 18px 34px 40px;
+  box-shadow: 0 0 0 1px #a89470, 0 18px 50px rgba(0,0,0,.55);
+}
+
+@media (max-width: 760px) {
+  body { margin: 0; padding: 12px 14px 30px; font-size: 16px; }
+}
+
+a { color: var(--blue-deep); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--red); }
+
+img { max-width: 100%; display: block; }
+
+/* ---------- The Masthead ---------- */
+
+.ears {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 18px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--ink-soft);
+}
+.ear {
+  border: 1px solid var(--rule);
+  padding: 6px 10px;
+  text-align: center;
+  line-height: 1.35;
+  max-width: 220px;
+}
+.ear.right { justify-self: end; }
+.ear strong { display: block; font-size: 15px; letter-spacing: .06em; color: var(--ink); }
+
+.masthead { text-align: center; padding: 6px 0 0; text-transform: none; letter-spacing: normal; color: var(--ink); }
+.masthead .the {
+  font-family: "IM Fell English SC", serif;
+  letter-spacing: .5em;
+  font-size: 15px;
+}
+.masthead h1 {
+  font-family: "UnifrakturMaguntia", "Old English Text MT", serif;
+  font-weight: normal;
+  font-size: clamp(42px, 7.4vw, 92px);
+  line-height: .95;
+  margin: 2px 0 4px;
+  letter-spacing: .01em;
+}
+.masthead .motto {
+  font-family: "IM Fell English", serif;
+  font-style: italic;
+  font-size: 15px;
+}
+.crest-small { width: 74px; margin: 0 auto; }
+
+@media (max-width: 760px) {
+  .ears { grid-template-columns: 1fr; }
+  .ear { display: none; }
+}
+
+.dateline {
+  margin-top: 10px;
+  border-top: 3px double var(--rule);
+  border-bottom: 3px double var(--rule);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  padding: 4px 2px;
+  font-family: "IM Fell English SC", serif;
+  font-size: 14px;
+  letter-spacing: .08em;
+}
+
+/* ---------- Contents of this Number (navigation) ---------- */
+
+nav.contents {
+  text-align: center;
+  padding: 7px 0 6px;
+  border-bottom: 1px solid var(--rule);
+  font-family: "IM Fell English SC", serif;
+  font-size: 15px;
+  letter-spacing: .06em;
+}
+nav.contents .label { font-style: italic; font-family: "IM Fell English", serif; margin-right: 6px; }
+nav.contents a { color: var(--ink); text-decoration: none; padding: 0 2px; white-space: nowrap; }
+nav.contents a:hover { color: var(--red); text-decoration: underline; }
+nav.contents a[aria-current="page"] {
+  color: var(--paper);
+  background: var(--ink);
+  padding: 0 6px;
+}
+nav.contents .sep { color: var(--ink-soft); margin: 0 5px; }
+
+/* ---------- Telegraphic Ticker ---------- */
+
+.ticker {
+  overflow: hidden;
+  white-space: nowrap;
+  border-bottom: 3px double var(--rule);
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 13px;
+  padding: 4px 0;
+  background: rgba(30,26,21,.05);
+}
+.ticker span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: tape 70s linear infinite;
+}
+.ticker b { font-weight: 700; }
+@keyframes tape { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .ticker { white-space: normal; }
+  .ticker span { animation: none; padding-left: 0; }
+}
+
+/* ---------- Columns & Article furniture ---------- */
+
+.page { padding-top: 18px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0 26px;
+}
+.grid > * { min-width: 0; }
+.span-2 { grid-column: span 2; }
+.span-3 { grid-column: 1 / -1; }
+.col-rule { border-left: 1px solid var(--rule); padding-left: 25px; margin-left: -1px; }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+  .span-2, .span-3 { grid-column: auto; }
+  .col-rule { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 14px; margin-top: 10px; }
+}
+
+.columns {
+  column-count: 3;
+  column-gap: 26px;
+  column-rule: 1px solid var(--rule);
+  text-align: justify;
+  hyphens: auto;
+}
+.columns.two { column-count: 2; }
+@media (max-width: 900px) { .columns, .columns.two { column-count: 1; } }
+
+p { margin: 0 0 .7em; text-indent: 1.2em; }
+p.first, h2 + p, h3 + p, .kicker + p, .deck + p, figure + p, p.noindent { text-indent: 0; }
+
+h2, h3, h4 { font-weight: normal; margin: 0; }
+
+.headline {
+  font-family: "IM Fell English SC", serif;
+  font-size: clamp(30px, 4.2vw, 50px);
+  line-height: 1.02;
+  text-align: center;
+  margin: 4px 0 6px;
+  letter-spacing: .01em;
+}
+.headline.mid { font-size: clamp(24px, 3vw, 34px); }
+
+.deck {
+  text-align: center;
+  font-family: "IM Fell English", serif;
+  font-style: italic;
+  font-size: 18px;
+  margin: 0 auto 12px;
+  max-width: 54ch;
+}
+.deck-stack {
+  text-align: center;
+  font-family: "IM Fell English SC", serif;
+  font-size: 15px;
+  letter-spacing: .05em;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+.deck-stack .dash { display: block; width: 46px; border-top: 1px solid var(--rule); margin: 5px auto; }
+
+h3.col-head {
+  font-family: "IM Fell English SC", serif;
+  font-size: 21px;
+  text-align: center;
+  line-height: 1.12;
+  margin: 2px 0 4px;
+}
+.kicker {
+  text-align: center;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .22em;
+  margin-bottom: 4px;
+}
+
+.rule-thick { border: 0; border-top: 4px solid var(--rule); margin: 16px 0 2px; }
+.rule-thin { border: 0; border-top: 1px solid var(--rule); margin: 0 0 16px; }
+.rule-double { border: 0; border-top: 3px double var(--rule); margin: 16px 0; }
+.dinkus { text-align: center; letter-spacing: 1em; margin: 6px 0 12px; font-size: 14px; }
+
+.dropcap::first-letter {
+  float: left;
+  font-family: "UnifrakturMaguntia", serif;
+  font-size: 4.1em;
+  line-height: .82;
+  padding: 4px 6px 0 0;
+  color: var(--red);
+}
+
+.byline {
+  text-align: center;
+  font-variant: small-caps;
+  letter-spacing: .06em;
+  font-size: 14px;
+  margin: -2px 0 10px;
+}
+
+.no-break { break-inside: avoid; }
+
+/* ---------- Figures (engravings) ---------- */
+
+figure { margin: 4px 0 14px; break-inside: avoid; }
+figure .plate {
+  border: 1px solid var(--rule);
+  outline: 1px solid var(--rule);
+  outline-offset: 3px;
+  padding: 8px;
+  background: rgba(255,255,255,.18);
+}
+figure img { margin: 0 auto; mix-blend-mode: multiply; }
+figcaption {
+  text-align: center;
+  font-family: "IM Fell English", serif;
+  font-style: italic;
+  font-size: 14px;
+  margin-top: 8px;
+  line-height: 1.3;
+}
+figcaption b { font-family: "IM Fell English SC", serif; font-style: normal; font-weight: normal; }
+
+/* ---------- Boxes, notices & bills ---------- */
+
+.box {
+  border: 1px solid var(--rule);
+  outline: 1px solid var(--rule);
+  outline-offset: 3px;
+  padding: 12px 14px;
+  margin: 8px 4px 18px;
+  break-inside: avoid;
+}
+.box.ornate {
+  border: 6px double var(--rule);
+  outline: none;
+}
+.box h4 {
+  font-family: "IM Fell English SC", serif;
+  text-align: center;
+  font-size: 19px;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+.box p { text-indent: 0; }
+
+.bill {
+  text-align: center;
+  border: 3px solid var(--rule);
+  box-shadow: inset 0 0 0 4px var(--paper), inset 0 0 0 5px var(--rule);
+  padding: 16px 14px;
+  margin: 6px 4px 18px;
+  break-inside: avoid;
+}
+.bill .big { font-family: "Alfa Slab One", "Rockwell", serif; font-size: 30px; line-height: 1; letter-spacing: .02em; }
+.bill .wood { font-family: "Rye", "Alfa Slab One", serif; font-size: 22px; line-height: 1.1; }
+.bill .small { font-size: 13px; text-transform: uppercase; letter-spacing: .15em; }
+.bill .blue { color: var(--blue-deep); }
+.bill p { text-indent: 0; margin: 4px 0; }
+
+/* Honours roll */
+.roll { list-style: none; padding: 0; margin: 0; }
+.roll li {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 2px 0;
+}
+.roll li .lead { flex: 1; border-bottom: 1px dotted var(--ink-soft); transform: translateY(-4px); }
+.roll li .yr { font-variant-numeric: oldstyle-nums; font-family: "IM Fell English SC", serif; }
+
+/* ---------- Tables (fixtures, prices) ---------- */
+
+table.ledger {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  margin: 6px 0 16px;
+}
+table.ledger caption {
+  font-family: "IM Fell English SC", serif;
+  font-size: 22px;
+  padding-bottom: 6px;
+}
+table.ledger th {
+  font-family: "IM Fell English SC", serif;
+  font-weight: normal;
+  text-align: left;
+  border-top: 3px double var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 5px 8px;
+  font-size: 15px;
+}
+table.ledger td { padding: 4px 8px; border-bottom: 1px dotted rgba(30,26,21,.45); vertical-align: top; }
+table.ledger tr:last-child td { border-bottom: 3px double var(--rule); }
+table.ledger td.num, table.ledger th.num { text-align: center; white-space: nowrap; }
+table.ledger td.res { font-family: "IM Fell English SC", serif; text-align: center; }
+table.ledger tr.home td.venue { font-weight: bold; }
+table.ledger tr.cup td { background: rgba(79,134,184,.12); }
+table.ledger tr.month td {
+  font-family: "IM Fell English SC", serif;
+  text-align: center;
+  border-bottom: 1px solid var(--rule);
+  padding-top: 12px;
+  letter-spacing: .25em;
+  background: transparent;
+}
+table.ledger .won { color: var(--blue-deep); }
+table.ledger .lost { color: var(--red); }
+.table-scroll { overflow-x: auto; }
+
+/* ---------- Player cameos ---------- */
+
+.cameo {
+  break-inside: avoid;
+  margin-bottom: 20px;
+}
+.cameo .oval {
+  width: 150px;
+  height: 190px;
+  margin: 2px auto 8px;
+  border-radius: 50%;
+  border: 2px solid var(--rule);
+  box-shadow: 0 0 0 4px var(--paper), 0 0 0 5px var(--rule);
+  overflow: hidden;
+  background: #e9dcc0;
+}
+.cameo .oval img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
+.cameo h3 { font-family: "IM Fell English SC", serif; font-size: 22px; text-align: center; line-height: 1.1; }
+.cameo .pos { text-align: center; font-style: italic; font-size: 14px; margin-bottom: 6px; }
+.cameo .stats {
+  font-size: 13px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 3px 0;
+  margin: 6px 0 8px;
+  text-align: center;
+  font-variant: small-caps;
+  letter-spacing: .04em;
+}
+
+/* ---------- Emporium (wares) ---------- */
+
+.wares {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--rule);
+  border-left: 1px solid var(--rule);
+}
+.ware {
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 14px 14px 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+.ware img { height: 130px; width: auto; margin: 0 auto 8px; mix-blend-mode: multiply; }
+.ware h3 { font-family: "Alfa Slab One", serif; font-size: 19px; line-height: 1.1; letter-spacing: .02em; }
+.ware .sub { font-style: italic; font-size: 14px; margin: 2px 0 6px; }
+.ware p { text-indent: 0; font-size: 14.5px; line-height: 1.4; text-align: left; flex: 1; }
+.ware .price {
+  font-family: "Rye", serif;
+  font-size: 22px;
+  margin-top: 6px;
+}
+.ware .price small { font-family: "Old Standard TT", serif; font-size: 13px; display: block; font-style: italic; }
+.ware.feature { background: rgba(79,134,184,.10); }
+.ware .stamp {
+  align-self: center;
+  border: 2px solid var(--red);
+  color: var(--red);
+  font-family: "Alfa Slab One", serif;
+  font-size: 11px;
+  letter-spacing: .12em;
+  padding: 1px 6px;
+  transform: rotate(-4deg);
+  margin-bottom: 6px;
+}
+
+/* ---------- Visitors' book & counter ---------- */
+
+.counter {
+  display: inline-flex;
+  gap: 2px;
+  margin: 6px 0;
+}
+.counter span {
+  font-family: "Courier Prime", monospace;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 2px 5px;
+  font-size: 18px;
+  border-radius: 2px;
+  box-shadow: inset 0 -6px 0 rgba(255,255,255,.08);
+}
+
+.visitors p { font-size: 14.5px; text-indent: 0; border-bottom: 1px dotted var(--ink-soft); padding-bottom: 5px; }
+.visitors .sig { display: block; text-align: right; font-style: italic; }
+
+/* ---------- Footer / Colophon ---------- */
+
+footer.colophon {
+  margin-top: 26px;
+  border-top: 3px double var(--rule);
+  padding-top: 10px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+}
+footer.colophon .ring {
+  font-family: "IM Fell English SC", serif;
+  font-size: 14px;
+  margin: 8px 0;
+}
+footer.colophon .printer { font-style: italic; }
+footer.colophon .modern {
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--ink-soft);
+  border-top: 1px solid rgba(30,26,21,.3);
+  padding-top: 8px;
+}
+
+/* ---------- Small helpers ---------- */
+
+.center { text-align: center; }
+.sc { font-variant: small-caps; letter-spacing: .04em; }
+.blue-ink { color: var(--blue-deep); }
+.red-ink { color: var(--red); }
+.fell { font-family: "IM Fell English", serif; }
+.smaller { font-size: 14px; }
+.mt0 { margin-top: 0; }
+.pointer::before { content: "☞ "; }
+
+/* A ware that spans the whole row, laid out sideways */
+.ware.wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 24px; text-align: left; }
+.ware.wide img { margin: 0; height: 120px; flex: none; }
+.ware.wide .body { flex: 1; }
+.ware.wide .price { flex: none; text-align: center; margin: 0 10px; }
+@media (max-width: 640px) { .ware.wide { flex-direction: column; text-align: center; } }
+
+/* Keep the fixtures ledger legible on narrow screens: scroll sideways rather than squeeze */
+.table-scroll table.ledger { min-width: 720px; }
+.columns h3.col-head { break-after: avoid; break-inside: avoid; }
