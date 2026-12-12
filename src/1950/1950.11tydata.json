@@ -1,0 +1,13 @@
+{
+  "layout": "1950.njk",
+  "permalink": "{{ page.filePathStem }}.html",
+  "pages1950": [
+    { "slug": "index", "file": "index.html", "title": "Front Page" },
+    { "slug": "history", "file": "history.html", "title": "75 Years" },
+    { "slug": "players", "file": "players.html", "title": "Stars" },
+    { "slug": "results", "file": "results.html", "title": "Results & Tables" },
+    { "slug": "facts", "file": "facts.html", "title": "Facts & Figures" },
+    { "slug": "ewood", "file": "ewood.html", "title": "Ewood Park" },
+    { "slug": "shop", "file": "shop.html", "title": "Souvenir Shop" }
+  ]
+}

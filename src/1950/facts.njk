@@ -1,0 +1,84 @@
+---
+title: "Facts & Figures"
+description: "Blackburn Rovers in figures at the Diamond Jubilee, 1950: every League season since 1888, the biggest wins and defeats, and the record against Burnley."
+---
+{%- set e = editions["1950"] -%}
+<p class="strap">Page 5 · The Diamond Jubilee in numbers</p>
+<h2 class="banner">Facts &amp; Figures</h2>
+<p class="byline">Seventy-five years of the Rovers, worked out from the club’s records up to tonight</p>
+
+<div class="grid">
+  <div class="g3 center">
+    <p class="huge">{{ e.league.played }}</p>
+    <h4>League games</h4>
+    <p class="center" style="font-size:14px">Won {{ e.league.won }} · drawn {{ e.league.drawn }} · lost {{ e.league.lost }}</p>
+  </div>
+  <div class="g3 center ruled-l">
+    <p class="huge">{{ e.league.goals_for }}</p>
+    <h4>League goals</h4>
+    <p class="center" style="font-size:14px">and {{ e.league.goals_against }} let in</p>
+  </div>
+  <div class="g3 center ruled-l">
+    <p class="huge">{{ e.faCup.played }}</p>
+    <h4>English Cup ties</h4>
+    <p class="center" style="font-size:14px">Won {{ e.faCup.won }} · six times winners</p>
+  </div>
+  <div class="g3 center ruled-l">
+    <p class="huge">{{ e.divisions["First Division"] }}</p>
+    <h4>Seasons in Division One</h4>
+    <p class="center" style="font-size:14px">and {{ e.divisions["Second Division"] }} in Division Two</p>
+  </div>
+</div>
+
+<hr class="heavy">
+
+<div class="grid">
+  <div class="g8">
+    <div class="ledger">
+      <table class="res">
+        <caption>Every League season</caption>
+        <thead><tr><th>Season</th><th>Div.</th><th class="n">Pos</th><th class="n">P</th><th class="n">W</th><th class="n">D</th><th class="n">L</th><th class="n">F</th><th class="n">A</th><th class="n">Pts</th></tr></thead>
+        <tbody>
+        {%- for s in e.seasons %}
+          {%- if s.division in ["Football League", "First Division", "Second Division"] and s.season != "1939-40" %}
+          <tr{% if s.position == "1" %} class="champ"{% endif %}><td>{{ s.season | season }}</td><td>{{ "2" if s.division == "Second Division" else "1" }}</td><td class="n">{{ s.position }}</td><td class="n">{{ s.played }}</td><td class="n">{{ s.won }}</td><td class="n">{{ s.drawn }}</td><td class="n">{{ s.lost }}</td><td class="n">{{ s.goals_for }}</td><td class="n">{{ s.goals_against }}</td><td class="n">{{ s.points }}</td></tr>
+          {%- else %}
+          <tr class="war"><td colspan="10">{{ s.season | season }}: {{ "abandoned after three games" if s.season == "1939-40" else "wartime, " + s.division }}</td></tr>
+          {%- endif %}
+        {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;margin-top:6px"><i>Champions in red. In both wars the League gave way to regional competitions, shown in italics where our records have them. The 1939–40 season was abandoned after three games when war was declared, and its results were struck from the record.</i></p>
+  </div>
+
+  <aside class="g4 ruled-l">
+    <div class="boxed">
+      <h4>Biggest League wins</h4>
+      {%- for m in e.bigWins %}
+      <div class="fact"><span>{{ m.opponent }} ({{ "h" if m.venue == "H" else "a" }}), {{ m.date | year }}</span><b>{{ m | score }}</b></div>
+      {%- endfor %}
+    </div>
+    <div class="boxed">
+      <h4>Heaviest League defeats</h4>
+      {%- for m in e.bigDefeats %}
+      <div class="fact"><span>{{ m.opponent }} ({{ "h" if m.venue == "H" else "a" }}), {{ m.date | year }}</span><b>{{ m | score }}</b></div>
+      {%- endfor %}
+    </div>
+    <div class="boxed black">
+      <h4>Rovers v Burnley</h4>
+      <p class="huge" style="color:#fff">{{ e.burnley.won }}–{{ e.burnley.lost }}</p>
+      <p style="text-align:left;font-size:14px">Wins to defeats in {{ e.burnley.played }} meetings, with {{ e.burnley.drawn }} drawn. Goals: Rovers {{ e.burnley.goals_for }}, Burnley {{ e.burnley.goals_against }}.</p>
+    </div>
+    <div class="boxed">
+      <h4>Old friends</h4>
+      {%- for o in e.opponents %}
+      <div class="fact"><span>{{ o[0] }}</span><b>{{ o[1] }} games</b></div>
+      {%- endfor %}
+    </div>
+    <div class="boxed">
+      <h4>All competitions</h4>
+      <p style="font-size:14px;text-align:left">League, English Cup, Charity Shield, War Cup final and the Lancashire Cup finals: <b>{{ e.all.played }}</b> games, {{ e.all.won }} won, {{ e.all.drawn }} drawn, {{ e.all.lost }} lost. {{ e.all.goals_for }} goals scored.</p>
+    </div>
+  </aside>
+</div>

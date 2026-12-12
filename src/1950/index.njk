@@ -1,0 +1,94 @@
+---
+title: "Front Page"
+description: "Rovers Sports Pink, Diamond Jubilee Special, Saturday 4 November 1950: Rovers beat Preston and climb to third on the eve of the club's 75th birthday."
+---
+{%- set e = editions["1950"] -%}
+{%- set g = e.current.played | last -%}
+{%- set nextGame = e.current.toCome[0] -%}
+{%- set ours = e.table | rowFor("Blackburn Rovers") -%}
+{%- set top = e.table[0] -%}
+{%- set second = e.table[1] -%}
+<div class="grid">
+  <div class="g8">
+    <p class="strap">Diamond Jubilee Eve at Ewood</p>
+    <h2 class="banner">Rovers beat Preston — and climb into the top three</h2>
+
+    <div class="score" aria-label="Final score">
+      <span class="team">Rovers</span>
+      <span class="goals">{{ g.goals_for }}<span>–</span>{{ g.goals_against }}</span>
+      <span class="team">{{ g.opponent }}</span>
+    </div>
+
+    <div class="cols-2">
+      <p class="intro">Seventy-five years old tomorrow, and the Rovers celebrated in the only way that matters to a Blackburn crowd — by beating Preston North End at Ewood this afternoon.</p>
+      <p>It was a Lancashire derby fit for a birthday. The visitors came to Ewood among the fancied sides of the Second Division and left it beaten by {{ g.goals_for }} goals to {{ g.goals_against }}, and the Rovers’ supporters went home through the November dusk to find their team <b>{{ ours.position | ordinal }} in the table</b> — level on points with {{ second.club }} in second place, and only {{ top.points - ours.points }} behind the leaders, {{ top.club }}.</p>
+      <p>That is a position nobody at Ewood would have dared predict in August. Relegated from the First Division in 1948, the Rovers finished a disappointing {{ (e.previousTable | rowFor("Blackburn Rovers")).position | ordinal }} last season and began this one with few friends among the critics. Mr. Jackie Bestall’s side has made fools of them: {{ ours.won }} wins from {{ ours.played }} matches, and a home record that any club in the land would envy.</p>
+      <p>The defence, with Eckersley back from the World Cup in Brazil and as cool as ever, has been the foundation. The forwards have not always been as convincing, and the one black mark of the autumn — a six-goal hiding at Coventry last month — still rankles. But there is a spirit about the side that has not been seen since the Second Division championship year of 1938–39.</p>
+      <p>Next Saturday the Rovers travel to {{ nextGame.opponent }}. Tomorrow, the whole of Blackburn will raise a glass to the club founded at the St. Leger Hotel on the 5th of November, 1875. <a href="history.html">Turn to page 2</a> for seventy-five years of the Rovers.</p>
+    </div>
+
+    <hr class="heavy">
+
+    <div class="grid">
+      <div class="g6">
+        <table class="res">
+          <caption>Division Two — Today’s Results</caption>
+          <tbody>
+          {%- for r in e.dayResults %}
+            <tr{% if r.home == "Blackburn Rovers" or r.away == "Blackburn Rovers" %} class="ours"{% endif %}><td>{{ r.home }}</td><td class="g">{{ r.home_goals }}</td><td>{{ r.away }}</td><td class="g">{{ r.away_goals }}</td></tr>
+          {%- endfor %}
+          </tbody>
+        </table>
+      </div>
+      <div class="g6">
+        <table class="res">
+          <caption>Division Two — Leaders</caption>
+          <thead><tr><th></th><th>Club</th><th class="n">P</th><th class="n">W</th><th class="n">D</th><th class="n">L</th><th class="n">Pts</th></tr></thead>
+          <tbody>
+          {%- for r in e.table %}{% if loop.index <= 8 %}
+            <tr{% if r.club == "Blackburn Rovers" %} class="ours"{% endif %}><td class="n">{{ r.position }}</td><td>{{ r.club }}</td><td class="n">{{ r.played }}</td><td class="n">{{ r.won }}</td><td class="n">{{ r.drawn }}</td><td class="n">{{ r.lost }}</td><td class="n">{{ r.points }}</td></tr>
+          {%- endif %}{% endfor %}
+          </tbody>
+        </table>
+        <p style="font-size:13px;margin-top:6px"><a href="results.html">Full table and all Rovers results — page 4</a></p>
+      </div>
+    </div>
+  </div>
+
+  <aside class="g4 ruled-l">
+    <figure class="cut"><img src="img/diamond.svg" alt="The Diamond Jubilee emblem: a diamond bearing the figure 75"><figcaption>75 years of the Rovers: 1875–1950</figcaption></figure>
+
+    <div class="stop">
+      <h4>Stop Press</h4>
+      <p class="late">EWOOD, 4.40: Rovers {{ g.goals_for }}, Preston N.E. {{ g.goals_against }}. Rovers now {{ ours.position | ordinal }}, {{ ours.points }} pts from {{ ours.played }} games.</p>
+      {%- for r in e.dayResults %}{% if r.home == top.club or r.away == top.club %}
+      <p>LEADERS DROP POINT: {{ r.home }} {{ r.home_goals }}, {{ r.away }} {{ r.away_goals }}. {{ top.club }} lead on {{ top.points }}.</p>
+      {%- endif %}{% if r.home == second.club or r.away == second.club %}
+      <p class="late">{{ r.home }} {{ r.home_goals }}, {{ r.away }} {{ r.away_goals }}. {{ second.club }} stay second on goal average.</p>
+      {%- endif %}{% endfor %}
+      <p>JUBILEE: Club’s 75th birthday tomorrow, Sunday. Flags to fly over Ewood.</p>
+    </div>
+
+    <hr class="thin">
+    <h3 class="sm">Seventy-Five Years in a Paragraph</h3>
+    <p style="font-size:14px">Founded 1875. English Cup winners 1884, 1885, 1886, 1890, 1891 and 1928. League founders 1888; Champions 1912 and 1914. Second Division Champions 1939. Sixty years at Ewood Park. Played in blue and white halves throughout. <a href="facts.html">Facts &amp; figures — page 5</a>.</p>
+
+    <div class="ad rev">
+      <p class="big">Treble Chance</p>
+      <p>Fill in your coupon for next Saturday! <b>Ewood Pools</b> — the supporters’ own competition. All profits to the ground fund.</p>
+      <p style="font-family:'Courier Prime',monospace">Coupons from any club agent · 1d. a line</p>
+    </div>
+
+    <div class="ad">
+      <p class="big">Diamond Jubilee Brochure</p>
+      <img src="img/brochure.svg" alt="" width="110">
+      <p>Seventy-five years of the Rovers in words and pictures. <b>1s.</b> from the club shop. <a href="shop.html">Page 7</a>.</p>
+    </div>
+
+    <div class="ad">
+      <p style="font:600 12px/1.2 Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase">Next home game</p>
+      <p class="big" style="color:#c4161c">{{ e.current.toCome[1].opponent }}</p>
+      <p>Saturday, {{ e.current.toCome[1].date | longDate }}. Kick-off 2.15 p.m. Ground admission 1s. 6d.; boys and O.A.P.s 9d.</p>
+    </div>
+  </aside>
+</div>

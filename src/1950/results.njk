@@ -1,0 +1,80 @@
+---
+title: "Results & Tables"
+description: "Blackburn Rovers results and fixtures for 1950-51 as they stood on 4 November 1950, with the Second Division table and the final table for 1949-50."
+---
+{%- set e = editions["1950"] -%}
+{%- set ours = e.table | rowFor("Blackburn Rovers") -%}
+<p class="strap">Page 4 · Corrected to 6.45 p.m.</p>
+<h2 class="banner">Results &amp; Tables</h2>
+<p class="byline">Every Rovers game of 1950–51 so far, the League fixtures still to come and the Second Division table tonight</p>
+
+<div class="grid">
+  <div class="g6">
+    <table class="res">
+      <caption>Rovers 1950–51: results and fixtures</caption>
+      <thead><tr><th>Date</th><th>Opponents</th><th></th><th class="n">Res.</th></tr></thead>
+      <tbody>
+      {%- set month = "" %}
+      {%- set lastGame = e.current.played | last %}
+      {%- for m in e.current.played.concat(e.current.toCome) %}
+        {%- set mk = m.date | monthKey %}
+        {%- if mk != month %}{% set month = mk %}<tr class="mon"><td colspan="4">{{ m.date | monthHeading }}</td></tr>{% endif %}
+        {%- set done = m.sortKey < e.date %}
+        {%- set o = m | outcome %}
+        <tr{% if m == lastGame %} class="today"{% endif %}>
+          <td style="white-space:nowrap">{{ m.date | shortDay }}</td>
+          <td>{{ m.opponent }}{% if m.competition != "League" %} <small>({{ m.competition }})</small>{% endif %}</td>
+          <td>{{ "H" if m.venue == "H" else "A" }}</td>
+          {%- if done %}
+          <td class="n {{ 'w' if o == 'W' else ('l' if o == 'L') }}">{{ o }} {{ m | score }}</td>
+          {%- else %}
+          <td class="n fut">—</td>
+          {%- endif %}
+        </tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    <p style="font-size:13px;margin-top:6px"><i>The red rule marks today’s game. H means home at Ewood, A means away. Cup ties will be added when the draw is made.</i></p>
+  </div>
+
+  <div class="g6 ruled-l">
+    <table class="res">
+      <caption>Division Two · after Saturday, November 4</caption>
+      <thead><tr><th class="n"></th><th>Club</th><th class="n">P</th><th class="n">W</th><th class="n">D</th><th class="n">L</th><th class="n">F</th><th class="n">A</th><th class="n">Pts</th></tr></thead>
+      <tbody>
+      {%- for r in e.table %}
+        <tr{% if r.club == "Blackburn Rovers" %} class="ours"{% endif %}><td class="n">{{ r.position }}</td><td>{{ r.club }}</td><td class="n">{{ r.played }}</td><td class="n">{{ r.won }}</td><td class="n">{{ r.drawn }}</td><td class="n">{{ r.lost }}</td><td class="n">{{ r.goals_for }}</td><td class="n">{{ r.goals_against }}</td><td class="n">{{ r.points }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    <p style="font-size:13px;margin-top:6px"><i>Two points for a win. Clubs level on points are separated by goal average.</i></p>
+
+    <div class="boxed black" style="margin-top:14px">
+      <h4>Rovers so far</h4>
+      <p style="text-align:left">Played {{ ours.played }}, won {{ ours.won }}, drawn {{ ours.drawn }}, lost {{ ours.lost }}. Goals {{ ours.goals_for }} for, {{ ours.goals_against }} against. <b>{{ ours.points }} points.</b> {{ e.current.toCome | length }} League games to play.</p>
+    </div>
+  </div>
+</div>
+
+<hr class="heavy">
+
+<div class="grid">
+  <div class="g6">
+    <table class="res">
+      <caption>Final table, Division Two, 1949–50</caption>
+      <thead><tr><th class="n"></th><th>Club</th><th class="n">P</th><th class="n">W</th><th class="n">D</th><th class="n">L</th><th class="n">F</th><th class="n">A</th><th class="n">Pts</th></tr></thead>
+      <tbody>
+      {%- for r in e.previousTable %}
+        <tr{% if r.club == "Blackburn Rovers" %} class="ours"{% endif %}><td class="n">{{ r.position }}</td><td>{{ r.club }}</td><td class="n">{{ r.played }}</td><td class="n">{{ r.won }}</td><td class="n">{{ r.drawn }}</td><td class="n">{{ r.lost }}</td><td class="n">{{ r.goals_for }}</td><td class="n">{{ r.goals_against }}</td><td class="n">{{ r.points }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="g6 ruled-l">
+    <h3>Last season in brief</h3>
+    {%- set last = e.previousTable | rowFor("Blackburn Rovers") %}
+    <p>The Rovers finished {{ last.position | ordinal }} of twenty-two in 1949–50, with {{ last.points }} points from {{ last.played }} games. They scored {{ last.goals_for }} goals and let in {{ last.goals_against }}. {{ e.previousTable[0].club }} were champions and went up with {{ e.previousTable[1].club }}.</p>
+    <p>This season the Rovers already have {{ ours.points }} points after {{ ours.played }} games, more than half of last season’s total. Keep this up, and Ewood may yet see First Division football again.</p>
+    <figure class="cut" style="max-width:300px"><img src="img/photo.svg" alt="Halftone picture of Rovers players lined up in blue and white halves"><figcaption>The Rovers line up for the cameraman</figcaption></figure>
+  </div>
+</div>

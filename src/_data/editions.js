@@ -59,6 +59,8 @@ export default function () {
     // Peacetime seasons only: the wartime regional leagues are not counted as divisions.
     const PEACETIME = ["Football League", "First Division", "Second Division", "Third Division"];
     for (const s of done) {
+      // 1939-40 was abandoned after three games when war broke out; it is not counted as a season.
+      if (s.season === "1939-40") continue;
       const d = s.league.division === "Football League" ? "First Division" : s.league.division;
       if (PEACETIME.includes(s.league.division)) divisions[d] = (divisions[d] || 0) + 1;
     }
@@ -73,6 +75,7 @@ export default function () {
         toCome: thisSeason.filter((m) => m.sortKey >= e.date && m.competition === "League"),
       },
       table: readTable(`${e.season}_${e.date}`),
+      dayResults: readTable(`${e.season}_${e.date}_results`),
       previousTable: readTable(`${e.previousSeason}_final`),
       league: totals(league),
       faCup: totals(before.filter((m) => m.competition === "FA Cup")),

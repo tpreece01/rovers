@@ -1,0 +1,49 @@
+---
+title: "Souvenir Shop"
+description: "Diamond Jubilee souvenirs from Blackburn Rovers, 1950: scarves, rosettes, rattles, badges, pennants and the Jubilee brochure, with prices in shillings and pence."
+---
+<p class="strap">Page 7 · From the club shop at Ewood</p>
+<h2 class="banner">Diamond Jubilee Souvenirs</h2>
+<p class="byline">Blue and white for the 75th birthday · No coupons needed now that clothes rationing is over</p>
+
+{%- set wares = [
+  { img: "scarf", name: "Supporters’ Scarf", text: "Hand-knitted in pure wool, in the club colours of blue and white. Six feet long, for the coldest day on the Blackburn End.", price: "7s. 6d." },
+  { img: "rosette", name: "Jubilee Rosette", text: "Blue and white silk with a centre button bearing the figure 75. Made for the Cup run we are all hoping for.", price: "1s. 3d." },
+  { img: "rattle", name: "Wooden Rattle", text: "Seasoned hardwood, painted in blue and white. Guaranteed to be heard at Turf Moor, Deepdale and Burnden Park.", price: "3s. 6d." },
+  { img: "badge", name: "Enamel Badge", text: "The letters B.R.F.C. on a blue and white shield, with a pin fastening. Suitable for lapel or cap.", price: "1s. 6d." },
+  { img: "brochure", name: "Diamond Jubilee Brochure", text: "Seventy-five years of the Rovers in 48 pages, with photographs of the Cup teams and the Championship sides.", price: "1s." },
+  { img: "pennant", name: "Felt Pennant", text: "Blue felt with ROVERS in white letters. Hang it in the front room window.", price: "2s. 6d." },
+  { img: "programme", name: "Official Programme", text: "On sale at every home game, with the teams, the notes from the board, and the half-time scoreboard key.", price: "3d." },
+  { img: "photo", name: "Team Photograph", text: "The 1950–51 first team in blue and white halves, ten inches by eight, on glossy paper. Just right for framing.", price: "2s." }
+] -%}
+
+<div class="wares">
+{%- for w in wares %}
+  <div class="ware">
+    <img src="img/{{ w.img }}.svg" alt="">
+    <h4>{{ w.name }}</h4>
+    <p>{{ w.text }}</p>
+    <p class="price">{{ w.price }}</p>
+  </div>
+{%- endfor %}
+</div>
+
+<hr class="heavy">
+
+<div class="grid">
+  <div class="g7">
+    <h3>How to buy</h3>
+    <p>All these souvenirs can be bought from the club shop under the Nuttall Street Stand on match days, and from the Secretary’s office at Ewood Park on weekday mornings. Supporters who live away from Blackburn can order by post: send a postal order for the price, with 6d. extra for postage, and your name and address in block capitals.</p>
+    <p>The Jubilee Brochure and the Rosettes are made in limited numbers. Please order early to avoid disappointment.</p>
+  </div>
+  <div class="g5 ruled-l">
+    <div class="coupon">
+      <p><b>ORDER FORM</b> · cut along the dotted line</p>
+      <p>To: The Secretary, Blackburn Rovers F.C. Ltd., Ewood Park, Blackburn.</p>
+      <p>Please send me: ................................</p>
+      <p>I enclose P.O. value ......s. ......d.</p>
+      <p>Name: .........................................</p>
+      <p>Address: ......................................</p>
+    </div>
+  </div>
+</div>

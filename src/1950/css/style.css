@@ -1,0 +1,214 @@
+/* The Rovers Sports Pink — Diamond Jubilee Special, Saturday 4th November 1950.
+   A Saturday-night football paper of the austerity years: pink newsprint, black ink, one
+   spot colour (red), heavy condensed headlines, ruled columns and a late Stop Press.
+   Fonts: Anton (headlines), Oswald (subheads), PT Serif (body), Courier Prime (stop press). */
+
+:root {
+  --pink: #f4c3b8;
+  --pink-2: #eeb3a6;
+  --pink-3: #f8d4cb;
+  --ink: #161312;
+  --grey: #4a3f3c;
+  --red: #c4161c;
+  --rule: 1px solid var(--ink);
+}
+
+* { box-sizing: border-box; }
+
+html { background: #3b3533; }
+body {
+  margin: 0;
+  font: 15.5px/1.55 "PT Serif", Georgia, serif;
+  color: var(--ink);
+  padding: 26px 10px 40px;
+  background:
+    linear-gradient(rgba(0, 0, 0, .25), rgba(0, 0, 0, .25)),
+    repeating-linear-gradient(90deg, #463e3b 0 2px, #3b3533 2px 6px);
+}
+
+a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--red); }
+
+.sheet {
+  max-width: 1100px; margin: 0 auto; padding: 22px 30px 26px;
+  background: var(--pink);
+  /* newsprint: fibres and uneven ink */
+  background-image:
+    radial-gradient(rgba(255, 255, 255, .25) 1px, transparent 1.4px),
+    radial-gradient(rgba(120, 40, 30, .06) 1px, transparent 1.6px),
+    linear-gradient(100deg, rgba(255, 255, 255, .18), transparent 35%, rgba(130, 60, 50, .08) 70%, transparent);
+  background-size: 7px 7px, 11px 11px, 100% 100%;
+  box-shadow: 0 1px 0 #d8a397, 0 20px 50px rgba(0, 0, 0, .5);
+  transform: rotate(-.15deg);
+}
+@media (prefers-reduced-motion: reduce) { .sheet { transform: none; } }
+
+/* --- Masthead ---------------------------------------------------------- */
+
+.ears { display: grid; grid-template-columns: 180px 1fr 180px; align-items: center; gap: 16px; }
+.ear {
+  border: 2px solid var(--ink); padding: 6px 8px; text-align: center;
+  font: 500 12px/1.25 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em;
+}
+.ear b { display: block; font: 400 26px/1 "Anton", sans-serif; color: var(--red); letter-spacing: .02em; }
+.mast { text-align: center; }
+.mast .over { font: 600 13px/1 "Oswald", sans-serif; letter-spacing: .45em; text-transform: uppercase; margin: 0 0 10px; }
+.mast h1 {
+  margin: 0; font: 400 clamp(60px, 11vw, 124px)/.86 "Anton", Impact, sans-serif;
+  letter-spacing: .01em; text-transform: uppercase;
+}
+.mast h1 .pink { color: var(--red); }
+.mast .tag { font: italic 15px/1.3 "PT Serif", serif; margin: 6px 0 0; }
+
+.jubilee-band {
+  margin: 12px 0 0; background: var(--red); color: var(--pink-3); text-align: center;
+  font: 400 22px/1 "Anton", sans-serif; letter-spacing: .14em; text-transform: uppercase; padding: 8px 0 7px;
+}
+.jubilee-band span { color: #fff; }
+
+.dateline {
+  display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); margin-top: 8px; padding: 4px 0;
+  font: 500 12.5px/1.3 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .08em;
+}
+
+/* --- Page index (navigation) --------------------------------------------- */
+
+nav.inside {
+  display: flex; align-items: stretch; flex-wrap: wrap; border-bottom: 3px solid var(--ink);
+  font: 500 13px/1.2 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .05em;
+}
+nav.inside .lbl { background: var(--ink); color: var(--pink-3); padding: 7px 10px; font-weight: 700; }
+nav.inside a {
+  padding: 7px 12px; text-decoration: none; border-right: 1px solid rgba(0, 0, 0, .3); display: flex; gap: 6px; align-items: baseline;
+}
+nav.inside a b { font: 400 15px/1 "Anton", sans-serif; color: var(--red); }
+nav.inside a[aria-current="page"] { background: var(--ink); color: var(--pink-3); }
+nav.inside a[aria-current="page"] b { color: #fff; }
+
+/* --- Type ----------------------------------------------------------------- */
+
+main { margin-top: 16px; }
+.strap { font: 600 13px/1.2 "Oswald", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--red); margin: 0 0 4px; }
+h2.banner {
+  font: 400 clamp(38px, 6.4vw, 76px)/.95 "Anton", Impact, sans-serif; text-transform: uppercase;
+  margin: 0 0 10px; letter-spacing: .005em;
+}
+h2.banner.red { color: var(--red); }
+h3 {
+  font: 400 26px/1.02 "Anton", sans-serif; text-transform: uppercase; margin: 6px 0 8px; letter-spacing: .01em;
+}
+h3.sm { font-size: 20px; }
+h4 { font: 700 14px/1.2 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 4px; }
+.byline { font: 600 11.5px/1.3 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .14em; margin: 0 0 8px; color: var(--grey); }
+p { margin: 0 0 10px; text-align: justify; hyphens: auto; }
+.intro { font-size: 18px; line-height: 1.45; font-weight: 700; }
+.intro::first-letter { font: 400 54px/.8 "Anton", sans-serif; float: left; padding: 5px 6px 0 0; color: var(--red); }
+
+.cols-3 { columns: 3 220px; column-gap: 22px; column-rule: var(--rule); }
+.cols-2 { columns: 2 260px; column-gap: 22px; column-rule: var(--rule); }
+
+.grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 22px; }
+.g3 { grid-column: span 3; } .g4 { grid-column: span 4; } .g5 { grid-column: span 5; } .g6 { grid-column: span 6; }
+.g7 { grid-column: span 7; } .g8 { grid-column: span 8; } .g9 { grid-column: span 9; } .g12 { grid-column: span 12; }
+.ruled-l { border-left: var(--rule); padding-left: 20px; }
+@media (max-width: 820px) {
+  .grid > * { grid-column: span 12; }
+  .ruled-l { border-left: 0; padding-left: 0; border-top: var(--rule); padding-top: 12px; margin-top: 12px; }
+  .ears { grid-template-columns: 1fr; } .ear { display: none; }
+  .sheet { padding: 16px; }
+}
+
+hr.heavy { border: 0; border-top: 4px solid var(--ink); margin: 18px 0 12px; }
+hr.thin { border: 0; border-top: var(--rule); margin: 12px 0; }
+.boxed { border: 2px solid var(--ink); padding: 10px 12px; margin-bottom: 14px; background: rgba(255, 255, 255, .12); }
+.boxed.black { background: var(--ink); color: var(--pink-3); }
+.boxed.black h3, .boxed.black h4 { color: #fff; }
+.boxed.black a { color: #fff; }
+.boxed.red { border-color: var(--red); }
+
+/* The big score */
+.score {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; text-align: center; gap: 10px;
+  border-top: 4px solid var(--ink); border-bottom: 4px solid var(--ink); padding: 10px 0; margin: 10px 0 14px;
+}
+.score .team { font: 400 34px/1 "Anton", sans-serif; text-transform: uppercase; }
+.score .goals { font: 400 82px/.9 "Anton", sans-serif; color: var(--red); padding: 0 10px; }
+.score .goals span { color: var(--ink); padding: 0 8px; }
+
+/* Results columns */
+table.res { width: 100%; border-collapse: collapse; font: 500 14px/1.35 "Oswald", sans-serif; }
+table.res caption { font: 400 18px/1.1 "Anton", sans-serif; text-transform: uppercase; text-align: left; padding: 0 0 4px; border-bottom: 3px solid var(--ink); }
+table.res td, table.res th { padding: 3px 4px; border-bottom: 1px dotted rgba(0, 0, 0, .45); text-align: left; }
+table.res th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid var(--ink); }
+table.res .n { text-align: right; font-variant-numeric: tabular-nums; width: 2.4em; white-space: nowrap; }
+table.res .g { text-align: center; font-weight: 700; width: 2em; }
+table.res tr.ours td { background: var(--ink); color: var(--pink-3); font-weight: 700; }
+table.res tr.mon td { font: 400 14px/1 "Anton", sans-serif; letter-spacing: .1em; text-transform: uppercase; padding-top: 10px; border-bottom: 2px solid var(--ink); }
+table.res .w { color: var(--ink); font-weight: 700; }
+table.res .l { color: var(--red); }
+table.res .fut { color: var(--grey); font-style: italic; font-family: "PT Serif", serif; font-weight: 400; }
+table.res tr.today td { border-bottom: 3px solid var(--red); }
+
+/* Stop Press: printed late, in the fudge box, slightly askew */
+.stop {
+  border: 2px dashed var(--ink); background: var(--pink-3); padding: 8px 12px 10px; position: relative;
+  font: 400 14px/1.45 "Courier Prime", "Courier New", monospace;
+}
+.stop h4 { font: 400 22px/1 "Anton", sans-serif; letter-spacing: .06em; color: var(--red); margin: 0 0 6px; }
+.stop p { text-align: left; margin: 0 0 4px; }
+.stop .late { transform: rotate(-.7deg) translateX(3px); }
+
+/* Adverts */
+.ad { border: 3px solid var(--ink); padding: 10px; text-align: center; margin-bottom: 14px; }
+.ad .big { font: 400 30px/1 "Anton", sans-serif; text-transform: uppercase; }
+.ad p { text-align: center; font-size: 13.5px; margin: 4px 0; }
+.ad.rev { background: var(--ink); color: var(--pink-3); }
+.ad.rev .big { color: #fff; }
+
+/* Line drawings and halftones */
+figure.cut { margin: 0 0 12px; }
+figure.cut img { display: block; width: 100%; height: auto; border: 1px solid var(--ink); background: var(--pink-3); }
+figure.cut figcaption { font: 600 12px/1.35 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em; padding-top: 4px; border-bottom: 2px solid var(--ink); padding-bottom: 4px; }
+
+.fact { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dotted rgba(0, 0, 0, .5); padding: 3px 0; font: 500 14px/1.35 "Oswald", sans-serif; }
+.fact b { font: 400 17px/1.2 "Anton", sans-serif; }
+.huge { font: 400 64px/.9 "Anton", sans-serif; color: var(--red); }
+.center { text-align: center; }
+
+/* --- Footer --------------------------------------------------------------- */
+footer.imprint { margin-top: 22px; border-top: 4px solid var(--ink); padding-top: 8px; font-size: 12.5px; }
+footer.imprint p { text-align: center; }
+footer.imprint .modern { font: 12.5px/1.55 system-ui, sans-serif; color: #3d3230; border-top: 1px solid rgba(0, 0, 0, .3); padding-top: 8px; margin-top: 8px; }
+
+/* --- Inside pages --------------------------------------------------------- */
+
+/* A newspaper "halftone" of an old photograph: grey, contrasty, printed into the pink. */
+figure.cut.photo img { filter: grayscale(1) contrast(1.35) brightness(1.05); mix-blend-mode: multiply; background: none; }
+
+.chap { display: grid; grid-template-columns: 74px 1fr; gap: 0 14px; border-top: 2px solid var(--ink); padding-top: 8px; margin-bottom: 10px; }
+.chap .yr { font: 400 30px/.95 "Anton", sans-serif; color: var(--red); text-align: right; }
+.chap .yr small { display: block; font-size: 15px; color: var(--ink); }
+.chap h3 { margin-top: 0; }
+
+.star { border-bottom: 1px solid var(--ink); padding-bottom: 8px; margin-bottom: 12px; break-inside: avoid; }
+.star h4 { font: 400 22px/1.05 "Anton", sans-serif; text-transform: uppercase; letter-spacing: .01em; margin: 0; }
+.star .pos { font: 600 11.5px/1.3 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .12em; color: var(--red); margin: 2px 0 6px; }
+.star p { font-size: 14.5px; }
+
+.ledger { columns: 2 330px; column-gap: 22px; column-rule: var(--rule); }
+.ledger table.res { break-inside: auto; }
+table.res tr.champ td { background: var(--red); color: #fff; font-weight: 700; }
+table.res tr.down td { text-decoration: underline dotted; }
+table.res tr.war td { font: italic 13px/1.3 "PT Serif", serif; color: var(--grey); }
+
+.wares { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.ware { border: 2px solid var(--ink); padding: 10px; text-align: center; background: rgba(255, 255, 255, .12); display: flex; flex-direction: column; }
+.ware img { width: 140px; height: 140px; margin: 0 auto 6px; display: block; }
+.ware h4 { font: 400 21px/1.05 "Anton", sans-serif; letter-spacing: .02em; }
+.ware p { text-align: center; font-size: 14px; flex: 1; }
+.ware .price { font: 400 30px/1 "Anton", sans-serif; color: var(--red); flex: 0; margin: 6px 0 0; }
+.coupon { border: 2px dashed var(--ink); padding: 12px 16px; font: 400 14px/1.6 "Courier Prime", monospace; }
+.coupon p { text-align: left; }
+table.res td:first-child { white-space: nowrap; }
+.intro { text-align: left; hyphens: manual; }

@@ -66,7 +66,7 @@ def season_from(path):
 
 # Competition names for the catch-all folder of other cups, from the article title.
 COMPETITIONS = [
-    ("play-offs", "League play-offs"), ("Charity_Shield", "Charity Shield"),
+    ("War_Cup", "War Cup"), ("play-offs", "League play-offs"), ("Charity_Shield", "Charity Shield"),
     ("Champions_League", "European Cup"), ("UEFA_Cup", "UEFA Cup"),
     ("Intertoto", "Intertoto Cup"), ("Full_Members", "Full Members' Cup"),
     ("Anglo-Scottish", "Anglo-Scottish Cup"), ("League_Cup", "League Cup"), ("EFL_Cup", "League Cup"),
@@ -226,6 +226,8 @@ def extract(path, competition):
             continue
         if competition == "Charity Shield" and not rnd:
             rnd = "Match"  # a single match, with no round headings in its article
+        if not rnd and os.path.basename(path).endswith("_final.html"):
+            rnd = "Final"  # an article about one final
         if not ties or not rnd:
             continue
         for tie in ties:
@@ -242,7 +244,7 @@ def extract(path, competition):
             if "replay" in sub.lower() or tie.get("replay"):
                 stage += " replay"
             neutral = (re.search(r"semi|final", rnd, re.I) and not re.search(r"quarter", rnd, re.I)
-                       or competition == "Charity Shield")
+                       or competition in ("Charity Shield", "War Cup"))
             out.append({
                 "season": season,
                 "date": tie["date"],
@@ -286,7 +288,7 @@ def extract(path, competition):
         del r["_home"]
         # A one-off match belongs to the season its date falls in: the 1912 Charity Shield was
         # played in May, at the end of 1911-12, not in the summer before the next season.
-        if competition == "Charity Shield" and r["date"]:
+        if (competition == "Charity Shield" or path.endswith("_final.html")) and r["date"]:
             y, mth = int(r["date"][:4]), int(r["date"][5:7])
             start = y if mth >= 7 else y - 1
             r["season"] = f"{start}-{(start + 1) % 100:02d}"

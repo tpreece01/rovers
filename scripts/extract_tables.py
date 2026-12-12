@@ -93,7 +93,7 @@ def table(clubs, matches, upto):
 
 
 def main(cache, specs):
-    os.makedirs(os.path.join(ROOT, "data", "tables"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "data", "tables"), exist_ok=True)  # noqa: also *_results.csv
     published = {r["season"]: r for r in csv.DictReader(open(os.path.join(ROOT, "data", "seasons.csv")))}
     for spec in specs:
         season, date = spec.split(":")
@@ -106,6 +106,17 @@ def main(cache, specs):
                                               "goals_for", "goals_against", "goal_average", "points"])
             w.writeheader()
             w.writerows(rows)
+        if date != "final":
+            # The division's results on the last day games were played up to the date: the
+            # "today's results" column of a Saturday sports paper.
+            played = [m for m in all_matches(page) if m["h"] in clubs and m["a"] in clubs
+                      and m["d"] <= date and m["hg"] not in ("", None)]
+            day = max(m["d"] for m in played)
+            with open(path.replace(".csv", "_results.csv"), "w", newline="", encoding="utf-8") as f:
+                w = csv.writer(f)
+                w.writerow(["date", "home", "home_goals", "away", "away_goals"])
+                for m in sorted((m for m in played if m["d"] == day), key=lambda m: m["h"]):
+                    w.writerow([m["d"], m["h"], m["hg"], m["a"], m["ag"]])
         ours = next(r for r in rows if r["club"] == CLUB)
         note = ""
         if date == "final":

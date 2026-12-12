@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} — Rovers Sports Pink · Diamond Jubilee Special, 1950</title>
+<meta name="description" content="{{ description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Courier+Prime&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="sheet">
+<header>
+  <div class="ears">
+    <div class="ear">Final<b>Results</b>Every Ground</div>
+    <div class="mast">
+      <p class="over">Blackburn Rovers Football Club</p>
+      <h1>Rovers <span class="pink">Sports Pink</span></h1>
+      <p class="tag">The Official Saturday Night Football Edition · All the Day’s Results and Tables</p>
+    </div>
+    <div class="ear">Price<b>2d.</b>Sat. Night</div>
+  </div>
+  <div class="jubilee-band">★ Diamond Jubilee Special · <span>1875 — 75 Years — 1950</span> ★</div>
+  <div class="dateline"><span>No. 2,614</span><span>Saturday, November 4, 1950</span><span>Final Edition · 6.45 p.m.</span><span>Ewood Park, Blackburn</span></div>
+</header>
+
+<nav class="inside" aria-label="Pages">
+  <span class="lbl">Inside</span>
+  {%- for p in pages1950 %}
+  <a href="{{ p.file }}"{% if page.filePathStem == "/1950/" + p.slug %} aria-current="page"{% endif %}><b>{{ loop.index }}</b>{{ p.title }}</a>
+  {%- endfor %}
+</nav>
+
+<main>
+{{ content | safe }}
+</main>
+
+<footer class="imprint">
+  <p>Printed and published for Blackburn Rovers Football Club Ltd., Ewood Park, Blackburn, and sent down the wire to every subscribing set in the North-West. Registered at the G.P.O. as a newspaper.</p>
+  <p class="modern">A work of affectionate imagination: the Club’s “official website” as it might have looked in 1950, styled as a Saturday-night football special. The history, players, grounds and colours follow the Club’s record, and every result, table and figure is drawn from this project’s results database (englishfootballleaguetables.co.uk and Wikipedia) as it stood on the evening of 4 November 1950. The match reports are written without names the sources do not give; the advertisements, competitions and souvenir prices are invented for the occasion. Photograph of <a href="https://commons.wikimedia.org/wiki/File:Bob_Crompton.jpg">Bob Crompton</a>: public domain, via Wikimedia Commons. <a href="../">Return to the present day</a>.</p>
+</footer>
+</div>
+</body>
+</html>
