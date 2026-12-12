@@ -1,0 +1,96 @@
+---
+title: "Stats Zone"
+description: "Blackburn Rovers in numbers at 125: every League season from 1888-89 to 1999-2000, record wins and defeats, the Burnley derby and the 1994-95 Premier League table."
+---
+{%- set e = editions["2000"] -%}
+{%- set euro = results.matches | where("competition", "European Cup") -%}
+{%- set uefa = results.matches | where("competition", "UEFA Cup") -%}
+<p class="crumb"><a href="home.html">Home</a> » Stats Zone</p>
+<h1 class="pagehead">Stats Zone <small>125 years in numbers</small></h1>
+
+<div class="stats4">
+  <div class="stat"><b>{{ e.league.played | commas }}</b>League games<br><small>W{{ e.league.won }} D{{ e.league.drawn }} L{{ e.league.lost }}</small></div>
+  <div class="stat"><b>{{ e.league.goals_for | commas }}</b>League goals scored</div>
+  <div class="stat"><b>{{ e.faCup.played }}</b>FA Cup ties<br><small>won {{ e.faCup.won }}</small></div>
+  <div class="stat"><b>{{ e.divisions["First Division"] + e.divisions["Second Division"] + e.divisions["Third Division"] }}</b>peacetime League seasons<br><small>{{ e.divisions["First Division"] }} top flight · {{ e.divisions["Second Division"] }} second · {{ e.divisions["Third Division"] }} third</small></div>
+</div>
+
+<div class="twocol">
+<div class="main">
+  <div class="scroll">
+  <table class="grid">
+    <caption>Every League season, 1888-89 to 1999-2000</caption>
+    <thead><tr><th>Season</th><th>Division</th><th class="n">Pos</th><th class="n">P</th><th class="n">W</th><th class="n">D</th><th class="n">L</th><th class="n">F</th><th class="n">A</th><th class="n">Pts</th></tr></thead>
+    <tbody>
+    {%- for s in e.seasons %}
+      {%- if s.division in ["Football League", "First Division", "Second Division", "Third Division", "Premier League"] and s.season != "1939-40" %}
+      <tr{% if s.position == "1" %} class="champ"{% endif %}><td>{{ s.season | season }}</td><td>{{ s.division }}</td><td class="n">{{ s.position }}</td><td class="n">{{ s.played }}</td><td class="n">{{ s.won }}</td><td class="n">{{ s.drawn }}</td><td class="n">{{ s.lost }}</td><td class="n">{{ s.goals_for }}</td><td class="n">{{ s.goals_against }}</td><td class="n">{{ s.points }}</td></tr>
+      {%- else %}
+      <tr class="war"><td>{{ s.season | season }}</td><td colspan="9">{{ "Abandoned after three games: war declared" if s.season == "1939-40" else "Wartime: " + s.division + ", " + (s.position | ordinal) }}</td></tr>
+      {%- endif %}
+    {%- endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Champions highlighted. Before 1892 there was one division, the Football League. The First Division of 1992-93 onwards is the second tier, below the Premier League.</p>
+
+  <table class="grid" id="pl95" style="margin-top:12px">
+    <caption>FA Carling Premiership 1994-95: Final Table</caption>
+    <thead><tr><th class="n">#</th><th>Team</th><th class="n">P</th><th class="n">W</th><th class="n">D</th><th class="n">L</th><th class="n">F</th><th class="n">A</th><th class="n">GD</th><th class="n">Pts</th></tr></thead>
+    <tbody>
+    {%- for r in e.finalTables["1994-95"] %}
+      <tr{% if r.club == "Blackburn Rovers" %} class="ours"{% endif %}><td class="n">{{ r.position }}</td><td>{{ r.club }}</td><td class="n">{{ r.played }}</td><td class="n">{{ r.won }}</td><td class="n">{{ r.drawn }}</td><td class="n">{{ r.lost }}</td><td class="n">{{ r.goals_for }}</td><td class="n">{{ r.goals_against }}</td><td class="n">{{ "+" if r.goal_difference > 0 }}{{ r.goal_difference }}</td><td class="n"><b>{{ r.points }}</b></td></tr>
+    {%- endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="side">
+  <div class="panel">
+    <h3>Biggest League Wins</h3>
+    <table class="grid"><tbody>
+    {%- for m in e.bigWins %}
+      <tr><td>{{ m.opponent }} ({{ m.venue | lower }}), {{ m.date | year }}</td><td class="n w">{{ m | score }}</td></tr>
+    {%- endfor %}
+    </tbody></table>
+  </div>
+  <div class="panel">
+    <h3>Heaviest League Defeats</h3>
+    <table class="grid"><tbody>
+    {%- for m in e.bigDefeats %}
+      <tr><td>{{ m.opponent }} ({{ m.venue | lower }}), {{ m.date | year }}</td><td class="n l">{{ m | score }}</td></tr>
+    {%- endfor %}
+    </tbody></table>
+  </div>
+  <div class="panel red">
+    <h3>The East Lancs Derby</h3>
+    <div class="in">
+      <p>Rovers v Burnley, all competitions: played {{ e.burnley.played }}, <b>Rovers won {{ e.burnley.won }}</b>, drawn {{ e.burnley.drawn }}, Burnley won {{ e.burnley.lost }}.</p>
+      <p>Goals: Rovers {{ e.burnley.goals_for }}, Burnley {{ e.burnley.goals_against }}.</p>
+    </div>
+  </div>
+  <div class="panel">
+    <h3>Rovers in Europe</h3>
+    <table class="grid"><tbody>
+    {%- set comp = "" %}
+    {%- for m in uefa.concat(euro) | sort(false, false, "sortKey") %}{% if m.sortKey < e.date %}
+      {%- set c = ("Champions League " if m.competition == "European Cup" else "UEFA Cup ") + (m.season | season) %}
+      {%- if c != comp %}{% set comp = c %}<tr class="mon"><td colspan="2">{{ c }}</td></tr>{% endif %}
+      <tr><td>{{ m.opponent }} ({{ m.venue | lower }})</td><td class="n {{ m | outcome | lower }}">{{ m | score }}</td></tr>
+    {%- endif %}{% endfor %}
+    </tbody></table>
+  </div>
+  <div class="panel">
+    <h3>Most Played Opponents</h3>
+    <table class="grid"><tbody>
+    {%- for o in e.opponents %}
+      <tr><td>{{ o[0] }}</td><td class="n">{{ o[1] }}</td></tr>
+    {%- endfor %}
+    </tbody></table>
+  </div>
+  <div class="panel">
+    <h3>Every Game</h3>
+    <div class="in"><p>In all competitions in our records, Rovers have played <b>{{ e.all.played | commas }}</b> games: won {{ e.all.won | commas }}, drawn {{ e.all.drawn | commas }}, lost {{ e.all.lost | commas }}, and scored {{ e.all.goals_for | commas }} goals.</p></div>
+  </div>
+</div>
+</div>

@@ -4,7 +4,7 @@ Imagined "official websites" of Blackburn Rovers, one for each anniversary of th
 (founded 5 November 1875). Each one is styled as the internet might have looked in its year.
 They are built from one shared database of the club's results.
 
-There are four editions so far, each dated on the club's birthday, 5 November:
+There are five editions so far, each dated on the club's birthday, 5 November:
 
 | Edition | Styled as | Pages |
 | --- | --- | --- |
@@ -12,10 +12,11 @@ There are four editions so far, each dated on the club's birthday, 5 November:
 | [1925](src/1925/), the Golden Jubilee | An Art Deco wireless weekly, *The Rovers Wireless Pictorial* | 7 |
 | [1950](src/1950/), the Diamond Jubilee | A Saturday-night football special, the *Rovers Sports Pink* | 7 |
 | [1975](src/1975/), the Centenary | **ROVERTEXT**, a teletext service on a 1970s colour set | 131 |
+| [2000](src/2000/), the 125th anniversary | **Rovers Online**, a dot-com portal with a skip-intro splash, news ticker and Megastore | 9 |
 
 Each edition knows only what had happened by its own date: its results, League tables and
-records are worked out from the database as they stood that day. Editions for 2000 and 2025,
-and pages for milestone seasons, are planned.
+records are worked out from the database as they stood that day. An edition for 2025, and pages
+for milestone seasons, are planned.
 
 ## Building
 
@@ -51,9 +52,10 @@ the root of the site; their old addresses (`players.html` and so on) now forward
 | `src/_data/results.js` | Loads the CSVs for templates as `results.matches`, `results.seasons` and `results.bySeason` |
 | `src/_data/editions.js` | Each anniversary edition's figures as they stood on its date: the season so far, tables, records |
 | `src/_data/rovertext.js` | Builds every ROVERTEXT page of the 1975 edition from the database |
-| `src/_includes/` | One layout per edition (`1900.njk`, `1925.njk`, `1950.njk`, `1975.njk`) |
+| `src/_data/details2000.json` | Scorers and crowds for the 2000 edition's games, which the database does not hold |
+| `src/_includes/` | One layout per edition (`1900.njk` … `2000.njk`) |
 | `src/index.njk` | The present-day landing page |
-| `src/1900/` … `src/1975/` | Each edition's pages, CSS, and illustrations or photographs |
+| `src/1900/` … `src/2000/` | Each edition's pages, CSS, and illustrations or photographs |
 
 ### The 1900 edition
 

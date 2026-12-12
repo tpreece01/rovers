@@ -1,0 +1,43 @@
+---
+title: "Megastore"
+description: "The Rovers Megastore at Ewood Park: 125th anniversary souvenirs, replica kits and gifts, 2000-01."
+products:
+  - { img: "shirt", name: "Home Shirt 2000-01", text: "Blue and white halves. Adult sizes S-XXL.", price: "£39.99" }
+  - { img: "shirt", name: "Junior Home Shirt", text: "Ages 4-13.", price: "£29.99" }
+  - { img: "away", name: "Training Top", text: "Black with gold bands.", price: "£24.99" }
+  - { img: "scarf", name: "125th Anniversary Scarf", text: "Woven, with “125” and both dates.", price: "£9.99", isNew: true }
+  - { img: "mug", name: "125th Anniversary Mug", text: "Fine bone china, gift boxed.", price: "£6.99", isNew: true }
+  - { img: "book", name: "Rovers 125: The Official History", text: "Hardback, illustrated.", price: "£16.99", isNew: true }
+  - { img: "video", name: "Champions! 1994-95", text: "Season review on VHS.", price: "£12.99" }
+  - { img: "cdrom", name: "Rovers 125 CD-ROM", text: "Every season, quizzes and screensavers. Windows 95/98.", price: "£19.99", isNew: true }
+  - { img: "cap", name: "Baseball Cap", text: "Embroidered badge. One size.", price: "£8.99" }
+  - { img: "mousemat", name: "Rovers Online Mouse Mat", text: "For your PC.", price: "£4.99" }
+  - { img: "bear", name: "Rovers Bear", text: "Wearing the home kit.", price: "£12.99" }
+  - { img: "pennant", name: "Pennant", text: "Felt, with gold fringe.", price: "£3.50" }
+---
+<p class="crumb"><a href="home.html">Home</a> » Megastore</p>
+<h1 class="pagehead">The Megastore <small>at Ewood Park</small></h1>
+
+<div class="basket">
+  <b>ONLINE ORDERING COMING SOON!</b> Until then, all items are available from the Megastore at Ewood Park and by mail order from the club. Prices include VAT.
+</div>
+
+<h2 style="font-size:13px;color:#002a80;margin:12px 0 6px">125th Anniversary Collection and Gifts</h2>
+<div class="products">
+{%- for p in products %}
+  <div class="product">
+    <img src="img/{{ p.img }}.svg" width="120" height="100" alt="">
+    <h4>{{ p.name }}{% if p.isNew %} <span class="new">NEW</span>{% endif %}</h4>
+    <p>{{ p.text }}</p>
+    <p class="price">{{ p.price }}</p>
+  </div>
+{%- endfor %}
+</div>
+
+<div class="panel" style="margin-top:12px">
+  <h2>Season Tickets 2001-02</h2>
+  <div class="in" style="display:flex;gap:10px;align-items:center">
+    <img src="img/ticket.svg" width="120" height="100" alt="">
+    <p>Details of next season’s season tickets will be announced in the spring. Watch this space!</p>
+  </div>
+</div>

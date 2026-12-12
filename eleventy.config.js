@@ -61,6 +61,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("season", (s) => String(s).replace("-", "–"));
   // Score from Rovers' side: "3–1"
   eleventyConfig.addFilter("score", (m) => `${m.goals_for}–${m.goals_against}`);
+  // 4060 -> "4,060"
+  eleventyConfig.addFilter("commas", (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","));
   // Find a club's row in a table
   eleventyConfig.addFilter("rowFor", (table, club) => (table || []).find((r) => r.club === club));
   eleventyConfig.addFilter("last", (a) => (a && a.length ? a[a.length - 1] : null));

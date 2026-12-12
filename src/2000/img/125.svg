@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 74" width="168" height="74">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset=".5" stop-color="#ffcc00"/><stop offset="1" stop-color="#b08000"/></linearGradient></defs>
+  <text x="4" y="52" font-family="Arial Black,Arial" font-weight="bold" font-size="54" fill="url(#g)" stroke="#5a4000" stroke-width="1" letter-spacing="-3">125</text>
+  <text x="112" y="26" font-family="Verdana,Arial" font-weight="bold" font-size="12" fill="#fff">YEARS</text>
+  <text x="112" y="42" font-family="Verdana,Arial" font-size="10" fill="#ffcc00">1875</text>
+  <text x="112" y="54" font-family="Verdana,Arial" font-size="10" fill="#ffcc00">2000</text>
+  <text x="4" y="68" font-family="Verdana,Arial" font-size="9" fill="#cfe0ff" letter-spacing="1">ANNIVERSARY</text>
+</svg>

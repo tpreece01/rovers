@@ -87,12 +87,19 @@ def table_row(page):
     return None
 
 
+# The 1957-58 page's table header names the wrong division (Rovers were in the Second Division
+# that season and finished runners-up). Corrections for headers like this go here.
+DIVISION_FIXES = {"1957-58": "Second Division"}
+
+
 def main(cache):
     matches, seasons = [], []
     for path in sorted(glob.glob(os.path.join(cache, "f*.html"))):
         season = season_of(path)
         page = open(path, encoding="utf-8", errors="replace").read()
         row = table_row(page)
+        if row and season in DIVISION_FIXES:
+            row["division"] = DIVISION_FIXES[season]
         division = row["division"] if row else ""
         for m in matches_in(page):
             home = m["h"] == CLUB

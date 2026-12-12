@@ -35,9 +35,9 @@ files. The site's pages read these files when they are built (see `src/_data/res
 
 | Period or competition | Matches | Coverage | Source |
 | --- | --- | --- | --- |
-| Football League, 1888–89 to 2025–26 | 5,132 | **Complete**: every match, date and score, checked against each season's final table. No scorers or crowds. | englishfootballleaguetables.co.uk |
+| Football League, 1888–89 to 2025–26 | 5,132 | **Complete**: every match, date and score, checked against each season's final table. No scorers or crowds. The source's page for 1957–58 names the wrong division; `extract_league.py` corrects it to the Second Division. | englishfootballleaguetables.co.uk |
 | FA Cup, 1879–80 onwards | 427 | **Complete**. 17 ties of the 1990s and 2000s have no date in the source; 19 more carry only the date of their round. Few crowds. | Wikipedia, one article per season |
-| League Cup, 1960–61 onwards | 190 | **Complete**. 23 ties have no date in the source. | Wikipedia, one article per season |
+| League Cup, 1960–61 onwards | 194 | **Mostly complete**. The per-season competition articles skip the early two-legged rounds in some seasons of the 1990s and 2000s, so a few of Rovers' first- and second-round ties are missing. The four for 2000–01 have been added by hand from the club's season article, in `league-cup-early-rounds.csv`, which the extraction script does not overwrite. 23 ties have no date in the source. | Wikipedia, one article per season |
 | Europe, 1994–95 to 2007–08 | 30 | **Complete**, with crowds. Most have no date. | Wikipedia: *Blackburn Rovers F.C. in European football*, with dates from the per-season articles where they give them |
 | Anglo-Scottish Cup, 1975–81 | 22 | **Complete**, mostly undated | The same article |
 | Play-offs, Charity Shields, Full Members' Cup, War Cup final | 27 | Complete for the seasons the club took part (the 1940 War Cup final only; the earlier wartime rounds are not included) | Wikipedia, one article per competition season |
@@ -92,11 +92,13 @@ division (not just Rovers'), using the downloaded englishfootballleaguetables.co
 
 ```bash
 python3 -I scripts/extract_tables.py CACHE/eflt 1925-26:1925-11-05 1924-25:final
+python3 -I scripts/extract_tables.py CACHE/eflt 2000-01:2000-11-04 1999-00:final 1994-95:final
 ```
 
 It writes `tables/SEASON_DATE.csv` (or `SEASON_final.csv`) with columns `position, club, played,
-won, drawn, lost, goals_for, goals_against, goal_average, points`, ranked on two points for a win
-and goal average. For a date it also writes `tables/SEASON_DATE_results.csv`: every result in the
+won, drawn, lost, goals_for, goals_against, goal_average, goal_difference, points`, ranked by the
+rules of the season: two points for a win until 1980–81 and three from 1981–82; goal average
+until 1975–76, then goal difference and goals scored. For a date it also writes `tables/SEASON_DATE_results.csv`: every result in the
 division on the last day of matches before that date. Final tables are checked against the
 club's row in `seasons.csv`.
 

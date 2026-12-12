@@ -6,9 +6,10 @@ Usage: python3 -I scripts/extract_tables.py CACHE SEASON:DATE [SEASON:DATE ...]
 
 For each pair, reads the cached englishfootballleaguetables.co.uk page for the season (see
 fetch_league_pages.sh), finds the clubs in Rovers' division, counts every match between them
-played on or before the date, and writes data/tables/SEASON_DATE.csv. Two points for a win, and
-clubs level on points are separated by goal average (goals for divided by goals against), as
-the League did until 1976. For "final" tables the script also checks Rovers' row against the
+played on or before the date, and writes data/tables/SEASON_DATE.csv, under the rules of the
+day: two points for a win until 1980-81 and three from 1981-82; clubs level on points separated
+by goal average (goals for divided by goals against) until 1975-76, and by goal difference, then
+goals scored, from 1976-77. For "final" tables the script also checks Rovers' row against the
 season's published table and says if they differ.
 """
 import csv
@@ -59,7 +60,10 @@ def all_matches(page):
     return out
 
 
-def table(clubs, matches, upto):
+def table(clubs, matches, upto, season):
+    first_year = int(season[:4])
+    win = 3 if first_year >= 1981 else 2
+    use_difference = first_year >= 1976
     rows = {c: {"club": c, "played": 0, "won": 0, "drawn": 0, "lost": 0,
                 "goals_for": 0, "goals_against": 0, "points": 0} for c in clubs}
     for m in matches:
@@ -75,7 +79,7 @@ def table(clubs, matches, upto):
             r["goals_against"] += a
             if f > a:
                 r["won"] += 1
-                r["points"] += 2
+                r["points"] += win
             elif f == a:
                 r["drawn"] += 1
                 r["points"] += 1
@@ -85,10 +89,14 @@ def table(clubs, matches, upto):
     def average(r):
         return r["goals_for"] / r["goals_against"] if r["goals_against"] else float("inf")
 
-    ordered = sorted(rows.values(), key=lambda r: (-r["points"], -average(r), -r["goals_for"], r["club"]))
+    def tiebreak(r):
+        return r["goals_for"] - r["goals_against"] if use_difference else average(r)
+
+    ordered = sorted(rows.values(), key=lambda r: (-r["points"], -tiebreak(r), -r["goals_for"], r["club"]))
     for i, r in enumerate(ordered, 1):
         r["position"] = i
         r["goal_average"] = f"{average(r):.3f}" if r["goals_against"] else ""
+        r["goal_difference"] = r["goals_for"] - r["goals_against"]
     return ordered
 
 
@@ -99,11 +107,11 @@ def main(cache, specs):
         season, date = spec.split(":")
         page = page_for(cache, season)
         clubs, division = division_clubs(page)
-        rows = table(clubs, all_matches(page), None if date == "final" else date)
+        rows = table(clubs, all_matches(page), None if date == "final" else date, season)
         path = os.path.join(ROOT, "data", "tables", f"{season}_{date}.csv")
         with open(path, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=["position", "club", "played", "won", "drawn", "lost",
-                                              "goals_for", "goals_against", "goal_average", "points"])
+                                              "goals_for", "goals_against", "goal_average", "goal_difference", "points"])
             w.writeheader()
             w.writerows(rows)
         if date != "final":

@@ -1,0 +1,75 @@
+---
+title: "Jack Walker 1929-2000"
+description: "Rovers Online pays tribute to Jack Walker, the Blackburn steel man who took Blackburn Rovers from the Second Division to the Premier League title. He died on 17 August 2000."
+---
+{%- set e = editions["2000"] -%}
+{%- set t95 = e.finalTables["1994-95"] -%}
+<p class="crumb"><a href="home.html">Home</a> » Jack Walker 1929-2000</p>
+<div class="tribute">
+  <img src="img/candle.svg" width="60" height="90" alt="">
+  <h1>JACK WALKER</h1>
+  <p class="years">19 May 1929 – 17 August 2000</p>
+  <p>Rovers’ greatest supporter</p>
+</div>
+
+<div class="twocol" style="margin-top:12px">
+<div class="main">
+  <div class="panel">
+    <h2>A Blackburn Man</h2>
+    <div class="in">
+      <p>Jack Walker was born in Blackburn in 1929, the youngest of three children. He left school at 13, worked as a sheet-metal worker, and was called up as a craftsman in the Royal Electrical and Mechanical Engineers.</p>
+      <p>His father Charles died in 1951, and Jack took over the family sheet-metal business. He built it up from a back-street scrap firm into Walkersteel. By 1990 it was the largest steel stockholder in Britain, with 3,400 people at 50 sites.</p>
+      <p>In 1988 Walkersteel provided the steel for the new Riverside Stand at Ewood Park. Then, in January 1991, Jack took full control of Blackburn Rovers.</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>From the Second Division to Champions</h2>
+    <div class="in">
+      <p>When Jack took over, Rovers were halfway through the 1990-91 season and only just above the Second Division relegation places. They had not played top-flight football since 1966.</p>
+      <ul class="timeline">
+        <li><b>Oct 1991</b><span>Kenny Dalglish becomes manager.</span></li>
+        <li><b>May 1992</b><span>Promoted through the play-offs. Rovers beat Derby County in the semi-final, then a 1-0 win over Leicester City at Wembley puts Rovers into the new Premier League.</span></li>
+        <li><b>Jul 1992</b><span>Alan Shearer joins from Southampton for an English record £3.6 million.</span></li>
+        <li><b>1993-94</b><span>Runners-up in the Premier League.</span></li>
+        <li><b>Jul 1994</b><span>Chris Sutton signs from Norwich City for £5 million, a new English record.</span></li>
+        <li><b>Aug 1994</b><span>The Jack Walker Stand opens. Rebuilding Ewood Park cost more than £20 million.</span></li>
+        <li class="big"><b>1995</b><span><b>Champions of England</b> for the first time in 81 years: {{ t95[0].points }} points, one ahead of Manchester United.</span></li>
+        <li><b>1995-96</b><span>Rovers play in the European Champions League.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>“Think Big”</h2>
+    <div class="in">
+      <p>That was Jack’s motto. He paid for a new Ewood Park, an all-seater stadium for more than 30,000 people, and for a new training ground and youth academy at Brockhall. It is all here for the players who will follow.</p>
+      <p>Jack wanted to see his club back in the Premier League. This season the team are playing to finish the job for him.</p>
+    </div>
+  </div>
+</div>
+
+<div class="side">
+  <div class="panel gold">
+    <h3>1994-95 Final Table</h3>
+    <table class="grid">
+      <thead><tr><th class="n">#</th><th>Team</th><th class="n">Pts</th></tr></thead>
+      <tbody>
+      {%- for r in t95 %}{% if loop.index <= 6 %}
+        <tr{% if r.club == "Blackburn Rovers" %} class="ours"{% endif %}><td class="n">{{ r.position }}</td><td>{{ r.club }}</td><td class="n">{{ r.points }}</td></tr>
+      {%- endif %}{% endfor %}
+      </tbody>
+    </table>
+    <p class="note" style="padding:3px 6px;margin:0"><a href="stats.html#pl95">Full table in the Stats Zone</a></p>
+  </div>
+  <div class="panel">
+    <h3>Jack Walker Facts</h3>
+    <div class="in">
+      <p><b>Born:</b> Blackburn, 19 May 1929</p>
+      <p><b>Took control of Rovers:</b> January 1991</p>
+      <p><b>Managers:</b> Don Mackay, Kenny Dalglish, Ray Harford, Roy Hodgson, Brian Kidd, Graeme Souness</p>
+      <p><b>Motto:</b> “Think big”</p>
+    </div>
+  </div>
+</div>
+</div>

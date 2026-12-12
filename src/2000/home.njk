@@ -1,0 +1,109 @@
+---
+title: "Home"
+description: "Rovers Online, Sunday 5 November 2000: Blackburn Rovers are 125 years old today. Rovers beat Stockport County 2-1 and lie eighth in Division One."
+---
+{%- set e = editions["2000"] -%}
+{%- set g = e.current.played | last -%}
+{%- set d = details2000[g.date] -%}
+{%- set nextGame = e.current.toCome[0] -%}
+{%- set ours = e.table | rowFor("Blackburn Rovers") -%}
+{%- set cup = e.current.played | where("competition", "League Cup") | last -%}
+<div class="twocol">
+<div class="main">
+  <div class="panel red">
+    <h2>Top Story · Sunday 5 November 2000</h2>
+    <div class="in lead">
+      <img class="pic" src="img/crest.svg" width="76" height="88" alt="">
+      <h1>HAPPY BIRTHDAY ROVERS! 125 years young</h1>
+      <p class="date">Posted 00:01, Sunday 5 November 2000</p>
+      <p>On 5 November 1875, a group of young men met at the St Leger Hotel in Blackburn and formed a football club. They called it Blackburn Rovers. <b>Today the club is 125 years old.</b></p>
+      <p>In those 125 years the Rovers have won the FA Cup six times, been champions of England three times, and played at Ewood Park since 1890. This week Rovers Online looks back at all of it: the <a href="history.html">125 Years</a> timeline, every League season in the <a href="stats.html">Stats Zone</a>, and the legends who made the club.</p>
+      <p class="more"><a href="history.html">Read the 125 Years timeline</a></p>
+      <div class="clear"></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Latest Result</h2>
+    <div class="in">
+      <div class="scoreline"><span>ROVERS</span><b>{{ g.goals_for }} - {{ g.goals_against }}</b><span>{{ g.opponent | upper }}</span></div>
+      <p><b>Saturday 4 November · Nationwide League Division One · Ewood Park · Att: {{ d.attendance }}</b></p>
+      <p>Goals from <b>Mark Hughes</b> and <b>Craig Hignett</b> gave Rovers a 2-1 win over {{ g.opponent }}, their fifth League win in a row. Rovers now lie <b>{{ ours.position | ordinal }}</b> in the table, with {{ ours.points }} points from {{ ours.played }} games.</p>
+      <p>The run started with a 2-0 win at Wimbledon on 18 October. Since then, Grimsby, Tranmere and Huddersfield have also been beaten.</p>
+      <p class="more"><a href="fixtures.html">All results, fixtures and the Division One table</a></p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>More News</h2>
+    <div class="in">
+      <div class="story">
+        <h3>Remembering Jack <span class="new">TRIBUTE</span></h3>
+        <p>Jack Walker died on 17 August, aged 71. Our birthday would not be what it is without him. Read our tribute to Rovers’ greatest supporter.</p>
+        <p class="more"><a href="walker.html">Jack Walker 1929-2000</a></p>
+      </div>
+      <div class="story">
+        <h3>Out of the Worthington Cup at Upton Park</h3>
+        <p>Rovers went out of the League Cup in the third round on {{ cup.date | dayMonth }}, losing {{ cup | score }} at {{ cup.opponent }} in front of {{ details2000[cup.date].attendance }}. Earlier rounds saw off Rochdale (7-2 on aggregate) and Portsmouth (5-1 on aggregate).</p>
+      </div>
+      <div class="story">
+        <h3>Captain Flitcroft</h3>
+        <p>Garry Flitcroft is wearing the armband this season. Graeme Souness made him club captain before the campaign kicked off. Meet the whole first-team squad on <a href="squad.html">The Squad</a> page.</p>
+      </div>
+      <div class="story">
+        <h3>Berg is back</h3>
+        <p>Henning Berg has returned to Ewood, three years after leaving for Manchester United. He is one of the last links with the 1995 Championship side.</p>
+      </div>
+      <div class="story">
+        <h3>125th Anniversary range in the Megastore <span class="new blink">NEW!</span></h3>
+        <p>The anniversary scarf, mug and the official history book are in stock now at the Ewood Megastore. <a href="megastore.html">See the full range</a>.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="side">
+  <div class="panel gold">
+    <h3>Next Match</h3>
+    <div class="in" style="text-align:center">
+      <img src="img/ball.svg" width="40" height="40" alt="">
+      <p><b style="font-size:13px">{{ nextGame.opponent }}</b><br>{{ "Ewood Park" if nextGame.venue == "H" else "Away" }}<br>{{ nextGame.date | dayMonth }}</p>
+      <p class="note">Nationwide League Division One</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>Division One · Top 10</h3>
+    <table class="grid">
+      <thead><tr><th class="n">#</th><th>Team</th><th class="n">P</th><th class="n">Pts</th></tr></thead>
+      <tbody>
+      {%- for r in e.table %}{% if loop.index <= 10 %}
+        <tr{% if r.club == "Blackburn Rovers" %} class="ours"{% endif %}><td class="n">{{ r.position }}</td><td>{{ r.club }}</td><td class="n">{{ r.played }}</td><td class="n">{{ r.points }}</td></tr>
+      {%- endif %}{% endfor %}
+      </tbody>
+    </table>
+    <p class="note" style="padding:3px 6px;margin:0"><a href="fixtures.html">Full table</a> · after Sat 4 Nov</p>
+  </div>
+
+  <div class="panel">
+    <h3>Rovers Poll</h3>
+    <form class="in poll" onsubmit="this.querySelector('output').textContent='Thanks for voting! Results in next week’s update.';return false">
+      <p><b>What has been Rovers’ finest hour in 125 years?</b></p>
+      <label><input type="radio" name="v"> 1884-86: three FA Cups in a row</label>
+      <label><input type="radio" name="v"> 1928: the sixth FA Cup</label>
+      <label><input type="radio" name="v"> 1912 and 1914 Champions</label>
+      <label><input type="radio" name="v"> 1995: Premier League Champions</label>
+      <button type="submit">VOTE</button>
+      <output></output>
+    </form>
+  </div>
+
+  <div class="panel">
+    <h3>Rovers on the Net</h3>
+    <div class="in">
+      <p>Fan sites, mailing lists and message boards are coming soon to our <b>Links</b> page.</p>
+      <p>Bookmark this page! Press <b>Ctrl+D</b>.</p>
+    </div>
+  </div>
+</div>
+</div>

@@ -9,7 +9,8 @@
 //   league, faCup, all                  P W D L F A totals to date
 //   bigWins, bigDefeats                 the five biggest League wins and defeats to date
 //   seasons                             every completed League season, with its final record
-//   divisions                           seasons spent in each division
+//   divisions                           seasons spent in each tier (top flight = "First Division")
+//   finalTables                         other final tables an edition asks for (its "extra" seasons)
 //   burnley                             the record against Burnley in all competitions
 //   opponents                           the five clubs played most often
 
@@ -21,6 +22,8 @@ const EDITIONS = {
   "1925": { date: "1925-11-05", season: "1925-26", previousSeason: "1924-25" },
   "1950": { date: "1950-11-05", season: "1950-51", previousSeason: "1949-50" },
   "1975": { date: "1975-11-05", season: "1975-76", previousSeason: "1974-75" },
+  // 5 November 2000 was a Sunday: the table is the one after Saturday's games.
+  "2000": { date: "2000-11-05", tableDate: "2000-11-04", season: "2000-01", previousSeason: "1999-00", extra: ["1994-95"] },
 };
 
 function readTable(name) {
@@ -57,11 +60,16 @@ export default function () {
     const done = seasons.filter((s) => s.league && s.season < e.season && Number(s.league.played) > 0);
     const divisions = {};
     // Peacetime seasons only: the wartime regional leagues are not counted as divisions.
-    const PEACETIME = ["Football League", "First Division", "Second Division", "Third Division"];
+    // From 1992 the top division is the Premier League, and the old Second Division became the
+    // First Division: count seasons by tier, not by name.
+    const PEACETIME = ["Football League", "First Division", "Second Division", "Third Division", "Premier League"];
     for (const s of done) {
       // 1939-40 was abandoned after three games when war broke out; it is not counted as a season.
       if (s.season === "1939-40") continue;
-      const d = s.league.division === "Football League" ? "First Division" : s.league.division;
+      const tier = s.league.division === "Football League" || s.league.division === "Premier League" ? 1
+        : s.league.division === "First Division" ? (s.season >= "1992-93" ? 2 : 1)
+        : s.league.division === "Second Division" ? (s.season >= "1992-93" ? 3 : 2) : 3;
+      const d = ["", "First Division", "Second Division", "Third Division"][tier];
       if (PEACETIME.includes(s.league.division)) divisions[d] = (divisions[d] || 0) + 1;
     }
     const counts = {};
@@ -74,8 +82,9 @@ export default function () {
         // Only League fixtures are known in advance; later cup ties had not yet been drawn.
         toCome: thisSeason.filter((m) => m.sortKey >= e.date && m.competition === "League"),
       },
-      table: readTable(`${e.season}_${e.date}`),
-      dayResults: readTable(`${e.season}_${e.date}_results`),
+      table: readTable(`${e.season}_${e.tableDate || e.date}`),
+      dayResults: readTable(`${e.season}_${e.tableDate || e.date}_results`),
+      finalTables: Object.fromEntries((e.extra || []).map((s) => [s, readTable(`${s}_final`)])),
       previousTable: readTable(`${e.previousSeason}_final`),
       league: totals(league),
       faCup: totals(before.filter((m) => m.competition === "FA Cup")),
