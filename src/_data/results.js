@@ -35,13 +35,28 @@ const NUMBERS = ["goals_for", "goals_against", "played", "won", "drawn", "lost",
 
 export default function () {
   const matchDir = path.join(DATA, "matches");
-  const matches = fs.readdirSync(matchDir)
-    .filter((f) => f.endsWith(".csv"))
-    .flatMap((f) => readCsv(path.join(matchDir, f)));
+  const matches = [];
+  for (const f of fs.readdirSync(matchDir).filter((f) => f.endsWith(".csv")).sort()) {
+    // Each file lists a season's games in order, round by round. A game without a known date
+    // sorts just after the dated game before it in its file (or at the start of its season if
+    // none), so undated cup ties keep their place. An undated final with nothing dated before
+    // it (the Lancashire Cup finals) goes to the end of its season.
+    let lastSeason = "", lastKey = "", dated = false;
+    for (const m of readCsv(path.join(matchDir, f))) {
+      if (m.season !== lastSeason) {
+        lastSeason = m.season; dated = false;
+        lastKey = `${m.season.slice(0, 4)}-07-00`;
+      }
+      if (!m.date && !dated && /final/i.test(m.round)) lastKey = `${Number(m.season.slice(0, 4)) + 1}-06-00`;
+      if (m.date) dated = true;
+      m.sortKey = m.date || `${lastKey}~`;
+      if (m.date) lastKey = m.date;
+      else lastKey = m.sortKey;
+      matches.push(m);
+    }
+  }
   for (const m of matches) for (const k of NUMBERS) if (k in m && m[k] !== "") m[k] = Number(m[k]);
-  // Matches without a known date (some cup finals) sort to the end of their season.
-  const sortKey = (m) => m.date || `${Number(m.season.slice(0, 4)) + 1}-99`;
-  matches.sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+  matches.sort((a, b) => a.sortKey.localeCompare(b.sortKey));
 
   const summaries = Object.fromEntries(
     readCsv(path.join(DATA, "seasons.csv")).map((s) => [s.season, s]));

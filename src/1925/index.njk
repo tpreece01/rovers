@@ -1,0 +1,120 @@
+---
+title: "Golden Jubilee Number"
+description: "The Golden Jubilee of the Blackburn Rovers Football Club, 1875 to 1925: fifty years of the blue and white, with the latest news from Ewood Park."
+---
+{%- set e = editions["1925"] -%}
+{%- set lastGame = e.current.played | last -%}
+{%- set nextGame = e.current.toCome[0] -%}
+{%- set ours = e.table | rowFor("Blackburn Rovers") -%}
+{%- set cupRun = e.previousSeason and results.bySeason[e.previousSeason].matches | where("competition", "FA Cup") -%}
+<div class="kicker">5th November, 1875 — 5th November, 1925</div>
+<h2 class="headline">Fifty Years of the Blue &amp; White</h2>
+<p class="deck">The Rovers keep their Golden Jubilee to-day. — Five times Winners of the English Cup, twice Champions of the League, and Founders of that League besides. — A Half-Century recalled for every Listener.</p>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+  <article class="s8">
+    <div class="cols">
+      <p>Fifty years ago this evening a handful of young men, most of them lately come home from the public schools, met at the St. Leger Hotel in King William Street and resolved, under the guidance of Mr. John Lewis, to form a football club for Blackburn. They had no ground, no money to speak of and no opponents worth the name; they had a set of blue and white jerseys and a great deal of confidence. To-night their Club keeps its Golden Jubilee as one of the most famous in the land.</p>
+      <p>The record needs no embroidery. The English Cup came to Blackburn in <b>1884</b>, <b>1885</b> and <b>1886</b> — three years in succession, a feat for which the Association struck a special silver shield — and again in <b>1890</b> and <b>1891</b>. In 1888 the Rovers were among the twelve clubs that founded the <b>Football League</b>, and they have never once been out of its First Division since.</p>
+      <p>The Club’s finest hours in that League came on the eve of the War. Under Mr. Robert Middleton the Rovers were <b>Champions in 1911–12</b>, and <b>Champions again in 1913–14</b>, with Crompton at back, Shea and Latheron at inside forward, and a side the equal of any in the kingdom. That same spring of 1912 brought the Charity Shield to Ewood as well.</p>
+      <p>Then came the War, and the long silence of the football fields. Many Rovers men went to the Colours; one of them, <b>Eddie Latheron</b>, the most graceful inside-left of his day, did not come home, falling at Passchendaele in October, 1917. His name is spoken at Ewood with the greatest affection, and we print his portrait in these pages.</p>
+      <p>The years since the Peace have been years of rebuilding, and the present season finds the Directors and Mr. Jack Carr, the Secretary-Manager, with a side of uncommon promise. It is a side that scores goals — {{ ours.goals_for }} of them in {{ ours.played }} League games already, more than all but two clubs in the Division — and the new offside law, which needs but two defenders between a forward and the goal where three were wanted before, has suited our forwards admirably.</p>
+      <p>Fifty years, then, of skill and hard work — <i>Arte et Labore</i>, as the Borough’s motto has it. We wish the Club as many more, and we wish our listeners a happy Jubilee.</p>
+    </div>
+  </article>
+
+  <aside class="s4">
+    <div class="frame navy">
+      <h3>Latest from the Field</h3>
+      <p class="small-caps" style="color:#d9ae4f">{{ lastGame.date | dayMonth }} · {{ "At Turf Moor" if lastGame.opponent == "Burnley" and lastGame.venue == "A" else ("At Ewood" if lastGame.venue == "H" else "Away") }}</p>
+      <p style="font:400 30px/1.1 Limelight,serif;margin:6px 0 2px">{{ lastGame.opponent }} {{ lastGame.goals_against }}</p>
+      <p style="font:400 38px/1.1 Limelight,serif;margin:0 0 8px;color:#d9ae4f">Rovers {{ lastGame.goals_for }}</p>
+      <p style="font-size:14px">A famous victory over our old rivals across the moor, and the best of all Jubilee presents.</p>
+      <hr style="border:0;border-top:1px solid rgba(244,234,210,.35);margin:12px 0">
+      <h4>Next Saturday</h4>
+      <p style="font-size:14px">{{ nextGame.date | dayMonth }}: <b>{{ nextGame.opponent }}</b>, at {{ "Ewood Park" if nextGame.venue == "H" else "their ground" }}. Kick-off 3 o’clock.</p>
+      <h4>The League To-day</h4>
+      <p style="font-size:14px">Rovers stand <b>{{ ours.position | ordinal }}</b> of twenty-two: played {{ ours.played }}, won {{ ours.won }}, drawn {{ ours.drawn }}, lost {{ ours.lost }}; {{ ours.points }} points. <a href="fixtures.html">The full table</a>.</p>
+    </div>
+
+    <div class="frame" style="margin-top:28px">
+      <h3 class="center" style="margin-top:0">Roll of Honour</h3>
+      <p class="center small-caps muted">The English Cup</p>
+      <ul class="roll">
+        <li><span>Winners</span><span class="lead"></span><span class="yr">1884 · 1885 · 1886</span></li>
+        <li><span>Winners</span><span class="lead"></span><span class="yr">1890 · 1891</span></li>
+      </ul>
+      <p class="center small-caps muted" style="margin-top:10px">The Football League</p>
+      <ul class="roll">
+        <li><span>Founder Members</span><span class="lead"></span><span class="yr">1888</span></li>
+        <li><span>Champions</span><span class="lead"></span><span class="yr">1911–12</span></li>
+        <li><span>Champions</span><span class="lead"></span><span class="yr">1913–14</span></li>
+      </ul>
+      <p class="center small-caps muted" style="margin-top:10px">Also</p>
+      <ul class="roll">
+        <li><span>Charity Shield</span><span class="lead"></span><span class="yr">1912</span></li>
+        <li><span>Lancashire Cup, eleven times</span><span class="lead"></span><span class="yr">1882–1911</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+  <section class="s7">
+    <h3 class="gold">The Cup Run of Last Spring</h3>
+    <p>Our listeners will not need reminding how near the Rovers came to a sixth Final Tie last season. Oldham, Portsmouth after two replays, the Spurs after a replay and Blackpool were all put out before Cardiff City beat us in the Semi-final at Meadow Lane, Nottingham. The Welshmen went on to Wembley; we went home to think about next year.</p>
+    <div class="table-wrap">
+    <table class="deco">
+      <caption>The English Cup, 1924–25</caption>
+      <thead><tr><th>Date</th><th>Round</th><th>Opponents</th><th>Ground</th><th class="num">Result</th></tr></thead>
+      <tbody>
+      {%- for m in cupRun %}{% set o = m | outcome %}
+        <tr><td>{{ m.date | dayMonth }}</td><td>{{ m.round }}</td><td>{{ m.opponent }}</td><td>{{ "Ewood Park" if m.venue == "H" else ("Neutral" if m.venue == "N" else "Away") }}</td><td class="num {{ 'won' if o == 'W' else ('lost' if o == 'L') }}">{{ {"W": "Won", "D": "Drawn", "L": "Lost"}[o] }} {{ m | score }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="s5">
+    <div class="frame navy">
+      <h3 style="margin-top:0">To-night’s Jubilee Programme</h3>
+      <p style="font-size:13px;font-style:italic;color:#e9dcbf">Relayed from the Jubilee Dinner and from the Studio. Wavelength 365 metres.</p>
+      <ol class="programme">
+        <li><time>6.30</time><span>Time Signal from Greenwich; the Weather Forecast and First News Bulletin.</span></li>
+        <li><time>6.45</time><span>“Fifty Years Ago To-night.” A Talk by an Old Member, who was present at the St. Leger Hotel.</span></li>
+        <li><time>7.15</time><span>The Ewood Silver Band: Marches and Selections, including “The Blue and White.”</span></li>
+        <li><time>8.0</time><span>Relay from the Jubilee Dinner. The Toast of “The Club,” proposed by the Mayor; response by the Chairman.</span></li>
+        <li><time>9.0</time><span>“The Cup Comes Home.” Reminiscences of 1884, 1885 and 1886, by Members of the Cup Teams.</span></li>
+        <li><time>9.40</time><span>Second News Bulletin, with the League Tables.</span></li>
+        <li><time>10.0</time><span>Dance Music from the Assembly Rooms until Close Down at 11.</span></li>
+      </ol>
+    </div>
+  </section>
+</div>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+  <div class="s4 advert">
+    <img src="img/wireless.svg" alt="A two-valve wireless receiving set" width="150">
+    <p class="small-caps">Hear every result on</p>
+    <p class="brand">The Darwen Two-Valve</p>
+    <p>Loud-speaker reception up to thirty miles. Complete with valves, batteries and aerial: <b>£9 10s.</b> Easy terms arranged.</p>
+  </div>
+  <div class="s4 advert">
+    <p class="small-caps">Every Saturday at Ewood</p>
+    <p class="brand" style="color:#1d2f5c">Hot Tea &amp; Meat Pies</p>
+    <p>At the Darwen End and the Nuttall Street Refreshment Rooms. Pies, threepence. Tea, twopence the cup.</p>
+    <p class="small-caps">Keeps out the cold</p>
+  </div>
+  <div class="s4 advert">
+    <img src="img/jubilee-medal.svg" alt="The Jubilee medallion" width="110">
+    <p class="brand">Jubilee Medallion</p>
+    <p>Struck in gilt metal, on blue and white ribbon. A keepsake for every supporter: <b>1s. 6d.</b> — <a href="souvenirs.html">see the full list of souvenirs</a>.</p>
+  </div>
+</div>

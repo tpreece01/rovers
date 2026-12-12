@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} — The Rovers’ Wireless Pictorial · Golden Jubilee Number, 1925</title>
+<meta name="description" content="{{ description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+<header class="mast">
+  <div class="sun" aria-hidden="true"><img src="img/sunburst.svg" alt=""></div>
+  <p class="station"><span class="lamp"></span>Station 2BR · Broadcasting from Ewood Park on 365 metres</p>
+  <h1 class="title"><span class="the">The</span>Rovers<span class="sub">Wireless Pictorial</span></h1>
+  <p class="jubilee">Golden Jubilee Number <b>1875 ✦ 1925</b></p>
+  <div class="dateline">
+    <span>Vol. XXVI. — No. 1,300</span>
+    <span class="mid">Thursday, 5th November, 1925</span>
+    <span>Twopence · Free to Licensed Listeners</span>
+  </div>
+</header>
+
+<nav class="dial" aria-label="Contents">
+  <div class="dial-label">Tune in to</div>
+  <div class="dial-glass">
+    <ol>
+    {%- for p in pages1925 %}
+      <li><a href="{{ p.file }}"{% if page.filePathStem == "/1925/" + p.slug %} aria-current="page"{% endif %}>{{ p.title }}<small>{{ p.wave }}</small></a></li>
+    {%- endfor %}
+    </ol>
+  </div>
+</nav>
+
+<main>
+{{ content | safe }}
+</main>
+
+<footer class="colophon">
+  <p class="printer">Printed in navy and gold for the Directors of the Blackburn Rovers Football Club, Limited, Ewood Park, Blackburn, and broadcast from Station 2BR to every licensed receiving set in the County Palatine of Lancaster. Correspondence to the Secretary-Manager.</p>
+  <p class="modern">A work of affectionate imagination: the Club’s “official website” as it might have looked in 1925, had the internet arrived in the first great age of wireless. The history, players, grounds and colours follow the Club’s record, and every result, table and figure is drawn from this project’s results database (englishfootballleaguetables.co.uk and Wikipedia) as it stood on 5 November 1925. Station 2BR, the broadcast programme, the advertisements and the souvenir prices are invented for the occasion. Photographs: <a href="https://commons.wikimedia.org/wiki/File:Bob_Crompton.jpg">Crompton</a> and <a href="https://commons.wikimedia.org/wiki/File:Latheron.jpg">Latheron</a>, public domain, via Wikimedia Commons.
+  <a href="../">Return to the present day</a>.</p>
+</footer>
+</div>
+</body>
+</html>

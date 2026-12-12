@@ -265,6 +265,13 @@ def extract(path, competition):
         if k not in seen:
             seen.add(k)
             unique.append(r)
+    # A drawn FA Cup tie followed by another game with the same club in the same round was
+    # replayed, even where the article does not say so.
+    if competition == "FA Cup":
+        for a, b in zip(unique, unique[1:]):
+            if (a["season"], a["round"], a["opponent"]) == (b["season"], b["round"], b["opponent"]) \
+                    and a["goals_for"] == a["goals_against"] and "replay" not in b["round"]:
+                b["round"] += " replay"
     # Semi-finals and finals are neutral in the FA Cup, but in other competitions they were
     # often played over two legs: two games with the same opponent in one round, with home and
     # away swapped, are legs and get their real venues.
@@ -277,6 +284,12 @@ def extract(path, competition):
                 r["venue"] = "H" if r["_home"] else "A"
     for r in unique:
         del r["_home"]
+        # A one-off match belongs to the season its date falls in: the 1912 Charity Shield was
+        # played in May, at the end of 1911-12, not in the summer before the next season.
+        if competition == "Charity Shield" and r["date"]:
+            y, mth = int(r["date"][:4]), int(r["date"][5:7])
+            start = y if mth >= 7 else y - 1
+            r["season"] = f"{start}-{(start + 1) % 100:02d}"
     return unique
 
 

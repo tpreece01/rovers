@@ -1,0 +1,13 @@
+{
+  "layout": "1925.njk",
+  "permalink": "{{ page.filePathStem }}.html",
+  "pages1925": [
+    { "slug": "index", "file": "index.html", "title": "Jubilee Number", "wave": "Front page" },
+    { "slug": "history", "file": "history.html", "title": "Fifty Years", "wave": "The story" },
+    { "slug": "players", "file": "players.html", "title": "Famous Rovers", "wave": "Portraits" },
+    { "slug": "fixtures", "file": "fixtures.html", "title": "Fixtures", "wave": "1925–26" },
+    { "slug": "records", "file": "records.html", "title": "Record Book", "wave": "Every season" },
+    { "slug": "ewood", "file": "ewood.html", "title": "Ewood & Colours", "wave": "The ground" },
+    { "slug": "souvenirs", "file": "souvenirs.html", "title": "Souvenirs", "wave": "To be had" }
+  ]
+}

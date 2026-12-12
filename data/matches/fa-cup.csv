@@ -115,7 +115,7 @@ season,date,competition,round,venue,opponent,opponent_now,goals_for,goals_agains
 1911-12,1912-03-09,FA Cup,Fourth round,A,Manchester United,,1,1,,,Wikipedia: 1911–12 FA Cup
 1911-12,1912-03-14,FA Cup,Fourth round replay,H,Manchester United,,4,2,,,Wikipedia: 1911–12 FA Cup
 1911-12,1912-03-30,FA Cup,Semi-final,N,West Bromwich Albion,,0,0,,,Wikipedia: 1911–12 FA Cup
-1911-12,1912-04-03,FA Cup,Semi-final,N,West Bromwich Albion,,0,1,,,Wikipedia: 1911–12 FA Cup
+1911-12,1912-04-03,FA Cup,Semi-final replay,N,West Bromwich Albion,,0,1,,,Wikipedia: 1911–12 FA Cup
 1912-13,1913-01-18,FA Cup,First round,H,Northampton Town,,7,2,,,Wikipedia: 1912–13 FA Cup
 1912-13,1913-02-01,FA Cup,Second round,A,Barnsley,,3,2,,,Wikipedia: 1912–13 FA Cup
 1912-13,1913-02-22,FA Cup,Third round,A,Reading,,2,1,,,Wikipedia: 1912–13 FA Cup
@@ -211,7 +211,7 @@ season,date,competition,round,venue,opponent,opponent_now,goals_for,goals_agains
 1951-52,1952-02-23,FA Cup,Fifth round,H,West Bromwich Albion,,1,0,,,Wikipedia: 1951–52 FA Cup
 1951-52,1952-03-08,FA Cup,Sixth round,H,Burnley,,3,1,,,Wikipedia: 1951–52 FA Cup
 1951-52,1952-03-29,FA Cup,Semi-final,N,Newcastle United,,0,0,,,Wikipedia: 1951–52 FA Cup
-1951-52,1952-04-02,FA Cup,Semi-final,N,Newcastle United,,1,2,,,Wikipedia: 1951–52 FA Cup
+1951-52,1952-04-02,FA Cup,Semi-final replay,N,Newcastle United,,1,2,,,Wikipedia: 1951–52 FA Cup
 1952-53,1953-01-10,FA Cup,Third round,A,Luton Town,,1,6,,,Wikipedia: 1952–53 FA Cup
 1953-54,1954-01-09,FA Cup,Third round,A,Bristol Rovers,,1,0,,,Wikipedia: 1953–54 FA Cup
 1953-54,1954-01-30,FA Cup,Fourth round,H,Hull City,,2,2,,,Wikipedia: 1953–54 FA Cup
@@ -236,7 +236,7 @@ season,date,competition,round,venue,opponent,opponent_now,goals_for,goals_agains
 1959-60,1960-02-03,FA Cup,Fourth round replay,A,Blackpool,,3,0,,,Wikipedia: 1959–60 FA Cup
 1959-60,1960-02-20,FA Cup,Fifth round,A,Tottenham Hotspur,,3,1,,,Wikipedia: 1959–60 FA Cup
 1959-60,1960-03-12,FA Cup,Sixth round,A,Burnley,,3,3,,,Wikipedia: 1959–60 FA Cup
-1959-60,1960-03-16,FA Cup,Sixth round,H,Burnley,,2,0,a.e.t.,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-03-16,FA Cup,Sixth round replay,H,Burnley,,2,0,a.e.t.,,Wikipedia: 1959–60 FA Cup
 1959-60,1960-03-26,FA Cup,Semi-final,N,Sheffield Wednesday,,2,1,,,Wikipedia: 1959–60 FA Cup
 1959-60,1960-05-07,FA Cup,Final,N,Wolverhampton Wanderers,,0,3,,,Wikipedia: 1959–60 FA Cup
 1960-61,1961-01-07,FA Cup,Third round,A,Chesterfield,,0,0,,,Wikipedia: 1960–61 FA Cup
