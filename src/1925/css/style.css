@@ -1,0 +1,276 @@
+/* The Rovers' Wireless Pictorial — Golden Jubilee Number, 5th November 1925.
+   An Art Deco illustrated weekly of the early wireless age, printed in two colours (navy and
+   gold) on cream stock. Fonts: Limelight (display), Josefin Sans (headings), Libre Baskerville. */
+
+:root {
+  --paper: #f2e9d4;
+  --paper-2: #e9dcbf;
+  --ink: #1b1a17;
+  --navy: #1d2f5c;
+  --navy-2: #2c4380;
+  --gold: #b08327;
+  --gold-2: #d9ae4f;
+  --red: #9b2d24;
+  --rule: 2px solid var(--navy);
+}
+
+* { box-sizing: border-box; }
+
+html { background: #1a1f2c; }
+body {
+  margin: 0;
+  font: 16px/1.62 "Libre Baskerville", Georgia, serif;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at top, rgba(217, 174, 79, .18), transparent 60%),
+    repeating-linear-gradient(45deg, #1a1f2c 0 14px, #1d2333 14px 28px);
+  padding: 28px 12px 40px;
+}
+
+a { color: var(--navy); text-decoration-color: var(--gold); text-underline-offset: 3px; }
+a:hover { color: var(--red); }
+
+.page {
+  max-width: 1080px;
+  margin: 0 auto;
+  background: var(--paper);
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(255, 255, 255, .55), transparent 40%),
+    radial-gradient(circle at 80% 90%, rgba(176, 131, 39, .10), transparent 50%);
+  border: 10px solid var(--paper);
+  outline: 3px solid var(--gold);
+  outline-offset: -18px;
+  box-shadow: 0 0 0 2px var(--navy), 0 24px 60px rgba(0, 0, 0, .55);
+  padding: 34px 44px 28px;
+  position: relative;
+}
+
+/* --- Masthead -------------------------------------------------------- */
+
+.mast { text-align: center; position: relative; padding-top: 6px; }
+.mast .sun {
+  position: absolute; inset: -10px 0 auto; height: 250px; z-index: 0;
+  display: flex; justify-content: center; pointer-events: none;
+}
+.mast .sun img { height: 100%; width: auto; opacity: .9; }
+.mast > *:not(.sun) { position: relative; z-index: 1; }
+
+.station {
+  font: 600 12px/1 "Josefin Sans", sans-serif; letter-spacing: .32em; text-transform: uppercase;
+  color: var(--navy); margin: 0 0 10px;
+}
+.station .lamp {
+  display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px;
+  background: var(--red); box-shadow: 0 0 6px 2px rgba(155, 45, 36, .6);
+  animation: glow 2.4s ease-in-out infinite; vertical-align: 0;
+}
+@keyframes glow { 50% { opacity: .35; box-shadow: none; } }
+@media (prefers-reduced-motion: reduce) { .station .lamp { animation: none; } }
+
+.title {
+  margin: 0; line-height: .9;
+  font: 400 clamp(54px, 10vw, 112px)/.92 "Limelight", "Josefin Sans", sans-serif;
+  color: var(--navy); letter-spacing: .02em;
+  text-shadow: 3px 3px 0 var(--gold-2);
+}
+.title .the {
+  display: block; font: 600 15px/1 "Josefin Sans", sans-serif; letter-spacing: .6em;
+  color: var(--gold); text-shadow: none; margin-bottom: 6px;
+}
+.title .sub {
+  display: block; font: italic 400 clamp(18px, 2.6vw, 26px)/1.4 "Libre Baskerville", serif;
+  color: var(--ink); letter-spacing: .04em; text-shadow: none; margin-top: 4px;
+}
+
+.jubilee {
+  display: inline-flex; align-items: center; gap: 14px; margin: 16px 0 0;
+  font: 700 14px/1 "Josefin Sans", sans-serif; letter-spacing: .38em; text-transform: uppercase;
+  color: var(--paper); background: var(--navy); padding: 10px 22px 8px;
+  clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0 50%);
+}
+.jubilee b { color: var(--gold-2); font-weight: 700; }
+
+.dateline {
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; align-items: center;
+  margin: 18px 0 0; padding: 8px 0 6px; border-top: var(--rule); border-bottom: var(--rule);
+  font: 600 12px/1.3 "Josefin Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase;
+}
+.dateline :first-child { text-align: left; }
+.dateline :last-child { text-align: right; }
+.dateline .mid { color: var(--navy); font-size: 13px; }
+
+/* --- The tuning dial (navigation) ------------------------------------- */
+
+.dial {
+  margin: 18px auto 6px; max-width: 980px;
+  background: linear-gradient(#2a2620, #14120f);
+  border-radius: 14px; padding: 14px 22px 12px;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .08), 0 3px 0 #000, 0 6px 14px rgba(0, 0, 0, .35);
+  position: relative;
+}
+.dial::before { /* the knob */
+  content: ""; position: absolute; right: -16px; top: 50%; width: 30px; height: 30px; margin-top: -15px;
+  border-radius: 50%; background: radial-gradient(circle at 35% 30%, #6b5a3c, #2a2016 70%);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .6);
+}
+.dial-label {
+  font: 600 10px/1 "Josefin Sans", sans-serif; letter-spacing: .36em; text-transform: uppercase;
+  color: #b9a57a; text-align: center; margin-bottom: 8px;
+}
+.dial-glass {
+  position: relative; border-radius: 8px; padding: 22px 8px 8px;
+  background: linear-gradient(#efdcae, #d8bf85);
+  box-shadow: inset 0 0 18px rgba(120, 80, 20, .55);
+}
+.dial-glass::before { /* the scale */
+  content: ""; position: absolute; left: 10px; right: 10px; top: 6px; height: 12px;
+  background:
+    repeating-linear-gradient(90deg, rgba(40, 30, 10, .7) 0 1px, transparent 1px 10px),
+    repeating-linear-gradient(90deg, rgba(40, 30, 10, .9) 0 2px, transparent 2px 50px);
+  -webkit-mask: linear-gradient(#000 60%, transparent);
+          mask: linear-gradient(#000 60%, transparent);
+}
+.dial ol {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px;
+}
+.dial li { flex: 1 1 0; min-width: 110px; text-align: center; }
+.dial a {
+  display: block; text-decoration: none; color: #2a2016; padding: 4px 2px 3px; border-radius: 4px;
+  font: 700 12.5px/1.15 "Josefin Sans", sans-serif; letter-spacing: .12em; text-transform: uppercase;
+  position: relative;
+}
+.dial a small { display: block; font: italic 400 11px/1.3 "Libre Baskerville", serif; letter-spacing: 0; text-transform: none; color: #5d4a2a; }
+.dial a:hover { background: rgba(255, 255, 255, .35); }
+.dial a[aria-current="page"] { color: var(--red); }
+.dial a[aria-current="page"]::before { /* the needle */
+  content: ""; position: absolute; left: 50%; top: -24px; width: 3px; height: 26px; margin-left: -1px;
+  background: var(--red); box-shadow: 0 0 4px rgba(155, 45, 36, .6);
+}
+
+/* --- Common furniture ---------------------------------------------------- */
+
+main { margin-top: 22px; }
+
+.kicker {
+  font: 600 12px/1 "Josefin Sans", sans-serif; letter-spacing: .4em; text-transform: uppercase;
+  color: var(--gold); text-align: center; margin: 8px 0 6px;
+}
+h2.headline {
+  font: 400 clamp(32px, 5vw, 52px)/1.05 "Limelight", serif; color: var(--navy);
+  text-align: center; margin: 0 0 8px;
+}
+.deck {
+  font-style: italic; text-align: center; max-width: 720px; margin: 0 auto 18px; color: #3b3428; font-size: 17px;
+}
+h3 {
+  font: 700 15px/1.25 "Josefin Sans", sans-serif; letter-spacing: .22em; text-transform: uppercase;
+  color: var(--navy); margin: 22px 0 8px;
+}
+h3.gold { color: var(--gold); }
+h4 { font: 700 13px/1.25 "Josefin Sans", sans-serif; letter-spacing: .18em; text-transform: uppercase; margin: 0 0 6px; color: var(--navy); }
+
+p { margin: 0 0 12px; hyphens: auto; }
+
+.chevrons {
+  height: 18px; margin: 22px 0;
+  background:
+    linear-gradient(var(--navy), var(--navy)) center 3px / 100% 2px no-repeat,
+    linear-gradient(var(--navy), var(--navy)) center 13px / 100% 2px no-repeat,
+    url("../img/chevron.svg") center / auto 18px no-repeat;
+}
+
+.cols { columns: 2 300px; column-gap: 36px; column-rule: 1px solid rgba(29, 47, 92, .35); }
+.cols p:first-child::first-letter, .dropcap::first-letter {
+  float: left; font: 400 64px/.82 "Limelight", serif; color: var(--gold); padding: 6px 8px 0 0;
+}
+
+.grid { display: grid; gap: 26px; grid-template-columns: repeat(12, 1fr); }
+.s4 { grid-column: span 4; } .s5 { grid-column: span 5; } .s6 { grid-column: span 6; }
+.s7 { grid-column: span 7; } .s8 { grid-column: span 8; } .s12 { grid-column: span 12; }
+@media (max-width: 820px) { .grid > * { grid-column: span 12; } .page { padding: 26px 20px; } }
+
+/* A stepped Deco frame */
+.frame {
+  position: relative; padding: 20px 22px 16px; background: rgba(255, 255, 255, .35);
+  border: 2px solid var(--navy);
+  box-shadow: 6px 6px 0 var(--gold-2);
+}
+.frame::before, .frame::after {
+  content: ""; position: absolute; width: 22px; height: 22px; border: 2px solid var(--gold);
+}
+.frame::before { top: 5px; left: 5px; border-right: 0; border-bottom: 0; }
+.frame::after { bottom: 5px; right: 5px; border-left: 0; border-top: 0; }
+.frame.navy { background: var(--navy); color: #f4ead2; box-shadow: 6px 6px 0 var(--gold); }
+.frame.navy h3, .frame.navy h4 { color: var(--gold-2); }
+.frame.navy a { color: #fff; }
+
+.roll { list-style: none; margin: 0; padding: 0; }
+.roll li { display: flex; align-items: baseline; gap: 8px; padding: 3px 0; }
+.roll .lead { flex: 1; border-bottom: 1px dotted currentColor; opacity: .5; transform: translateY(-4px); }
+.roll .yr { font: 700 14px/1 "Josefin Sans", sans-serif; letter-spacing: .08em; }
+
+.big-figure { font: 400 44px/1 "Limelight", serif; color: var(--navy); }
+.small-caps { font: 600 11px/1.3 "Josefin Sans", sans-serif; letter-spacing: .24em; text-transform: uppercase; }
+.center { text-align: center; }
+.muted { color: #5b5242; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; }
+table.deco {
+  width: 100%; border-collapse: collapse; font-size: 14px; margin: 6px 0 12px;
+}
+table.deco caption {
+  font: 700 13px/1.4 "Josefin Sans", sans-serif; letter-spacing: .26em; text-transform: uppercase;
+  color: var(--navy); padding-bottom: 6px; caption-side: top;
+}
+table.deco th {
+  background: var(--navy); color: var(--gold-2); text-align: left; padding: 6px 8px;
+  font: 700 11px/1.2 "Josefin Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase;
+}
+table.deco td { padding: 5px 8px; border-bottom: 1px solid rgba(29, 47, 92, .22); }
+table.deco tr.month td {
+  background: var(--paper-2); font: 700 12px/1 "Josefin Sans", sans-serif; letter-spacing: .3em; color: var(--navy);
+  padding: 8px; border-bottom: 2px solid var(--navy);
+}
+table.deco tr.ours td { background: rgba(217, 174, 79, .35); font-weight: 700; }
+table.deco tr.today td { border-bottom: 3px double var(--red); }
+table.deco .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.deco .won { color: var(--navy); font-weight: 700; }
+table.deco .lost { color: var(--red); }
+table.deco .future { color: #7a6f5c; font-style: italic; }
+table.deco tr.cup td:first-child { box-shadow: inset 4px 0 0 var(--gold); }
+
+/* Photographs, printed as duotone half-tones */
+figure.plate { margin: 0 0 14px; text-align: center; }
+figure.plate .mount {
+  display: inline-block; padding: 8px; background: #fbf6ea; border: 1px solid var(--navy);
+  box-shadow: 4px 4px 0 var(--navy);
+}
+figure.plate img { display: block; max-width: 100%; height: auto; filter: grayscale(1) sepia(.25) contrast(1.05); }
+figure.plate figcaption { font: italic 13px/1.4 "Libre Baskerville", serif; margin-top: 10px; color: #3b3428; }
+figure.plate figcaption b { font: 700 12px/1 "Josefin Sans", sans-serif; letter-spacing: .18em; text-transform: uppercase; font-style: normal; color: var(--navy); }
+
+/* Advertisements */
+.advert {
+  border: 3px double var(--ink); padding: 14px; text-align: center; background: #fbf4e2;
+}
+.advert .brand { font: 400 26px/1.05 "Limelight", serif; color: var(--red); margin: 4px 0; }
+.advert p { font-size: 13px; margin: 4px 0; }
+
+/* Broadcast programme */
+.programme { list-style: none; margin: 0; padding: 0; }
+.programme li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px dashed rgba(244, 234, 210, .35); }
+.programme time { font: 700 14px/1.3 "Josefin Sans", sans-serif; color: var(--gold-2); letter-spacing: .08em; }
+
+/* Player portraits drawn as Deco medallions where no free photograph exists */
+.medallion { display: block; width: 150px; height: 150px; margin: 0 auto 10px; }
+
+/* --- Footer ------------------------------------------------------------- */
+
+.colophon { margin-top: 30px; padding-top: 14px; border-top: 6px double var(--navy); text-align: center; font-size: 13px; }
+.colophon .printer { font-style: italic; color: #3b3428; }
+.colophon .modern {
+  margin: 14px auto 0; max-width: 820px; font: 12.5px/1.55 system-ui, sans-serif; color: #5b5242;
+  border-top: 1px solid rgba(0, 0, 0, .15); padding-top: 10px;
+}

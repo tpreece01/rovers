@@ -1,0 +1,191 @@
+season,date,competition,round,venue,opponent,opponent_now,goals_for,goals_against,extra,attendance,source
+1960-61,1960-10-10,League Cup,First round,A,York City,,3,1,date of the round; exact date not in source,"10,933",Wikipedia: 1960–61 Football League Cup
+1960-61,1960-10-24,League Cup,Second round,A,Swansea Town,,2,1,date of the round; exact date not in source,,Wikipedia: 1960–61 Football League Cup
+1960-61,1960-11-16,League Cup,Third round,H,Rochdale,,2,1,date of the round; exact date not in source,,Wikipedia: 1960–61 Football League Cup
+1960-61,1960-12-14,League Cup,Fourth round,H,Wrexham,,1,1,date of the round; exact date not in source,,Wikipedia: 1960–61 Football League Cup
+1960-61,1960-12-14,League Cup,Fourth round replay,A,Wrexham,,1,3,date of the round; exact date not in source,,Wikipedia: 1960–61 Football League Cup
+1961-62,1961-09-14,League Cup,First round,A,Peterborough United,,3,1,date of the round; exact date not in source,,Wikipedia: 1961–62 Football League Cup
+1961-62,1961-10-16,League Cup,Second round,A,Bristol Rovers,,1,1,date of the round; exact date not in source,,Wikipedia: 1961–62 Football League Cup
+1961-62,1961-10-16,League Cup,Second round replay,H,Bristol Rovers,,4,0,date of the round; exact date not in source,,Wikipedia: 1961–62 Football League Cup
+1961-62,1961-11-21,League Cup,Third round,A,Nottingham Forest,,2,1,date of the round; exact date not in source,,Wikipedia: 1961–62 Football League Cup
+1961-62,1961-12-13,League Cup,Fourth round,H,Ipswich Town,,4,1,date of the round; exact date not in source,,Wikipedia: 1961–62 Football League Cup
+1961-62,1962-02-07,League Cup,Fifth round,A,Rotherham United,,1,0,date of the round; exact date not in source,,Wikipedia: 1961–62 Football League Cup
+1961-62,1962-04-16,League Cup,Semi-final,A,Rochdale,,1,3,date of the round; exact date not in source,,Wikipedia: 1961–62 Football League Cup
+1961-62,1962-04-16,League Cup,Semi-final,H,Rochdale,,2,1,date of the round; exact date not in source,,Wikipedia: 1961–62 Football League Cup
+1962-63,1962-09-26,League Cup,Second round,A,Derby County,,1,1,date of the round; exact date not in source,,Wikipedia: 1962–63 Football League Cup
+1962-63,1962-09-26,League Cup,Second round replay,H,Derby County,,3,1,date of the round; exact date not in source,,Wikipedia: 1962–63 Football League Cup
+1962-63,1962-10-17,League Cup,Third round,H,Leeds United,,4,0,date of the round; exact date not in source,,Wikipedia: 1962–63 Football League Cup
+1962-63,1962-11-14,League Cup,Fourth round,H,Rotherham United,,4,1,date of the round; exact date not in source,,Wikipedia: 1962–63 Football League Cup
+1962-63,1962-12-03,League Cup,Fifth round,A,Sunderland,,2,3,date of the round; exact date not in source,,Wikipedia: 1962–63 Football League Cup
+1963-64,1963-09-25,League Cup,Second round,A,Notts County,,1,2,,,Wikipedia: 1963–64 Football League Cup
+1964-65,1964-09-23,League Cup,Second round,A,Bolton Wanderers,,5,1,,,Wikipedia: 1964–65 Football League Cup
+1964-65,1964-10-14,League Cup,Third round,A,Workington,,0,0,,,Wikipedia: 1964–65 Football League Cup
+1964-65,1964-10-22,League Cup,Third round replay,H,Workington,,1,5,,,Wikipedia: 1964–65 Football League Cup
+1965-66,1965-09-21,League Cup,Second round,H,Northampton Town,,0,1,,,Wikipedia: 1965–66 Football League Cup
+1966-67,1966-09-14,League Cup,Second round,H,Barrow,,4,1,,,Wikipedia: 1966–67 Football League Cup
+1966-67,1966-10-04,League Cup,Third round,A,York City,,2,0,,,Wikipedia: 1966–67 Football League Cup
+1966-67,1966-10-26,League Cup,Fourth round,A,Carlisle United,,0,4,,,Wikipedia: 1966–67 Football League Cup
+1967-68,1967-09-13,League Cup,Second round,H,Brighton & Hove Albion,,3,1,,,Wikipedia: 1967–68 Football League Cup
+1967-68,1967-10-11,League Cup,Third round,H,Middlesbrough,,3,2,,,Wikipedia: 1967–68 Football League Cup
+1967-68,1967-11-01,League Cup,Fourth round,A,Arsenal,,1,2,,,Wikipedia: 1967–68 Football League Cup
+1968-69,1968-09-04,League Cup,Second round,H,Stoke City,,1,1,,,Wikipedia: 1968–69 Football League Cup
+1968-69,1968-09-11,League Cup,Second round replay,A,Stoke City,,1,0,,,Wikipedia: 1968–69 Football League Cup
+1968-69,1968-09-24,League Cup,Third round,A,Swindon Town,,0,1,,,Wikipedia: 1968–69 Football League Cup
+1969-70,1969-08-13,League Cup,First round,A,Stockport County,,2,0,0-1,"5,925",Wikipedia: 1969–70 Football League Cup
+1969-70,1969-09-03,League Cup,Second round,H,Doncaster Rovers,,4,2,,,Wikipedia: 1969–70 Football League Cup
+1969-70,1969-09-24,League Cup,Third round,A,Carlisle United,,1,2,,,Wikipedia: 1969–70 Football League Cup
+1970-71,1970-09-09,League Cup,Second round,A,Bolton Wanderers,,0,1,,,Wikipedia: 1970–71 Football League Cup
+1971-72,1971-08-18,League Cup,First round,H,Workington,,2,0,,,Wikipedia: 1971–72 Football League Cup
+1971-72,1971-09-08,League Cup,Second round,H,Lincoln City,,0,0,,,Wikipedia: 1971–72 Football League Cup
+1971-72,1971-09-15,League Cup,Second round replay,A,Lincoln City,,1,4,,,Wikipedia: 1971–72 Football League Cup
+1972-73,1972-08-16,League Cup,First round,H,Rochdale,,0,1,,,Wikipedia: 1972–73 Football League Cup
+1973-74,1973-08-29,League Cup,First round,A,Southport,,1,1,,"5,342",Wikipedia: 1973–74 Football League Cup
+1973-74,1973-09-05,League Cup,First round replay,H,Southport,,3,1,,"5,342",Wikipedia: 1973–74 Football League Cup
+1973-74,1973-10-09,League Cup,Second round,A,Orient,,0,2,,"7,374",Wikipedia: 1973–74 Football League Cup
+1974-75,1974-08-21,League Cup,First round,A,Stockport County,,2,0,,,Wikipedia: 1974–75 Football League Cup
+1974-75,1974-09-10,League Cup,Second round,A,Northampton Town,,2,2,,,Wikipedia: 1974–75 Football League Cup
+1974-75,1974-09-18,League Cup,Second round replay,H,Northampton Town,,1,0,,,Wikipedia: 1974–75 Football League Cup
+1974-75,1974-10-09,League Cup,Third round,A,Hartlepool,,1,1,,,Wikipedia: 1974–75 Football League Cup
+1974-75,1974-10-16,League Cup,Third round replay,H,Hartlepool,,1,2,,,Wikipedia: 1974–75 Football League Cup
+1975-76,1975-08-19,League Cup,First round,A,Preston North End,,0,2,,,Wikipedia: 1975–76 Football League Cup
+1975-76,1975-08-27,League Cup,First round,H,Preston North End,,0,0,,,Wikipedia: 1975–76 Football League Cup
+1976-77,1976-08-14,League Cup,First round,A,Rochdale,,1,0,,,Wikipedia: 1976–77 Football League Cup
+1976-77,1976-08-18,League Cup,First round,H,Rochdale,,4,1,,,Wikipedia: 1976–77 Football League Cup
+1976-77,1976-09-01,League Cup,Second round,H,Stockport County,,1,3,,,Wikipedia: 1976–77 Football League Cup
+1977-78,1977-08-31,League Cup,Second round,H,Colchester United,,1,1,,,Wikipedia: 1977–78 Football League Cup
+1977-78,1977-09-07,League Cup,Second round replay,A,Colchester United,,0,4,,,Wikipedia: 1977–78 Football League Cup
+1978-79,1978-08-29,League Cup,Second round,A,Exeter City,,1,2,,,Wikipedia: 1978–79 Football League Cup
+1979-80,1979-08-11,League Cup,First round,A,Bury,,3,0,,,Wikipedia: 1979–80 Football League Cup
+1979-80,1979-08-14,League Cup,First round,H,Bury,,3,2,,,Wikipedia: 1979–80 Football League Cup
+1979-80,1979-08-29,League Cup,Second round,H,Nottingham Forest,,1,1,,,Wikipedia: 1979–80 Football League Cup
+1979-80,1979-09-05,League Cup,Second round,A,Nottingham Forest,,1,6,,,Wikipedia: 1979–80 Football League Cup
+1980-81,1980-08-09,League Cup,First round,H,Huddersfield Town,,0,0,,,Wikipedia: 1980–81 Football League Cup
+1980-81,1980-08-12,League Cup,First round,A,Huddersfield Town,,1,1,,,Wikipedia: 1980–81 Football League Cup
+1980-81,1980-08-27,League Cup,Second round,H,Gillingham,,0,0,,,Wikipedia: 1980–81 Football League Cup
+1980-81,1980-09-02,League Cup,Second round,A,Gillingham,,2,1,,,Wikipedia: 1980–81 Football League Cup
+1980-81,1980-09-23,League Cup,Third round,A,Birmingham City,,0,1,,,Wikipedia: 1980–81 Football League Cup
+1981-82,1981-10-07,League Cup,Second round,H,Sheffield Wednesday,,1,1,,,Wikipedia: 1981–82 Football League Cup
+1981-82,1981-10-27,League Cup,Second round,A,Sheffield Wednesday,,2,1,,,Wikipedia: 1981–82 Football League Cup
+1981-82,1981-11-11,League Cup,Third round,H,Nottingham Forest,,0,1,,,Wikipedia: 1981–82 Football League Cup
+1982-83,1982-10-05,League Cup,Second round,A,Brentford,,2,3,,,Wikipedia: 1982–83 Football League Cup
+1982-83,1982-10-27,League Cup,Second round,H,Brentford,,0,0,,,Wikipedia: 1982–83 Football League Cup
+1983-84,1983-10-05,League Cup,Second round,A,Ipswich Town,,3,4,,,Wikipedia: 1983–84 Football League Cup
+1983-84,1983-10-26,League Cup,Second round,H,Ipswich Town,,1,2,,,Wikipedia: 1983–84 Football League Cup
+1984-85,1984-09-25,League Cup,Second round,H,Oxford United,,1,1,,,Wikipedia: 1984–85 Football League Cup
+1984-85,1984-10-10,League Cup,Second round,A,Oxford United,,1,3,,,Wikipedia: 1984–85 Football League Cup
+1985-86,1985-09-24,League Cup,Second round,A,Wimbledon,,0,5,,,Wikipedia: 1985–86 Football League Cup
+1985-86,1985-10-08,League Cup,Second round,H,Wimbledon,,2,1,,,Wikipedia: 1985–86 Football League Cup
+1986-87,1986-08-26,League Cup,First round,A,Wigan Athletic,,3,1,,,Wikipedia: 1986–87 Football League Cup
+1986-87,1986-09-02,League Cup,First round,H,Wigan Athletic,,2,0,,,Wikipedia: 1986–87 Football League Cup
+1986-87,1986-09-23,League Cup,Second round,A,Queens Park Rangers,,1,2,,,Wikipedia: 1986–87 Football League Cup
+1986-87,1986-10-07,League Cup,Second round,H,Queens Park Rangers,,2,2,,,Wikipedia: 1986–87 Football League Cup
+1987-88,1987-09-23,League Cup,Second round,H,Liverpool,,1,1,,,Wikipedia: 1987–88 Football League Cup
+1987-88,1987-10-06,League Cup,Second round,A,Liverpool,,0,1,,,Wikipedia: 1987–88 Football League Cup
+1988-89,1988-09-27,League Cup,Second round,H,Brentford,,3,1,,,Wikipedia: 1988–89 Football League Cup
+1988-89,1988-10-12,League Cup,Second round,A,Brentford,,3,4,,,Wikipedia: 1988–89 Football League Cup
+1988-89,1988-11-01,League Cup,Third round,A,Tottenham Hotspur,,0,0,,,Wikipedia: 1988–89 Football League Cup
+1988-89,1988-11-09,League Cup,Third round replay,H,Tottenham Hotspur,,1,2,,,Wikipedia: 1988–89 Football League Cup
+1989-90,1989-09-20,League Cup,Second round,A,Exeter City,,0,3,,,Wikipedia: 1989–90 Football League Cup
+1989-90,1989-10-03,League Cup,Second round,H,Exeter City,,2,1,,,Wikipedia: 1989–90 Football League Cup
+1990-91,1990-09-25,League Cup,Second round,A,Rotherham United,,1,1,,,Wikipedia: 1990–91 Football League Cup
+1990-91,1990-10-09,League Cup,Second round,H,Rotherham United,,1,0,,,Wikipedia: 1990–91 Football League Cup
+1990-91,1990-10-31,League Cup,Third round,A,Queens Park Rangers,,1,2,,,Wikipedia: 1990–91 Football League Cup
+1991-92,1991-08-20,League Cup,First round,H,Hull City,,1,1,,,Wikipedia: 1991–92 Football League Cup
+1991-92,1991-08-27,League Cup,First round,A,Hull City,,0,1,,,Wikipedia: 1991–92 Football League Cup
+1992-93,1992-09-23,League Cup,Second round,A,Huddersfield Town,,1,1,,,Wikipedia: 1992–93 Football League Cup
+1992-93,1992-10-06,League Cup,Second round,H,Huddersfield Town,,4,3,a.e.t. ) ( 5–4 agg.,,Wikipedia: 1992–93 Football League Cup
+1992-93,1992-10-28,League Cup,Third round,H,Norwich City,,2,0,,,Wikipedia: 1992–93 Football League Cup
+1992-93,1992-12-09,League Cup,Fourth round,H,Watford,,6,1,,,Wikipedia: 1992–93 Football League Cup
+1992-93,1993-01-06,League Cup,Quarter-final,H,Cambridge United,,3,2,,,Wikipedia: 1992–93 Football League Cup
+1992-93,1993-02-10,League Cup,Semi-final,H,Sheffield Wednesday,,2,4,,,Wikipedia: 1992–93 Football League Cup
+1992-93,1993-03-14,League Cup,Semi-final,A,Sheffield Wednesday,,1,2,,,Wikipedia: 1992–93 Football League Cup
+1993-94,,League Cup,Second round,H,Bournemouth,,1,0,,,Wikipedia: 1993–94 Football League Cup
+1993-94,,League Cup,Second round,A,Bournemouth,,0,0,,,Wikipedia: 1993–94 Football League Cup
+1993-94,,League Cup,Third round,H,Shrewsbury Town,,0,0,,,Wikipedia: 1993–94 Football League Cup
+1993-94,,League Cup,Third round replay,A,Shrewsbury Town,,4,3,,,Wikipedia: 1993–94 Football League Cup
+1993-94,,League Cup,Fourth round,A,Tottenham Hotspur,,0,1,,,Wikipedia: 1993–94 Football League Cup
+1994-95,1994-09-20,League Cup,Second round,H,Birmingham City,,2,0,,,Wikipedia: 1994–95 Football League Cup
+1994-95,1994-10-04,League Cup,Second round,A,Birmingham City,,1,1,,,Wikipedia: 1994–95 Football League Cup
+1994-95,1994-10-26,League Cup,Third round,H,Coventry City,,2,0,,,Wikipedia: 1994–95 Football League Cup
+1994-95,1994-11-30,League Cup,Fourth round,H,Liverpool,,1,3,,,Wikipedia: 1994–95 Football League Cup
+1995-96,1995-09-20,League Cup,Second round,A,Swindon Town,,3,2,,,Wikipedia: 1995–96 Football League Cup
+1995-96,1995-10-04,League Cup,Second round,H,Swindon Town,,2,0,,,Wikipedia: 1995–96 Football League Cup
+1995-96,1995-10-24,League Cup,Third round,A,Watford,,2,1,,,Wikipedia: 1995–96 Football League Cup
+1995-96,1995-11-29,League Cup,Fourth round,A,Leeds United,,1,2,,,Wikipedia: 1995–96 Football League Cup
+1996-97,1996-09-17,League Cup,Second round,A,Brentford,,2,1,,,Wikipedia: 1996–97 Football League Cup
+1996-97,1996-09-24,League Cup,Second round,H,Brentford,,2,0,,,Wikipedia: 1996–97 Football League Cup
+1996-97,1996-10-22,League Cup,Third round,H,Stockport County,,0,1,,,Wikipedia: 1996–97 Football League Cup
+1997-98,1997-10-15,League Cup,Third round,A,Chelsea,,1,1,,,Wikipedia: 1997–98 Football League Cup
+1998-99,1998-10-28,League Cup,Third round,A,Crewe Alexandra,,1,0,,,Wikipedia: 1998–99 Football League Cup
+1998-99,,League Cup,Fourth round,A,Newcastle United,,1,1,a.e.t.,,Wikipedia: 1998–99 Football League Cup
+1998-99,,League Cup,Quarter-final,A,Leicester City,,0,1,,,Wikipedia: 1998–99 Football League Cup
+1999-00,1999-10-13,League Cup,Third round,A,Leeds United,,0,1,,,Wikipedia: 1999–2000 Football League Cup
+2000-01,2000-10-31,League Cup,Third round,A,West Ham United,,0,2,,,Wikipedia: 2000–01 Football League Cup
+2001-02,2001-09-12,League Cup,Second round,H,Oldham Athletic,,2,0,,,Wikipedia: 2001–02 Football League Cup
+2001-02,2001-10-10,League Cup,Third round,H,Middlesbrough,,2,1,a.e.t.,,Wikipedia: 2001–02 Football League Cup
+2001-02,2001-11-28,League Cup,Fourth round,H,Manchester City,,2,0,,,Wikipedia: 2001–02 Football League Cup
+2001-02,2001-12-11,League Cup,Fifth round,H,Arsenal,,4,0,,,Wikipedia: 2001–02 Football League Cup
+2001-02,2002-01-08,League Cup,Semi-final,A,Sheffield Wednesday,,2,1,,,Wikipedia: 2001–02 Football League Cup
+2001-02,2002-01-22,League Cup,Semi-final,H,Sheffield Wednesday,,4,2,,,Wikipedia: 2001–02 Football League Cup
+2001-02,2002-02-24,League Cup,Final,N,Tottenham Hotspur,,2,1,,,Wikipedia: 2001–02 Football League Cup
+2002-03,2002-11-06,League Cup,Third round,H,Walsall,,1,1,,,Wikipedia: 2002–03 Football League Cup
+2002-03,,League Cup,Fourth round,H,Rotherham United,,4,0,,,Wikipedia: 2002–03 Football League Cup
+2002-03,,League Cup,Quarter-final,A,Wigan Athletic,,2,0,,,Wikipedia: 2002–03 Football League Cup
+2002-03,,League Cup,Semi-final,A,Manchester United,,1,1,,,Wikipedia: 2002–03 Football League Cup
+2002-03,,League Cup,Semi-final,H,Manchester United,,1,3,,,Wikipedia: 2002–03 Football League Cup
+2003-04,,League Cup,Third round,H,Liverpool,,3,4,,"16,918",Wikipedia: 2003–04 Football League Cup
+2004-05,2004-09-22,League Cup,Second round,H,Bournemouth,,2,2,,,Wikipedia: 2004–05 Football League Cup
+2005-06,2005-09-21,League Cup,Second round,H,Huddersfield Town,,3,1,,,Wikipedia: 2005–06 Football League Cup
+2005-06,2005-10-25,League Cup,Third round,H,Leeds United,,3,0,,,Wikipedia: 2005–06 Football League Cup
+2005-06,2005-11-30,League Cup,Fourth round,A,Charlton Athletic,,3,2,,,Wikipedia: 2005–06 Football League Cup
+2005-06,2005-12-21,League Cup,Quarter-final,A,Middlesbrough,,1,0,,,Wikipedia: 2005–06 Football League Cup
+2005-06,2006-01-11,League Cup,Semi-final,H,Manchester United,,1,1,,,Wikipedia: 2005–06 Football League Cup
+2005-06,2006-01-25,League Cup,Semi-final,A,Manchester United,,1,2,,,Wikipedia: 2005–06 Football League Cup
+2006-07,,League Cup,Third round,H,Chelsea,,0,2,,"14,732",Wikipedia: 2006–07 Football League Cup
+2007-08,,League Cup,Third round,H,Birmingham City,,3,0,,"9,205",Wikipedia: 2007–08 Football League Cup
+2007-08,,League Cup,Fourth round,A,Portsmouth,,2,1,,"11,788",Wikipedia: 2007–08 Football League Cup
+2007-08,2007-12-18,League Cup,Fifth round,H,Arsenal,,2,3,a.e.t.,,Wikipedia: 2007–08 Football League Cup
+2008-09,,League Cup,Second round,H,Grimsby Town,,4,1,,"8,379",Wikipedia: 2008–09 Football League Cup
+2008-09,,League Cup,Third round,H,Everton,,1,0,,"14,366",Wikipedia: 2008–09 Football League Cup
+2008-09,,League Cup,Fourth round,A,Sunderland,,2,1,,"18,555",Wikipedia: 2008–09 Football League Cup
+2008-09,2008-12-03,League Cup,Fifth round,A,Manchester United,,3,5,,,Wikipedia: 2008–09 Football League Cup
+2009-10,,League Cup,Second round,A,Gillingham,,3,1,,"7,203",Wikipedia: 2009–10 Football League Cup
+2009-10,,League Cup,Third round,A,Nottingham Forest,,1,0,,"11,553",Wikipedia: 2009–10 Football League Cup
+2009-10,,League Cup,Fourth round,H,Peterborough United,,5,2,,"8,419",Wikipedia: 2009–10 Football League Cup
+2009-10,2009-12-02,League Cup,Fifth round,H,Chelsea,,3,3,a.e.t.,,Wikipedia: 2009–10 Football League Cup
+2009-10,2010-01-14,League Cup,Semi-final,H,Aston Villa,,0,1,,,Wikipedia: 2009–10 Football League Cup
+2009-10,2010-01-20,League Cup,Semi-final,A,Aston Villa,,4,6,,,Wikipedia: 2009–10 Football League Cup
+2010-11,,League Cup,Second round,H,Norwich City,,3,1,,"9,235",Wikipedia: 2010–11 Football League Cup
+2010-11,,League Cup,Third round,A,Aston Villa,,1,3,,"18,753",Wikipedia: 2010–11 Football League Cup
+2011-12,2011-08-24,League Cup,Second round,H,Sheffield Wednesday,,3,1,,,Wikipedia: 2011–12 Football League Cup
+2011-12,2011-09-20,League Cup,Third round,H,Leyton Orient,,3,2,,,Wikipedia: 2011–12 Football League Cup
+2011-12,2011-10-26,League Cup,Fourth round,H,Newcastle United,,4,3,a.e.t.,,Wikipedia: 2011–12 Football League Cup
+2011-12,2011-11-29,League Cup,Quarter-final,A,Cardiff City,,0,2,,,Wikipedia: 2011–12 Football League Cup
+2012-13,2012-08-28,League Cup,Second round,A,Milton Keynes Dons,,1,2,,,Wikipedia: 2012–13 Football League Cup
+2013-14,2013-08-07,League Cup,First round,A,Carlisle United,,3,3,a.e.t. ) ( 4–3 p,,Wikipedia: 2013–14 Football League Cup
+2014-15,2014-08-12,League Cup,First round,H,Scunthorpe United,,0,1,,,Wikipedia: 2014–15 Football League Cup
+2015-16,2015-08-11,League Cup,First round,H,Shrewsbury Town,,1,2,,,Wikipedia: 2015–16 Football League Cup
+2016-17,2016-08-09,League Cup,First round,A,Mansfield Town,,3,1,,,Wikipedia: 2016–17 EFL Cup
+2016-17,2016-08-23,League Cup,Second round,H,Crewe Alexandra,,4,3,a.e.t.,,Wikipedia: 2016–17 EFL Cup
+2016-17,2016-09-20,League Cup,Third round,A,Leeds United,,0,1,,,Wikipedia: 2016–17 EFL Cup
+2017-18,2017-08-08,League Cup,First round,A,Coventry City,,3,1,,,Wikipedia: 2017–18 EFL Cup
+2017-18,2017-08-23,League Cup,Second round,H,Burnley,,0,2,,,Wikipedia: 2017–18 EFL Cup
+2018-19,2018-08-14,League Cup,First round,A,Carlisle United,,5,1,,,Wikipedia: 2018–19 EFL Cup
+2018-19,2018-08-28,League Cup,Second round,H,Lincoln City,,4,1,,,Wikipedia: 2018–19 EFL Cup
+2018-19,2018-09-25,League Cup,Third round,A,Bournemouth,,2,3,,,Wikipedia: 2018–19 EFL Cup
+2019-20,2019-08-13,League Cup,First round,H,Oldham Athletic,,3,2,,,Wikipedia: 2019–20 EFL Cup
+2019-20,2019-08-27,League Cup,Second round,A,Sheffield United,,1,2,,,Wikipedia: 2019–20 EFL Cup
+2020-21,2020-08-29,League Cup,First round,H,Doncaster Rovers,,3,2,,,Wikipedia: 2020–21 EFL Cup
+2020-21,2020-09-15,League Cup,Second round,A,Newcastle United,,0,1,,,Wikipedia: 2020–21 EFL Cup
+2021-22,2021-08-10,League Cup,First round,H,Morecambe,,1,2,,,Wikipedia: 2021–22 EFL Cup
+2022-23,2022-08-10,League Cup,First round,H,Hartlepool United,,4,0,,,Wikipedia: 2022–23 EFL Cup
+2022-23,2022-08-23,League Cup,Second round,A,Bradford City,,2,1,,,Wikipedia: 2022–23 EFL Cup
+2022-23,2022-11-09,League Cup,Third round,A,West Ham United,,2,2,9–10 p,,Wikipedia: 2022–23 EFL Cup
+2022-23,2022-12-21,League Cup,Fourth round,H,Nottingham Forest,,1,4,,,Wikipedia: 2022–23 EFL Cup
+2023-24,2023-08-08,League Cup,First round,H,Walsall,,4,3,,,Wikipedia: 2023–24 EFL Cup
+2023-24,2023-08-30,League Cup,Second round,A,Harrogate Town,,8,0,,,Wikipedia: 2023–24 EFL Cup
+2023-24,2023-09-27,League Cup,Third round,H,Cardiff City,,5,2,,,Wikipedia: 2023–24 EFL Cup
+2023-24,2023-11-01,League Cup,Fourth round,A,Chelsea,,0,2,,,Wikipedia: 2023–24 EFL Cup
+2024-25,2024-08-13,League Cup,First round,A,Stockport County,,6,1,,,Wikipedia: 2024–25 EFL Cup
+2024-25,2024-08-27,League Cup,Second round,H,Blackpool,,1,2,,,Wikipedia: 2024–25 EFL Cup
+2025-26,2025-08-12,League Cup,First round,H,Bradford City,,1,2,,,Wikipedia: 2025–26 EFL Cup

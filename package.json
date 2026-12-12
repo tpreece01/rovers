@@ -1,0 +1,15 @@
+{
+  "name": "rovers-through-time",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blackburn Rovers through time: imagined club websites from each era, built on a database of the club's results.",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "check": "python3 scripts/check_data.py"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

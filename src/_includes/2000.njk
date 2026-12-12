@@ -1,0 +1,79 @@
+{%- set e = editions["2000"] -%}
+{%- set g = e.current.played | last -%}
+{%- set nextGame = e.current.toCome[0] -%}
+{%- set ours = e.table | rowFor("Blackburn Rovers") -%}
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} :: Rovers Online :: Blackburn Rovers FC 125th Anniversary 1875-2000</title>
+<meta name="description" content="{{ description }}">
+<meta name="keywords" content="Blackburn Rovers, Rovers, Ewood Park, football, soccer, Nationwide League, Division One, 125 years, Jack Walker">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div id="page">
+
+<header id="top">
+  <a href="home.html" class="logo"><img src="img/crest.svg" width="76" height="88" alt="Rovers Online home"></a>
+  <div class="brand">
+    <p class="site">ROVERS<span>ONLINE</span><sup>.</sup></p>
+    <p class="strap">The Official Website of Blackburn Rovers Football Club</p>
+  </div>
+  <div class="anniv">
+    <img src="img/125.svg" width="168" height="74" alt="125 years, 1875 to 2000">
+  </div>
+</header>
+
+<div id="ticker" aria-label="Latest news">
+  <b>LATEST</b>
+  <div class="track"><p>
+    <span>FT: Rovers {{ g.goals_for }} {{ g.opponent }} {{ g.goals_against }} ({{ details2000[g.date].scorers }}) · Att: {{ details2000[g.date].attendance }}</span>
+    <span>Rovers lie {{ ours.position | ordinal }} in Division One · {{ ours.points }} pts from {{ ours.played }} games</span>
+    <span>NEXT: {{ nextGame.opponent }} ({{ "h" if nextGame.venue == "H" else "a" }}) · {{ nextGame.date | dayMonth }}</span>
+    <span>HAPPY 125th BIRTHDAY ROVERS! Founded 5 November 1875</span>
+    <span>Remembering Jack Walker 1929-2000</span>
+  </p></div>
+</div>
+
+<div id="cols">
+<nav id="nav" aria-label="Site">
+  <ul>
+  {%- for p in pages2000 %}
+    <li><a href="{{ p.file }}"{% if page.filePathStem == "/2000/" + p.slug %} aria-current="page"{% endif %}>{{ p.title }}</a></li>
+  {%- endfor %}
+  </ul>
+
+
+  <div class="navbox">
+    <h3>Site Search</h3>
+    <form action="#" onsubmit="return false"><label class="vh" for="q">Search this site</label><input id="q" type="text" size="12" disabled placeholder="coming soon"> <button type="button" disabled>Go</button></form>
+  </div>
+
+  <div class="navbox wap">
+    <p><b>NEW!</b> Rovers results on your mobile phone. <b>Now on WAP!</b></p>
+  </div>
+
+  <div class="counter" aria-label="Visitor counter">
+    <span>Visitors since 1 August:</span>
+    <span class="digits">0<i>4</i>8<i>1</i>2<i>7</i></span>
+  </div>
+
+  <p class="badges"><span>Best viewed at<br><b>800 x 600</b></span><span>Netscape 4 or<br>Internet Explorer 5</span></p>
+</nav>
+
+<main id="content">
+{{ content | safe }}
+</main>
+</div>
+
+<footer id="foot">
+  <p class="links">{%- for p in pages2000 %}<a href="{{ p.file }}">{{ p.title }}</a>{% if not loop.last %} | {% endif %}{%- endfor %}</p>
+  <p>© 2000 Blackburn Rovers Football Club. All rights reserved. Last updated: <b>Sunday 5 November 2000</b>, 09:15.<br>Problems with this site? Contact the webmaster.</p>
+  <p class="modern">A work of affectionate imagination: the Club’s “official website” as it might have looked on its 125th birthday, 5 November 2000. Rovers Online is an invented name and is not the Club’s real website of the time. The history, players and grounds follow the published record (chiefly Wikipedia), and every result, table and figure comes from this project’s results database as it stood after Saturday 4 November 2000. Squad details are from Wikipedia’s 2000–01 season article, leaving out players who arrived later. The visitor counter, the poll and the Megastore products and prices are invented for the occasion. <a href="../">Return to the present day</a>.</p>
+</footer>
+</div>
+</body>
+</html>

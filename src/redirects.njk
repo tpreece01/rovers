@@ -1,0 +1,22 @@
+---
+# The 1900 edition used to live at the root of the site. Its old addresses now forward to /1900/.
+pagination:
+  data: oldPages
+  size: 1
+  alias: old
+oldPages: ["annals", "colours", "emporium", "fixtures", "grounds", "players"]
+permalink: "{{ old }}.html"
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Moved to the 1900 edition</title>
+<link rel="canonical" href="1900/{{ old }}.html">
+<meta http-equiv="refresh" content="0; url=1900/{{ old }}.html">
+</head>
+<body>
+<p>This page has moved to <a href="1900/{{ old }}.html">1900/{{ old }}.html</a>.</p>
+</body>
+</html>

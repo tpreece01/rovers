@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P{{ p.num }} {{ p.title }} — ROVERTEXT · Blackburn Rovers Centenary, 1975</title>
+<meta name="description" content="{{ p.desc }}">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="fonts/bedstead.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="lounge">
+  <div class="set">
+    <div class="cabinet">
+      <div class="screen">
+        <div class="tt" id="tt" data-page="{{ p.num }}" aria-live="polite">
+          <div class="row hdr" aria-label="ROVERTEXT page {{ p.num }}"><span class="f7" id="hdr-p">P{{ p.num }}</span><span class="f7">  </span><span class="f3">ROVERTEXT</span><span class="f7"> </span><span class="f7" id="hdr-num">{{ p.num }}</span><span class="f7"> Wed 05 Nov </span><span class="f3" id="hdr-clock">19:30:00</span><span class="f7"> </span></div>
+          <div id="tt-body" data-fast="{{ p.fastKeys | join(',') }}">
+            {%- for s in p.subs %}
+            <div class="sub{% if loop.first %} on{% endif %}">
+{{ s | safe }}
+            </div>
+            {%- endfor %}
+            <div class="row fast">{{ p.fastext | safe }}</div>
+          </div>
+        </div>
+      </div>
+      <div class="controls" aria-hidden="true">
+        <span class="plate">COLOUR · 26</span>
+        <span class="knob"></span><span class="knob"></span>
+        <span class="lamp"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="remote" role="group" aria-label="Remote control">
+    <p class="brand">TELETEXT</p>
+    <div class="pad">
+      {%- for d in ["1", "2", "3", "4", "5", "6", "7", "8", "9"] %}
+      <button type="button" data-key="{{ d }}">{{ d }}</button>
+      {%- endfor %}
+      <button type="button" data-key="i" class="word">INDEX</button>
+      <button type="button" data-key="0">0</button>
+      <button type="button" data-key="?" class="word">REVEAL</button>
+    </div>
+    <div class="fastkeys">
+      <button type="button" data-key="r" class="k-r" aria-label="Red"></button>
+      <button type="button" data-key="g" class="k-g" aria-label="Green"></button>
+      <button type="button" data-key="y" class="k-y" aria-label="Yellow"></button>
+      <button type="button" data-key="c" class="k-c" aria-label="Cyan"></button>
+    </div>
+    <div class="pad two">
+      <button type="button" data-key="ArrowDown" class="word">PAGE −</button>
+      <button type="button" data-key="ArrowUp" class="word">PAGE +</button>
+      <button type="button" data-key="h" class="word">HOLD</button>
+      <button type="button" data-key="ArrowRight" class="word">SUB ▸</button>
+    </div>
+    <p class="hint">Key a page number, or click the pages on screen.</p>
+  </div>
+</main>
+
+<footer class="note">
+  <p><b>ROVERTEXT</b>: the Club’s “official website” as it might have looked on its hundredth birthday, Wednesday 5 November 1975, had it been a teletext service. Every result, table and figure comes from this project’s results database (englishfootballleaguetables.co.uk and Wikipedia) as it stood that day, and every season since 1875–76 has its own page, from 300 to 400. The shop prices and the service itself are invented for the occasion.</p>
+  <p>Teletext lettering: the <a href="https://bjh21.me.uk/bedstead/">Bedstead</a> font by Ben Harris (public domain). Mosaic picture made from a <a href="https://commons.wikimedia.org/wiki/File:Bryan_Douglas.jpg">1959 photograph of Bryan Douglas</a> (public domain, via Wikimedia Commons). <a href="../">Return to the present day</a>.</p>
+</footer>
+<script type="application/json" id="tt-numbers">{{ rovertext.numbers | dump | safe }}</script>
+<script src="js/rovertext.js"></script>
+</body>
+</html>

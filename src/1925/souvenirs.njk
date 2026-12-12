@@ -1,0 +1,40 @@
+---
+title: "Jubilee Souvenirs"
+description: "Golden Jubilee souvenirs of the Blackburn Rovers Football Club, 1925: medallions, rosettes, mufflers, badges and the Jubilee Handbook, with prices."
+---
+{%- set wares = [
+  { img: "jubilee-medal.svg", name: "The Jubilee Medallion", text: "Struck in gilt metal with the Club’s initials and the dates 1875–1925, on a ribbon of blue and white silk. Supplied in a card box.", price: "1s. 6d.", note: "Post free, 1s. 8d." },
+  { img: "handbook.svg", name: "The Jubilee Handbook", text: "Fifty years of the Rovers in sixty-four pages, with portraits of the Cup teams and the Champions, and every League table since 1888. Navy cloth, gilt lettering.", price: "2s. 6d.", note: "Paper covers, 1s." },
+  { img: "rosette.svg", name: "Jubilee Rosette", text: "A large rosette in blue and white ribbon, with a gilt centre bearing the figure “50.” Just the thing for the Cup ties in January.", price: "9d.", note: "Small size, 4d." },
+  { img: "scarf.svg", name: "Club Muffler", text: "Knitted in pure wool, in the Club’s blue and white, with fringed ends. Warm enough for the Darwen End in February.", price: "4s. 11d.", note: "Children’s size, 2s. 11d." },
+  { img: "badge.svg", name: "Enamel Lapel Badge", text: "A shield in blue and white enamel with the letters B.R. in gilt, on a stud or pin fitting. Wear it to work on a Saturday morning.", price: "1s.", note: "Brooch fitting for ladies, 1s. 3d." },
+  { img: "rattle.svg", name: "Supporter’s Rattle", text: "Turned in seasoned wood and painted in the Club’s colours. Guaranteed to be heard from one end of Ewood to the other.", price: "2s.", note: "" },
+  { img: "cards.svg", name: "Album of Player Cards", text: "An album with spaces for the whole of the present team, the Champions of 1912 and 1914 and the Cup heroes of the ’eighties, with the first six cards enclosed.", price: "6d.", note: "Further packets of six, 2d." },
+  { img: "wireless.svg", name: "The Ewood Crystal Set", text: "Hear the Saturday results the moment they are read. A complete crystal receiver with headphones and aerial wire, in a polished oak case.", price: "£1 5s.", note: "Second pair of headphones, 12s. 6d." }
+] -%}
+<div class="kicker">To be had at the Club Offices, Ewood Park</div>
+<h2 class="headline">Jubilee Souvenirs</h2>
+<p class="deck">Keepsakes of the Golden Jubilee, and the Usual Articles for the Supporter. — On Sale at the Club Offices on Weekdays, and at the Ground on Match Days. — Orders by Post must include Postage.</p>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+{%- for w in wares %}
+  <article class="s6 frame" style="display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:start;margin-bottom:6px">
+    <img src="img/{{ w.img }}" alt="" width="120">
+    <div>
+      <h3 style="margin-top:0">{{ w.name }}</h3>
+      <p style="font-size:14.5px">{{ w.text }}</p>
+      <p style="margin:0"><span style="font:400 26px/1 Limelight,serif;color:#9b2d24">{{ w.price }}</span>{% if w.note %} <span class="muted" style="font-size:13px">· {{ w.note }}</span>{% endif %}</p>
+    </div>
+  </article>
+{%- endfor %}
+</div>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="frame navy center" style="max-width:760px;margin:0 auto">
+  <h3 style="margin-top:0">How to Order</h3>
+  <p>Call at the Club Offices, Nuttall Street, between ten and five on any weekday, or at the souvenir stall inside the main gate on match days. Orders by post should be addressed to the Secretary, enclosing a postal order for the price and postage. <i>The Club cannot be responsible for coin sent loose through the post.</i></p>
+  <p class="small-caps" style="color:#d9ae4f;margin:0">Proceeds of the Jubilee Medallion are given to the Club’s Benevolent Fund</p>
+</div>

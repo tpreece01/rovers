@@ -1,0 +1,82 @@
+---
+title: "Fixtures & Results"
+description: "Blackburn Rovers' fixtures and results for 1925-26 as they stood at the Golden Jubilee, with the First Division table."
+---
+{%- set e = editions["1925"] -%}
+{%- set comps = {"League": "League", "FA Cup": "English Cup"} -%}
+<div class="kicker">Season 1925–26 · Corrected to the Jubilee</div>
+<h2 class="headline">Fixtures &amp; Results</h2>
+<p class="deck">The First Team’s Engagements, with the Results to the 4th of November and the Fixtures to come. — The League Table as it stands this morning. — Last Season’s Final Table.</p>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+  <section class="s7">
+    <div class="table-wrap">
+    <table class="deco">
+      <caption>First Team, 1925–26</caption>
+      <thead><tr><th>Date</th><th>Opponents</th><th>Ground</th><th>Competition</th><th class="num">Result</th></tr></thead>
+      <tbody>
+      {%- set month = "" %}
+      {%- for m in e.current.played.concat(e.current.toCome) %}
+        {%- set mk = m.date | monthKey %}
+        {%- if mk != month %}{% set month = mk %}<tr class="month"><td colspan="5">{{ m.date | monthHeading }}</td></tr>{% endif %}
+        {%- set done = m.sortKey < e.date %}
+        {%- set o = m | outcome %}
+        <tr class="{{ 'cup' if m.competition != 'League' }}{{ ' today' if m == (e.current.played | last) }}">
+          <td style="white-space:nowrap">{{ m.date | shortDay }}</td>
+          <td>{{ m.opponent }}</td>
+          <td>{{ "Ewood Park" if m.venue == "H" else "Away" }}</td>
+          <td>{{ comps[m.competition] or m.competition }}{% if m.competition != "League" %} · {{ m.round }}{% endif %}</td>
+          {%- if done %}
+          <td class="num {{ 'won' if o == 'W' else ('lost' if o == 'L') }}">{{ {"W": "Won", "D": "Drawn", "L": "Lost"}[o] }} {{ m | score }}</td>
+          {%- else %}
+          <td class="num future">{{ "To be played" }}</td>
+          {%- endif %}
+        </tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="muted" style="font-size:13px"><i>The double rule marks the Jubilee. English Cup ties will be added when the draw for the Third Round is made.</i></p>
+  </section>
+
+  <aside class="s5">
+    <div class="table-wrap">
+    <table class="deco">
+      <caption>First Division · 5th November, 1925</caption>
+      <thead><tr><th class="num">#</th><th>Club</th><th class="num">P</th><th class="num">W</th><th class="num">D</th><th class="num">L</th><th class="num">F</th><th class="num">A</th><th class="num">Pts</th></tr></thead>
+      <tbody>
+      {%- for r in e.table %}
+        <tr{% if r.club == "Blackburn Rovers" %} class="ours"{% endif %}><td class="num">{{ r.position }}</td><td>{{ r.club }}</td><td class="num">{{ r.played }}</td><td class="num">{{ r.won }}</td><td class="num">{{ r.drawn }}</td><td class="num">{{ r.lost }}</td><td class="num">{{ r.goals_for }}</td><td class="num">{{ r.goals_against }}</td><td class="num">{{ r.points }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="muted" style="font-size:13px"><i>Clubs level on points are separated by goal average.</i></p>
+  </aside>
+</div>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+  <section class="s7">
+    <h3 class="gold">Last Season in Review</h3>
+    {%- set prev = e.previousTable | rowFor("Blackburn Rovers") %}
+    <p>The Rovers finished the season of 1924–25 in <b>{{ prev.position | ordinal }}</b> place, with {{ prev.points }} points from {{ prev.played }} matches. It was a season of two halves: a League campaign that never quite took fire, and a Cup run that took the Club within one match of Wembley. Huddersfield Town took the Championship for the second year running.</p>
+    <p>The lesson was plain enough. The forwards scored too few goals — {{ prev.goals_for }} in forty-two League matches — and the defence let in {{ prev.goals_against }}. This season, with Harper leading the line and the new offside law in force, the forwards have already scored {{ (e.table | rowFor("Blackburn Rovers")).goals_for }} in fourteen.</p>
+  </section>
+  <aside class="s5">
+    <div class="table-wrap">
+    <table class="deco">
+      <caption>First Division · Final, 1924–25</caption>
+      <thead><tr><th class="num">#</th><th>Club</th><th class="num">P</th><th class="num">F</th><th class="num">A</th><th class="num">Pts</th></tr></thead>
+      <tbody>
+      {%- for r in e.previousTable %}
+        <tr{% if r.club == "Blackburn Rovers" %} class="ours"{% endif %}><td class="num">{{ r.position }}</td><td>{{ r.club }}</td><td class="num">{{ r.played }}</td><td class="num">{{ r.goals_for }}</td><td class="num">{{ r.goals_against }}</td><td class="num">{{ r.points }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+  </aside>
+</div>

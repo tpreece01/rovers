@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} — The Blackburn Rovers Football Club · Anniversary Number, 1900</title>
+<meta name="description" content="{{ description }}">
+<link rel="icon" href="img/crest.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Alfa+Slab+One&family=Rye&family=Courier+Prime&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="ears">
+    <div class="ear"><strong>Gratis</strong>to every Subscriber of the<br>Electro-Telegraphic Exchange</div>
+    <div class="masthead">
+      <img class="crest-small" src="img/crest.svg" alt="The Club device: a Maltese cross within a garter, with the motto Arte et Labore">
+      <div class="the">THE</div>
+      <h1>Blackburn Rovers</h1>
+      <div class="motto">Official Electro-Telegraphic Gazette of the Blackburn Rovers Football Club &nbsp;·&nbsp; <i>Arte et Labore</i></div>
+    </div>
+    <div class="ear right"><strong>Anniversary Number</strong>Five-and-Twenty Years<br>1875 &nbsp;·&nbsp; 1900</div>
+  </div>
+  <div class="dateline">
+    <span>Vol. I. — No. 1.</span>
+    <span>Blackburn, Monday, November 5, 1900.</span>
+    <span>Telegraphic Address: “Rovers, Blackburn.”</span>
+  </div>
+  <nav class="contents" aria-label="Contents of this Number"><span class="label">Contents of this Number:</span>
+    {%- for p in pages1900 %} <a href="{{ p.file }}"{% if page.filePathStem == "/1900/" + p.slug %} aria-current="page"{% endif %}>{{ p.title }}</a>{% if not loop.last %} <span class="sep">§</span>{% endif %}{% endfor %}</nav>
+  <div class="ticker" aria-label="Telegraphic bulletin"><span>{{ ticker | safe }}</span></div>
+</header>
+<main class="page">
+{{ content | safe }}
+</main>
+<footer class="colophon">
+  <div class="ring">☜ Previous Page &nbsp;·&nbsp; <i>The Lancashire Ring of Football Pages</i> &nbsp;·&nbsp; Next Page ☞</div>
+  <p class="printer">Printed and Published for the Committee of the Blackburn Rovers Football Club at the Club Offices, Ewood Park, Blackburn,
+  and transmitted by Electric Telegraph to all Subscribing Stations in the United Kingdom.<br>
+  Communications to be addressed to the Hon. Secretary. Rejected manuscripts cannot be returned. Telephone No. 74.</p>
+  <p class="modern">A work of affectionate imagination: the Club’s “official website” as it might have appeared in 1900, had the internet arrived a century early.
+  The founding, the honours, the grounds and the colours follow the Club’s history; so do the season’s results and the League table. The anniversary dinner, the visitors’ book, the advertisements and the Emporium’s prices are invented for the occasion. Results are drawn from englishfootballleaguetables.co.uk and Wikipedia; portraits are public-domain images from Wikimedia Commons.
+  <a href="../">Return to the present day</a>.</p>
+</footer>
+</body>
+</html>

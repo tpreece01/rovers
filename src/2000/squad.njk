@@ -1,0 +1,96 @@
+---
+title: "The Squad"
+description: "The Blackburn Rovers first-team squad as it stood on 5 November 2000, with the season's scorers so far."
+squad:
+  - group: Goalkeepers
+    players:
+      - { name: "John Filan", pos: "GK", nat: "Australia", note: "" }
+      - { name: "Alan Kelly", pos: "GK", nat: "Rep. of Ireland", note: "" }
+  - group: Defenders
+    players:
+      - { name: "John Curtis", pos: "D", nat: "England", note: "" }
+      - { name: "Stig Inge Bjørnebye", pos: "D", nat: "Norway", note: "" }
+      - { name: "Craig Short", pos: "D", nat: "England", note: "" }
+      - { name: "Henning Berg", pos: "D", nat: "Norway", note: "Back at Ewood this season, three years after leaving. One of the 1995 Champions." }
+      - { name: "Jeff Kenna", pos: "D", nat: "Rep. of Ireland", note: "" }
+      - { name: "Marlon Broomes", pos: "D", nat: "England", note: "" }
+      - { name: "Martin Taylor", pos: "D", nat: "England", note: "" }
+  - group: Midfielders
+    players:
+      - { name: "Garry Flitcroft", pos: "M", nat: "England", note: "Club captain. Signed from Manchester City in March 1996." }
+      - { name: "David Dunn", pos: "M", nat: "England", note: "" }
+      - { name: "Damien Duff", pos: "M", nat: "Rep. of Ireland", note: "Joined as a trainee in 1996. Made his debut on the last day of 1996-97." }
+      - { name: "Jason McAteer", pos: "M", nat: "Rep. of Ireland", note: "" }
+      - { name: "Craig Hignett", pos: "M", nat: "England", note: "" }
+      - { name: "Keith Gillespie", pos: "M", nat: "Northern Ireland", note: "" }
+      - { name: "Damien Johnson", pos: "M", nat: "Northern Ireland", note: "" }
+  - group: Forwards
+    players:
+      - { name: "Matt Jansen", pos: "F", nat: "England", note: "Signed from Crystal Palace for £4.1 million. Scored on his debut against Tottenham in January 1999." }
+      - { name: "Mark Hughes", pos: "F", nat: "Wales", note: "" }
+      - { name: "Nathan Blake", pos: "F", nat: "Wales", note: "" }
+      - { name: "Egil Østenstad", pos: "F", nat: "Norway", note: "" }
+      - { name: "James Thomas", pos: "F", nat: "Wales", note: "" }
+scorers:
+  - [ "David Dunn", 3, 4 ]
+  - [ "Nathan Blake", 5, 1 ]
+  - [ "Matt Jansen", 4, 0 ]
+  - [ "Mark Hughes", 3, 0 ]
+  - [ "Egil Østenstad", 2, 1 ]
+  - [ "James Thomas", 1, 2 ]
+  - [ "Damien Duff", 0, 2 ]
+  - [ "Garry Flitcroft", 2, 0 ]
+  - [ "Craig Hignett", 1, 0 ]
+  - [ "Martin Taylor", 1, 0 ]
+  - [ "Lee Carsley", 0, 1 ]
+  - [ "Kaba Diawara", 0, 1 ]
+  - [ "Own goal", 1, 0 ]
+---
+{%- set e = editions["2000"] -%}
+<p class="crumb"><a href="home.html">Home</a> » The Squad</p>
+<h1 class="pagehead">The Squad <small>First-team players, 5 November 2000</small></h1>
+
+<div class="twocol">
+<div class="main">
+  <p><b>Manager:</b> Graeme Souness (appointed 15 March 2000) · <b>Captain:</b> Garry Flitcroft</p>
+  {%- for g in squad %}
+  <div class="panel">
+    <h2>{{ g.group }}</h2>
+    <div class="in">
+      <div class="squad">
+      {%- for p in g.players %}
+        <div class="card">
+          <span class="no" aria-hidden="true">{{ p.pos }}</span>
+          <div><h4>{{ p.name }}</h4><p>{{ p.nat }}</p>{% if p.note %}<p>{{ p.note }}</p>{% endif %}</div>
+        </div>
+      {%- endfor %}
+      </div>
+    </div>
+  </div>
+  {%- endfor %}
+  <p class="note">Squad numbers and full player profiles coming soon.</p>
+</div>
+
+<div class="side">
+  <div class="panel gold">
+    <h3>Top Scorers 2000-01</h3>
+    <table class="grid">
+      <thead><tr><th>Player</th><th class="n">Lge</th><th class="n">LC</th><th class="n">Tot</th></tr></thead>
+      <tbody>
+      {%- for s in scorers %}
+        <tr><td>{{ s[0] }}</td><td class="n">{{ s[1] }}</td><td class="n">{{ s[2] }}</td><td class="n"><b>{{ s[1] + s[2] }}</b></td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    <p class="note" style="padding:3px 6px;margin:0">To Saturday 4 November. One League goal, at Fulham on 15 October, is not yet credited.</p>
+  </div>
+  <div class="panel">
+    <h3>Rovers in {{ e.season | season }}</h3>
+    {%- set ours = e.table | rowFor("Blackburn Rovers") %}
+    <div class="in">
+      <p>League: P{{ ours.played }} W{{ ours.won }} D{{ ours.drawn }} L{{ ours.lost }}, {{ ours.goals_for }} scored, {{ ours.goals_against }} conceded.</p>
+      <p>Position: <b>{{ ours.position | ordinal }}</b> in Division One.</p>
+    </div>
+  </div>
+</div>
+</div>

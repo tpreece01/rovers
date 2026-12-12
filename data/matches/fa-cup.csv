@@ -1,0 +1,428 @@
+season,date,competition,round,venue,opponent,opponent_now,goals_for,goals_against,extra,attendance,source
+1879-80,1879-11-01,FA Cup,First round,H,Tyne Association,,5,1,,,Wikipedia: 1879–80 FA Cup
+1879-80,1879-12-06,FA Cup,Second round,H,Darwen,,3,1,,,Wikipedia: 1879–80 FA Cup
+1879-80,1880-01-31,FA Cup,Third round,A,Nottingham Forest,,0,6,,,Wikipedia: 1879–80 FA Cup
+1880-81,1880-10-30,FA Cup,First round,H,Providence,,6,2,,,Wikipedia: 1880–81 FA Cup
+1880-81,1880-12-18,FA Cup,Second round,H,Sheffield Wednesday,,0,4,,,Wikipedia: 1880–81 FA Cup
+1881-82,1881-10-29,FA Cup,First round,H,Blackburn Park Road,,9,1,,,Wikipedia: 1881–82 FA Cup
+1881-82,1881-11-19,FA Cup,Second round,H,Bolton Wanderers,,6,2,,,Wikipedia: 1881–82 FA Cup
+1881-82,1882-01-30,FA Cup,Fourth round,H,Darwen,,5,1,,,Wikipedia: 1881–82 FA Cup
+1881-82,1882-02-11,FA Cup,Fifth round,H,Wednesbury Old Athletic,,3,1,,,Wikipedia: 1881–82 FA Cup
+1881-82,1882-03-06,FA Cup,Semi-final,N,Sheffield Wednesday,,0,0,,,Wikipedia: 1881–82 FA Cup
+1881-82,1882-03-15,FA Cup,Semi-final replay,N,Sheffield Wednesday,,5,1,,,Wikipedia: 1881–82 FA Cup
+1881-82,1882-03-25,FA Cup,Final,N,Old Etonians,,0,1,,,Wikipedia: 1881–82 FA Cup
+1882-83,1882-10-23,FA Cup,First round,H,Blackpool St John's,,11,1,,,Wikipedia: 1882–83 FA Cup
+1882-83,1882-12-02,FA Cup,Second round,A,Darwen,,0,1,,,Wikipedia: 1882–83 FA Cup
+1883-84,1883-10-20,FA Cup,First round,H,Southport,,7,1,,,Wikipedia: 1883–84 FA Cup
+1883-84,1883-12-01,FA Cup,Second round,A,South Shore,,7,0,,,Wikipedia: 1883–84 FA Cup
+1883-84,1883-12-29,FA Cup,Third round,H,Padiham,,3,0,,,Wikipedia: 1883–84 FA Cup
+1883-84,1884-01-19,FA Cup,Fourth round,H,Staveley,,5,1,,,Wikipedia: 1883–84 FA Cup
+1883-84,1884-02-09,FA Cup,Fifth round,A,Upton Park,,3,0,,,Wikipedia: 1883–84 FA Cup
+1883-84,1884-03-01,FA Cup,Semi-final,N,Notts County,,1,0,,,Wikipedia: 1883–84 FA Cup
+1883-84,1884-03-29,FA Cup,Final,N,Queen's Park,,2,1,,,Wikipedia: 1883–84 FA Cup
+1884-85,1884-10-11,FA Cup,First round,H,Rossendale,,11,0,,,Wikipedia: 1884–85 FA Cup
+1884-85,1884-12-06,FA Cup,Second round,H,Blackburn Olympic,,3,2,,,Wikipedia: 1884–85 FA Cup
+1884-85,1884-12-22,FA Cup,Third round,H,Witton,,5,0,,,Wikipedia: 1884–85 FA Cup
+1884-85,1885-01-17,FA Cup,Fourth round,H,Romford,,8,0,,,Wikipedia: 1884–85 FA Cup
+1884-85,1885-02-21,FA Cup,Sixth round,A,West Bromwich Albion,,2,0,,,Wikipedia: 1884–85 FA Cup
+1884-85,1885-03-07,FA Cup,Semi-final,N,Old Carthusians,,5,1,,,Wikipedia: 1884–85 FA Cup
+1884-85,1885-04-04,FA Cup,Final,N,Queen's Park,,2,0,,,Wikipedia: 1884–85 FA Cup
+1885-86,1885-10-24,FA Cup,First round,A,Clitheroe,,2,0,,,Wikipedia: 1885–86 FA Cup
+1885-86,1885-11-21,FA Cup,Second round,H,Oswaldtwistle Rovers,,1,0,,,Wikipedia: 1885–86 FA Cup
+1885-86,1885-12-05,FA Cup,Third round,H,Darwen Old Wanderers,,6,1,,,Wikipedia: 1885–86 FA Cup
+1885-86,1886-01-23,FA Cup,Fifth round,H,Staveley,,7,1,,,Wikipedia: 1885–86 FA Cup
+1885-86,1886-02-27,FA Cup,Sixth round,A,Brentwood,,3,1,,,Wikipedia: 1885–86 FA Cup
+1885-86,1886-03-13,FA Cup,Semi-final,N,Swifts,,2,1,,,Wikipedia: 1885–86 FA Cup
+1885-86,1886-04-03,FA Cup,Final,N,West Bromwich Albion,,0,0,,,Wikipedia: 1885–86 FA Cup
+1885-86,1886-04-10,FA Cup,Final replay,N,West Bromwich Albion,,2,0,,,Wikipedia: 1885–86 FA Cup
+1886-87,1886-11-20,FA Cup,Second round,A,Renton,,2,2,,,Wikipedia: 1886–87 FA Cup
+1886-87,1886-12-04,FA Cup,Second round replay,H,Renton,,0,2,,,Wikipedia: 1886–87 FA Cup
+1887-88,1887-11-05,FA Cup,Second round,A,Blackburn Olympic,,5,1,,,Wikipedia: 1887–88 FA Cup
+1887-88,1887-11-26,FA Cup,Third round,A,Accrington,,3,1,,,Wikipedia: 1887–88 FA Cup
+1887-88,1888-01-07,FA Cup,Fifth round,A,Darwen,,3,0,,,Wikipedia: 1887–88 FA Cup
+1887-88,1888-01-28,FA Cup,Sixth round,A,Derby Junction,,1,2,,,Wikipedia: 1887–88 FA Cup
+1888-89,1889-02-02,FA Cup,First round,A,Accrington,,1,1,,,Wikipedia: 1888–89 FA Cup
+1888-89,1889-02-09,FA Cup,First round replay,H,Accrington,,5,0,,,Wikipedia: 1888–89 FA Cup
+1888-89,1889-03-02,FA Cup,Third round,H,Aston Villa,,8,1,,,Wikipedia: 1888–89 FA Cup
+1888-89,1889-03-16,FA Cup,Semi-final,N,Wolverhampton Wanderers,,1,1,,,Wikipedia: 1888–89 FA Cup
+1888-89,1889-03-23,FA Cup,Semi-final replay,N,Wolverhampton Wanderers,,1,3,,,Wikipedia: 1888–89 FA Cup
+1889-90,1890-01-18,FA Cup,First round,H,Sunderland,,4,2,,,Wikipedia: 1889–90 FA Cup
+1889-90,1890-02-01,FA Cup,Second round,H,Grimsby Town,,3,0,,,Wikipedia: 1889–90 FA Cup
+1889-90,1890-02-15,FA Cup,Third round,A,Bootle,,7,0,,,Wikipedia: 1889–90 FA Cup
+1889-90,1890-03-08,FA Cup,Semi-final,N,Wolverhampton Wanderers,,1,0,,,Wikipedia: 1889–90 FA Cup
+1889-90,1890-03-29,FA Cup,Final,N,The Wednesday,,6,1,,,Wikipedia: 1889–90 FA Cup
+1890-91,1891-01-17,FA Cup,First round,A,Middlesbrough Ironopolis,,2,1,Match void,,Wikipedia: 1890–91 FA Cup
+1890-91,1891-01-24,FA Cup,First round replay,A,Middlesbrough Ironopolis,,3,0,,,Wikipedia: 1890–91 FA Cup
+1890-91,1891-01-31,FA Cup,Second round,H,Chester,,7,0,,,Wikipedia: 1890–91 FA Cup
+1890-91,1891-02-14,FA Cup,Third round,H,Wolverhampton Wanderers,,2,0,,,Wikipedia: 1890–91 FA Cup
+1890-91,1891-02-28,FA Cup,Semi-final,N,West Bromwich Albion,,3,2,,,Wikipedia: 1890–91 FA Cup
+1890-91,1891-03-21,FA Cup,Final,N,Notts County,,3,1,,,Wikipedia: 1890–91 FA Cup
+1891-92,1892-01-16,FA Cup,First round,H,Derby County,,4,1,,,Wikipedia: 1891–92 FA Cup
+1891-92,1892-01-30,FA Cup,Second round,A,West Bromwich Albion,,1,3,,,Wikipedia: 1891–92 FA Cup
+1892-93,1893-01-21,FA Cup,First round,H,Newton Heath,,4,0,,,Wikipedia: 1892–93 FA Cup
+1892-93,1893-02-04,FA Cup,Second round,H,Northwich Victoria,,4,1,,,Wikipedia: 1892–93 FA Cup
+1892-93,1893-02-18,FA Cup,Third round,H,Sunderland,,3,0,,,Wikipedia: 1892–93 FA Cup
+1892-93,1893-03-04,FA Cup,Semi-final,N,Wolverhampton Wanderers,,1,2,,,Wikipedia: 1892–93 FA Cup
+1893-94,1894-01-27,FA Cup,First round,A,West Bromwich Albion,,3,2,,,Wikipedia: 1893–94 FA Cup
+1893-94,1894-02-10,FA Cup,Second round,A,Newton Heath,,0,0,,,Wikipedia: 1893–94 FA Cup
+1893-94,1894-02-17,FA Cup,Second round replay,H,Newton Heath,,5,1,,,Wikipedia: 1893–94 FA Cup
+1893-94,1894-02-24,FA Cup,Third round,A,Derby County,,4,1,,,Wikipedia: 1893–94 FA Cup
+1893-94,1894-03-10,FA Cup,Semi-final,N,Notts County,,0,1,,,Wikipedia: 1893–94 FA Cup
+1894-95,1895-02-02,FA Cup,First round,A,Burton Wanderers,,2,1,,,Wikipedia: 1894–95 FA Cup
+1894-95,1895-02-16,FA Cup,Second round,A,Everton,,1,1,,,Wikipedia: 1894–95 FA Cup
+1894-95,1895-02-20,FA Cup,Second round replay,H,Everton,,2,3,,,Wikipedia: 1894–95 FA Cup
+1895-96,1896-02-01,FA Cup,First round,H,West Bromwich Albion,,1,2,,,Wikipedia: 1895–96 FA Cup
+1896-97,1897-01-30,FA Cup,First round,H,Sheffield United,,2,1,,,Wikipedia: 1896–97 FA Cup
+1896-97,1897-02-13,FA Cup,Second round,H,Wolverhampton Wanderers,,2,1,,,Wikipedia: 1896–97 FA Cup
+1896-97,1897-02-27,FA Cup,Third round,A,Everton,,0,2,,,Wikipedia: 1896–97 FA Cup
+1897-98,1898-01-29,FA Cup,First round,A,Everton,,0,1,,,Wikipedia: 1897–98 FA Cup
+1898-99,1899-01-28,FA Cup,First round,A,Liverpool,,0,2,,,Wikipedia: 1898–99 FA Cup
+1899-00,1900-01-27,FA Cup,First round,A,Portsmouth,,0,0,,,Wikipedia: 1899–1900 FA Cup
+1899-00,1900-02-01,FA Cup,First round replay,H,Portsmouth,,1,1,,,Wikipedia: 1899–1900 FA Cup
+1899-00,1900-02-05,FA Cup,First round replay,H,Portsmouth,,5,0,,,Wikipedia: 1899–1900 FA Cup
+1899-00,1900-02-17,FA Cup,Second round,A,Preston North End,,0,1,,,Wikipedia: 1899–1900 FA Cup
+1900-01,1901-02-09,FA Cup,First round,A,Woolwich Arsenal,,0,2,,,Wikipedia: 1900–01 FA Cup
+1901-02,1902-02-01,FA Cup,First round,H,Derby County,,0,2,,,Wikipedia: 1901–02 FA Cup
+1902-03,1903-02-07,FA Cup,First round,H,The Wednesday,,0,0,,,Wikipedia: 1902–03 FA Cup
+1902-03,1903-02-12,FA Cup,First round replay,A,The Wednesday,,1,0,,,Wikipedia: 1902–03 FA Cup
+1902-03,1903-02-21,FA Cup,Second round,A,Derby County,,0,2,,,Wikipedia: 1902–03 FA Cup
+1903-04,1904-02-06,FA Cup,First round proper,H,Liverpool,,3,1,,,Wikipedia: 1903–04 FA Cup
+1903-04,1904-02-20,FA Cup,Second round proper,H,Nottingham Forest,,3,1,,,Wikipedia: 1903–04 FA Cup
+1903-04,1904-03-05,FA Cup,Third round proper,A,Derby County,,1,2,,,Wikipedia: 1903–04 FA Cup
+1904-05,1905-02-04,FA Cup,First round,H,The Wednesday,,1,2,,,Wikipedia: 1904–05 FA Cup
+1905-06,1906-01-13,FA Cup,First round proper,A,Stoke,,0,1,,,Wikipedia: 1905–06 FA Cup
+1906-07,1907-01-12,FA Cup,First round,H,Manchester City,,2,2,,,Wikipedia: 1906–07 FA Cup
+1906-07,1907-01-16,FA Cup,First round replay,A,Manchester City,,1,0,,,Wikipedia: 1906–07 FA Cup
+1906-07,1907-02-02,FA Cup,Second round,H,Tottenham Hotspur,,1,1,,,Wikipedia: 1906–07 FA Cup
+1906-07,1907-02-07,FA Cup,Second round replay,A,Tottenham Hotspur,,1,1,,,Wikipedia: 1906–07 FA Cup
+1906-07,1907-02-11,FA Cup,Second round replay,A,Tottenham Hotspur,,1,2,,,Wikipedia: 1906–07 FA Cup
+1907-08,1908-01-11,FA Cup,First round,A,Leicester Fosse,,0,2,,,Wikipedia: 1907–08 FA Cup
+1908-09,1909-01-16,FA Cup,First round,A,Notts County,,1,0,,,Wikipedia: 1908–09 FA Cup
+1908-09,1909-02-06,FA Cup,Second round,H,Chelsea,,2,1,,,Wikipedia: 1908–09 FA Cup
+1908-09,1909-02-20,FA Cup,Third round,A,Manchester United,,1,6,,,Wikipedia: 1908–09 FA Cup
+1909-10,1910-01-15,FA Cup,First round,H,Accrington Stanley,,7,1,,,Wikipedia: 1909–10 FA Cup
+1909-10,1910-02-05,FA Cup,Second round,A,Bradford City,,2,1,,,Wikipedia: 1909–10 FA Cup
+1909-10,1910-02-19,FA Cup,Third round,A,Newcastle United,,1,3,,,Wikipedia: 1909–10 FA Cup
+1910-11,1911-01-14,FA Cup,First round,H,Southend United,,5,1,,,Wikipedia: 1910–11 FA Cup
+1910-11,1911-02-04,FA Cup,Second round,H,Tottenham Hotspur,,0,0,,,Wikipedia: 1910–11 FA Cup
+1910-11,1911-02-08,FA Cup,Second round replay,A,Tottenham Hotspur,,2,0,,,Wikipedia: 1910–11 FA Cup
+1910-11,1911-02-25,FA Cup,Third round,A,Middlesbrough,,3,0,,,Wikipedia: 1910–11 FA Cup
+1910-11,1911-03-11,FA Cup,Fourth round,A,West Ham United,,3,2,,,Wikipedia: 1910–11 FA Cup
+1910-11,1911-03-25,FA Cup,Semi-final,N,Bradford City,,0,3,,,Wikipedia: 1910–11 FA Cup
+1911-12,1912-01-13,FA Cup,First round,H,Norwich City,,4,1,,,Wikipedia: 1911–12 FA Cup
+1911-12,1912-02-03,FA Cup,Second round,A,Derby County,,2,1,,,Wikipedia: 1911–12 FA Cup
+1911-12,1912-02-24,FA Cup,Third round,H,Wolverhampton Wanderers,,3,2,,,Wikipedia: 1911–12 FA Cup
+1911-12,1912-03-09,FA Cup,Fourth round,A,Manchester United,,1,1,,,Wikipedia: 1911–12 FA Cup
+1911-12,1912-03-14,FA Cup,Fourth round replay,H,Manchester United,,4,2,,,Wikipedia: 1911–12 FA Cup
+1911-12,1912-03-30,FA Cup,Semi-final,N,West Bromwich Albion,,0,0,,,Wikipedia: 1911–12 FA Cup
+1911-12,1912-04-03,FA Cup,Semi-final replay,N,West Bromwich Albion,,0,1,,,Wikipedia: 1911–12 FA Cup
+1912-13,1913-01-18,FA Cup,First round,H,Northampton Town,,7,2,,,Wikipedia: 1912–13 FA Cup
+1912-13,1913-02-01,FA Cup,Second round,A,Barnsley,,3,2,,,Wikipedia: 1912–13 FA Cup
+1912-13,1913-02-22,FA Cup,Third round,A,Reading,,2,1,,,Wikipedia: 1912–13 FA Cup
+1912-13,1913-03-08,FA Cup,Fourth round,H,Burnley,,0,1,,,Wikipedia: 1912–13 FA Cup
+1913-14,1914-01-10,FA Cup,First round,H,Middlesbrough,,3,0,,,Wikipedia: 1913–14 FA Cup
+1913-14,1914-01-31,FA Cup,Second round,H,Bury,,2,0,,,Wikipedia: 1913–14 FA Cup
+1913-14,1914-02-21,FA Cup,Third round,H,Manchester City,,1,2,,,Wikipedia: 1913–14 FA Cup
+1914-15,1915-01-09,FA Cup,First round,A,Swansea Town,,0,1,,,Wikipedia: 1914–15 FA Cup
+1919-20,1920-01-10,FA Cup,First round,H,Wolverhampton Wanderers,,2,2,,,Wikipedia: 1919–20 FA Cup
+1919-20,1920-01-15,FA Cup,First round replay,A,Wolverhampton Wanderers,,0,1,,,Wikipedia: 1919–20 FA Cup
+1920-21,1921-01-08,FA Cup,First round,H,Fulham,,1,1,,,Wikipedia: 1920–21 FA Cup
+1920-21,1921-01-12,FA Cup,First round replay,A,Fulham,,0,1,,,Wikipedia: 1920–21 FA Cup
+1921-22,1922-01-07,FA Cup,First round,H,Southport,,1,1,,,Wikipedia: 1921–22 FA Cup
+1921-22,1922-01-11,FA Cup,First round replay,A,Southport,,2,0,,,Wikipedia: 1921–22 FA Cup
+1921-22,1922-01-28,FA Cup,Second round,A,Swindon Town,,1,0,,,Wikipedia: 1921–22 FA Cup
+1921-22,1922-02-18,FA Cup,Third round,H,Huddersfield Town,,1,1,,,Wikipedia: 1921–22 FA Cup
+1921-22,1922-02-22,FA Cup,Third round replay,A,Huddersfield Town,,0,5,,,Wikipedia: 1921–22 FA Cup
+1922-23,1923-01-13,FA Cup,First round,A,Aston Villa,,1,0,,,Wikipedia: 1922–23 FA Cup
+1922-23,1923-02-03,FA Cup,Second round,A,South Shields,,0,0,,,Wikipedia: 1922–23 FA Cup
+1922-23,1923-02-07,FA Cup,Second round replay,H,South Shields,,0,1,,,Wikipedia: 1922–23 FA Cup
+1923-24,1924-01-12,FA Cup,First round,A,Corinthian,,0,1,,,Wikipedia: 1923–24 FA Cup
+1924-25,1925-01-10,FA Cup,First round,H,Oldham Athletic,,1,0,,,Wikipedia: 1924–25 FA Cup
+1924-25,1925-01-31,FA Cup,Second round,H,Portsmouth,,0,0,,,Wikipedia: 1924–25 FA Cup
+1924-25,1925-02-04,FA Cup,Second round replay,A,Portsmouth,,0,0,,,Wikipedia: 1924–25 FA Cup
+1924-25,1925-02-09,FA Cup,Second round replay,H,Portsmouth,,1,0,,,Wikipedia: 1924–25 FA Cup
+1924-25,1925-02-21,FA Cup,Third round,A,Tottenham Hotspur,,2,2,,,Wikipedia: 1924–25 FA Cup
+1924-25,1925-02-25,FA Cup,Third round replay,H,Tottenham Hotspur,,3,1,,,Wikipedia: 1924–25 FA Cup
+1924-25,1925-03-07,FA Cup,Fourth round,H,Blackpool,,1,0,,,Wikipedia: 1924–25 FA Cup
+1924-25,1925-03-28,FA Cup,Semi-final,N,Cardiff City,,1,3,,,Wikipedia: 1924–25 FA Cup
+1925-26,1926-01-09,FA Cup,Third round,H,Preston North End,,1,1,,,Wikipedia: 1925–26 FA Cup
+1925-26,1926-01-14,FA Cup,Third round replay,A,Preston North End,,4,1,,,Wikipedia: 1925–26 FA Cup
+1925-26,1926-01-30,FA Cup,Fourth round,A,Arsenal,,1,3,,,Wikipedia: 1925–26 FA Cup
+1926-27,1927-01-08,FA Cup,Third round,A,Southport,,0,2,,,Wikipedia: 1926–27 FA Cup
+1927-28,1928-01-14,FA Cup,Third round,H,Newcastle United,,4,1,,,Wikipedia: 1927–28 FA Cup
+1927-28,1928-01-28,FA Cup,Fourth round,A,Exeter City,,2,2,,,Wikipedia: 1927–28 FA Cup
+1927-28,1928-02-02,FA Cup,Fourth round replay,H,Exeter City,,3,1,,,Wikipedia: 1927–28 FA Cup
+1927-28,1928-02-18,FA Cup,Fifth round,H,Port Vale,,2,1,,,Wikipedia: 1927–28 FA Cup
+1927-28,1928-03-03,FA Cup,Sixth round,H,Manchester United,,2,0,,,Wikipedia: 1927–28 FA Cup
+1927-28,1928-03-24,FA Cup,Semi-final,N,Arsenal,,1,0,,,Wikipedia: 1927–28 FA Cup
+1927-28,1928-04-21,FA Cup,Final,N,Huddersfield Town,,3,1,,,Wikipedia: 1927–28 FA Cup
+1928-29,1929-01-12,FA Cup,Third round,H,Barnsley,,1,0,,,Wikipedia: 1928–29 FA Cup
+1928-29,1929-01-26,FA Cup,Fourth round,H,Derby County,,1,1,,,Wikipedia: 1928–29 FA Cup
+1928-29,1929-01-31,FA Cup,Fourth round replay,A,Derby County,,3,0,,,Wikipedia: 1928–29 FA Cup
+1928-29,1929-02-16,FA Cup,Fifth round,H,Bury,,1,0,,,Wikipedia: 1928–29 FA Cup
+1928-29,1929-03-02,FA Cup,Sixth round,H,Bolton Wanderers,,1,1,,,Wikipedia: 1928–29 FA Cup
+1928-29,1929-03-06,FA Cup,Sixth round replay,A,Bolton Wanderers,,1,2,,,Wikipedia: 1928–29 FA Cup
+1929-30,1930-01-11,FA Cup,Third round,H,Northampton Town,,4,1,,,Wikipedia: 1929–30 FA Cup
+1929-30,1930-01-25,FA Cup,Fourth round,H,Everton,,4,1,,,Wikipedia: 1929–30 FA Cup
+1929-30,1930-02-15,FA Cup,Fifth round,A,Aston Villa,,1,4,,,Wikipedia: 1929–30 FA Cup
+1930-31,1931-01-10,FA Cup,Third round,H,Walsall,,1,1,,,Wikipedia: 1930–31 FA Cup
+1930-31,1931-01-15,FA Cup,Third round replay,A,Walsall,,3,0,,,Wikipedia: 1930–31 FA Cup
+1930-31,1931-01-24,FA Cup,Fourth round,H,Bristol Rovers,,5,1,,,Wikipedia: 1930–31 FA Cup
+1930-31,1931-02-14,FA Cup,Fifth round,A,Chelsea,,0,3,,"61,170",Wikipedia: 1930–31 FA Cup
+1931-32,1932-01-09,FA Cup,Third round,A,Burton Town,,4,0,,,Wikipedia: 1931–32 FA Cup
+1931-32,1932-01-23,FA Cup,Fourth round,A,Derby County,,2,3,,,Wikipedia: 1931–32 FA Cup
+1932-33,1933-01-14,FA Cup,Third round,A,Lincoln City,,5,1,,,Wikipedia: 1932–33 FA Cup
+1932-33,1933-01-28,FA Cup,Fourth round,A,Birmingham,,0,3,,,Wikipedia: 1932–33 FA Cup
+1933-34,1934-01-13,FA Cup,Third round,A,Manchester City,,1,3,,,Wikipedia: 1933–34 FA Cup
+1934-35,1935-01-12,FA Cup,Third round,A,Middlesbrough,,1,1,,,Wikipedia: 1934–35 FA Cup
+1934-35,1935-01-17,FA Cup,Third round replay,H,Middlesbrough,,1,0,,,Wikipedia: 1934–35 FA Cup
+1934-35,1935-01-26,FA Cup,Fourth round,H,Liverpool,,1,0,,,Wikipedia: 1934–35 FA Cup
+1934-35,1935-02-21,FA Cup,Fifth round,H,Birmingham,,1,2,,,Wikipedia: 1934–35 FA Cup
+1935-36,1936-01-11,FA Cup,Third round,H,Bolton Wanderers,,1,1,,,Wikipedia: 1935–36 FA Cup
+1935-36,1936-01-15,FA Cup,Third round replay,A,Bolton Wanderers,,1,0,,,Wikipedia: 1935–36 FA Cup
+1935-36,1936-02-03,FA Cup,Fourth round,A,Bradford City,,1,3,,,Wikipedia: 1935–36 FA Cup
+1936-37,1937-01-16,FA Cup,Third round,H,Accrington Stanley,,2,2,,,Wikipedia: 1936–37 FA Cup
+1936-37,1937-01-20,FA Cup,Third round replay,A,Accrington Stanley,,1,3,,,Wikipedia: 1936–37 FA Cup
+1937-38,1938-01-08,FA Cup,Third round,A,Tottenham Hotspur,,2,3,,,Wikipedia: 1937–38 FA Cup
+1938-39,1939-01-07,FA Cup,Third round,H,Swansea Town,,2,0,,,Wikipedia: 1938–39 FA Cup
+1938-39,1939-01-21,FA Cup,Fourth round,H,Southend United,,4,2,,,Wikipedia: 1938–39 FA Cup
+1938-39,1939-02-11,FA Cup,Fifth round,A,Sunderland,,1,1,,,Wikipedia: 1938–39 FA Cup
+1938-39,1939-02-16,FA Cup,Fifth round replay,H,Sunderland,,0,0,,,Wikipedia: 1938–39 FA Cup
+1938-39,1939-02-20,FA Cup,Fifth round replay,H,Sunderland,,1,0,,,Wikipedia: 1938–39 FA Cup
+1938-39,1939-03-04,FA Cup,Sixth round,A,Huddersfield Town,,1,1,,,Wikipedia: 1938–39 FA Cup
+1938-39,1939-03-09,FA Cup,Sixth round replay,H,Huddersfield Town,,1,2,,,Wikipedia: 1938–39 FA Cup
+1945-46,1946-01-05,FA Cup,Third round,A,Bolton Wanderers,,0,1,,,Wikipedia: 1945–46 FA Cup
+1945-46,1946-01-09,FA Cup,Third round,H,Bolton Wanderers,,1,3,,,Wikipedia: 1945–46 FA Cup
+1945-46,1946-01-09,FA Cup,Third round,A,Bolton Wanderers,,1,4,,,Wikipedia: 1945–46 FA Cup
+1946-47,1947-01-11,FA Cup,Third round,H,Hull City,,1,1,,,Wikipedia: 1946–47 FA Cup
+1946-47,1947-01-16,FA Cup,Third round replay,A,Hull City,,3,0,,,Wikipedia: 1946–47 FA Cup
+1946-47,1947-01-25,FA Cup,Fourth round,H,Port Vale,,2,0,,,Wikipedia: 1946–47 FA Cup
+1946-47,1947-02-08,FA Cup,Fifth round,A,Charlton Athletic,,0,1,,,Wikipedia: 1946–47 FA Cup
+1947-48,1948-01-10,FA Cup,Third round,H,West Ham United,,0,0,,,Wikipedia: 1947–48 FA Cup
+1947-48,1948-01-17,FA Cup,Third round replay,A,West Ham United,,4,2,,,Wikipedia: 1947–48 FA Cup
+1947-48,1948-01-24,FA Cup,Fourth round,A,Southampton,,2,3,,,Wikipedia: 1947–48 FA Cup
+1948-49,1949-01-08,FA Cup,Third round,H,Hull City,,1,2,,,Wikipedia: 1948–49 FA Cup
+1949-50,1950-01-07,FA Cup,Third round,H,Liverpool,,0,0,,,Wikipedia: 1949–50 FA Cup
+1949-50,1950-01-11,FA Cup,Third round replay,A,Liverpool,,1,2,,,Wikipedia: 1949–50 FA Cup
+1950-51,1951-01-06,FA Cup,Third round,A,Bristol City,,1,2,,,Wikipedia: 1950–51 FA Cup
+1951-52,1952-01-12,FA Cup,Third round,A,Nottingham Forest,,2,2,,,Wikipedia: 1951–52 FA Cup
+1951-52,1952-01-16,FA Cup,Third round replay,H,Nottingham Forest,,2,0,,,Wikipedia: 1951–52 FA Cup
+1951-52,1952-02-02,FA Cup,Fourth round,H,Hull City,,2,0,,,Wikipedia: 1951–52 FA Cup
+1951-52,1952-02-23,FA Cup,Fifth round,H,West Bromwich Albion,,1,0,,,Wikipedia: 1951–52 FA Cup
+1951-52,1952-03-08,FA Cup,Sixth round,H,Burnley,,3,1,,,Wikipedia: 1951–52 FA Cup
+1951-52,1952-03-29,FA Cup,Semi-final,N,Newcastle United,,0,0,,,Wikipedia: 1951–52 FA Cup
+1951-52,1952-04-02,FA Cup,Semi-final replay,N,Newcastle United,,1,2,,,Wikipedia: 1951–52 FA Cup
+1952-53,1953-01-10,FA Cup,Third round,A,Luton Town,,1,6,,,Wikipedia: 1952–53 FA Cup
+1953-54,1954-01-09,FA Cup,Third round,A,Bristol Rovers,,1,0,,,Wikipedia: 1953–54 FA Cup
+1953-54,1954-01-30,FA Cup,Fourth round,H,Hull City,,2,2,,,Wikipedia: 1953–54 FA Cup
+1953-54,1954-02-04,FA Cup,Fourth round replay,A,Hull City,,1,2,,,Wikipedia: 1953–54 FA Cup
+1954-55,1955-01-08,FA Cup,Third round,H,Swansea Town,,0,2,,,Wikipedia: 1954–55 FA Cup
+1955-56,1956-01-07,FA Cup,Third round,A,Northampton Town,,2,1,,,Wikipedia: 1955–56 FA Cup
+1955-56,1956-01-28,FA Cup,Fourth round,A,Barnsley,,1,0,,,Wikipedia: 1955–56 FA Cup
+1955-56,1956-02-18,FA Cup,Fifth round,A,West Ham United,,0,0,,,Wikipedia: 1955–56 FA Cup
+1955-56,1956-02-23,FA Cup,Fifth round replay,H,West Ham United,,2,3,,,Wikipedia: 1955–56 FA Cup
+1956-57,1957-01-05,FA Cup,Third round,A,Everton,,0,1,,"56,293",Wikipedia: 1956–57 FA Cup
+1957-58,1958-01-04,FA Cup,Third round,A,Rotherham United,,4,1,,,Wikipedia: 1957–58 FA Cup
+1957-58,1958-01-29,FA Cup,Fourth round,A,Everton,,2,1,,,Wikipedia: 1957–58 FA Cup
+1957-58,1958-02-15,FA Cup,Fifth round,A,Cardiff City,,0,0,,,Wikipedia: 1957–58 FA Cup
+1957-58,1958-02-20,FA Cup,Fifth round replay,H,Cardiff City,,2,1,,,Wikipedia: 1957–58 FA Cup
+1957-58,1958-03-01,FA Cup,Sixth round,H,Liverpool,,2,1,,"51,000",Wikipedia: 1957–58 FA Cup
+1957-58,1958-03-22,FA Cup,Semi-final,N,Bolton Wanderers,,1,2,,,Wikipedia: 1957–58 FA Cup
+1958-59,1959-01-10,FA Cup,Third round,H,Leyton Orient,,4,2,,,Wikipedia: 1958–59 FA Cup
+1958-59,1959-01-28,FA Cup,Fourth round,H,Burnley,,1,2,,,Wikipedia: 1958–59 FA Cup
+1959-60,1960-01-09,FA Cup,Third round,A,Sunderland,,1,1,,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-01-13,FA Cup,Third round replay,H,Sunderland,,4,1,,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-01-30,FA Cup,Fourth round,H,Blackpool,,1,1,,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-02-03,FA Cup,Fourth round replay,A,Blackpool,,3,0,,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-02-20,FA Cup,Fifth round,A,Tottenham Hotspur,,3,1,,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-03-12,FA Cup,Sixth round,A,Burnley,,3,3,,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-03-16,FA Cup,Sixth round replay,H,Burnley,,2,0,a.e.t.,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-03-26,FA Cup,Semi-final,N,Sheffield Wednesday,,2,1,,,Wikipedia: 1959–60 FA Cup
+1959-60,1960-05-07,FA Cup,Final,N,Wolverhampton Wanderers,,0,3,,,Wikipedia: 1959–60 FA Cup
+1960-61,1961-01-07,FA Cup,Third round,A,Chesterfield,,0,0,,,Wikipedia: 1960–61 FA Cup
+1960-61,1961-01-11,FA Cup,Third round replay,H,Chesterfield,,3,0,,,Wikipedia: 1960–61 FA Cup
+1960-61,1961-01-28,FA Cup,Fourth round,A,Bolton Wanderers,,3,3,,,Wikipedia: 1960–61 FA Cup
+1960-61,1961-02-01,FA Cup,Fourth round replay,H,Bolton Wanderers,,4,0,,,Wikipedia: 1960–61 FA Cup
+1960-61,1961-02-18,FA Cup,Fifth round,A,Sheffield United,,1,2,,,Wikipedia: 1960–61 FA Cup
+1961-62,1962-01-06,FA Cup,Third round,A,Brighton & Hove Albion,,3,0,,,Wikipedia: 1961–62 FA Cup
+1961-62,1962-01-27,FA Cup,Fourth round,A,Stoke City,,1,0,,,Wikipedia: 1961–62 FA Cup
+1961-62,1962-02-17,FA Cup,Fifth round,H,Middlesbrough,,2,1,,,Wikipedia: 1961–62 FA Cup
+1961-62,1962-03-10,FA Cup,Sixth round,A,Fulham,,2,2,,,Wikipedia: 1961–62 FA Cup
+1961-62,1962-03-14,FA Cup,Sixth round replay,H,Fulham,,0,1,,,Wikipedia: 1961–62 FA Cup
+1962-63,1963-03-05,FA Cup,Third round,H,Middlesbrough,,1,1,,,Wikipedia: 1962–63 FA Cup
+1962-63,1963-03-11,FA Cup,Third round replay,A,Middlesbrough,,1,3,,,Wikipedia: 1962–63 FA Cup
+1963-64,1964-01-04,FA Cup,Third round,H,Grimsby Town,,4,0,,,Wikipedia: 1963–64 FA Cup
+1963-64,1964-01-25,FA Cup,Fourth round,H,Fulham,,2,0,,,Wikipedia: 1963–64 FA Cup
+1963-64,1964-02-15,FA Cup,Fifth round,A,Oxford United,,1,3,,,Wikipedia: 1963–64 FA Cup
+1964-65,1965-01-09,FA Cup,Third round,A,Leicester City,,2,2,,,Wikipedia: 1964–65 FA Cup
+1964-65,1965-01-14,FA Cup,Third round replay,H,Leicester City,,1,2,,,Wikipedia: 1964–65 FA Cup
+1965-66,1966-01-22,FA Cup,Third round,H,Arsenal,,3,0,,,Wikipedia: 1965–66 FA Cup
+1965-66,1966-02-12,FA Cup,Fourth round,A,West Ham United,,3,3,,,Wikipedia: 1965–66 FA Cup
+1965-66,1966-02-16,FA Cup,Fourth round replay,H,West Ham United,,4,1,,,Wikipedia: 1965–66 FA Cup
+1965-66,1966-03-05,FA Cup,Fifth round,A,Norwich City,,2,2,,,Wikipedia: 1965–66 FA Cup
+1965-66,1966-03-09,FA Cup,Fifth round replay,H,Norwich City,,3,2,,,Wikipedia: 1965–66 FA Cup
+1965-66,1966-03-26,FA Cup,Sixth round,H,Sheffield Wednesday,,1,2,,,Wikipedia: 1965–66 FA Cup
+1966-67,1967-01-28,FA Cup,Third round,H,Carlisle United,,1,2,,,Wikipedia: 1966–67 FA Cup
+1967-68,1968-01-27,FA Cup,Third round proper,A,Swindon Town,,0,1,,"20,830",Wikipedia: 1967–68 FA Cup
+1968-69,1969-01-04,FA Cup,Third round,H,Stockport County,,2,0,,,Wikipedia: 1968–69 FA Cup
+1968-69,1969-01-25,FA Cup,Fourth round,H,Portsmouth,,4,0,,,Wikipedia: 1968–69 FA Cup
+1968-69,1969-02-24,FA Cup,Fifth round,H,Manchester City,,1,4,,,Wikipedia: 1968–69 FA Cup
+1969-70,1970-01-03,FA Cup,Third round,H,Swindon Town,,0,4,,,Wikipedia: 1969–70 FA Cup
+1970-71,1971-01-02,FA Cup,Third round,A,Everton,,0,2,,,Wikipedia: 1970–71 FA Cup
+1971-72,1971-11-20,FA Cup,First round,H,Port Vale,,1,1,,,Wikipedia: 1971–72 FA Cup
+1971-72,1971-11-22,FA Cup,First round replay,A,Port Vale,,1,3,,"5,717",Wikipedia: 1971–72 FA Cup
+1972-73,1972-11-18,FA Cup,First round,A,Lincoln City,,2,2,,,Wikipedia: 1972–73 FA Cup
+1972-73,1972-11-27,FA Cup,First round replay,H,Lincoln City,,4,1,,,Wikipedia: 1972–73 FA Cup
+1972-73,1972-12-09,FA Cup,Second round,H,Crewe Alexandra,,0,1,,,Wikipedia: 1972–73 FA Cup
+1973-74,1973-11-24,FA Cup,First round,A,Willington,,0,0,,,Wikipedia: 1973–74 FA Cup
+1973-74,1973-12-03,FA Cup,First round replay,H,Willington,,6,1,,,Wikipedia: 1973–74 FA Cup
+1973-74,1973-12-15,FA Cup,Second round,H,Altrincham,,0,0,,,Wikipedia: 1973–74 FA Cup
+1973-74,1973-12-19,FA Cup,Second round replay,A,Altrincham,,2,0,,,Wikipedia: 1973–74 FA Cup
+1973-74,1974-01-05,FA Cup,Third round,A,Everton,,0,3,,,Wikipedia: 1973–74 FA Cup
+1974-75,1974-11-23,FA Cup,First round,A,Matlock Town,,4,1,,,Wikipedia: 1974–75 FA Cup
+1974-75,1974-12-14,FA Cup,Second round,H,Darlington,,1,0,,,Wikipedia: 1974–75 FA Cup
+1974-75,1975-01-04,FA Cup,Third round,H,Bristol Rovers,,1,2,,,Wikipedia: 1974–75 FA Cup
+1975-76,1976-01-03,FA Cup,Third round,A,Luton Town,,0,2,,,Wikipedia: 1975–76 FA Cup
+1976-77,1977-01-08,FA Cup,Third round,A,Charlton Athletic,,1,1,,,Wikipedia: 1976–77 FA Cup
+1976-77,1977-01-12,FA Cup,Third round replay,H,Charlton Athletic,,2,0,,,Wikipedia: 1976–77 FA Cup
+1976-77,1977-01-29,FA Cup,Fourth round,H,Orient,,3,0,,,Wikipedia: 1976–77 FA Cup
+1976-77,1977-02-26,FA Cup,Fifth round,A,Derby County,,1,3,,,Wikipedia: 1976–77 FA Cup
+1977-78,1978-01-07,FA Cup,Third round,H,Shrewsbury Town,,2,1,,,Wikipedia: 1977–78 FA Cup
+1977-78,1978-01-28,FA Cup,Fourth round,A,Orient,,1,3,,,Wikipedia: 1977–78 FA Cup
+1978-79,1979-01-10,FA Cup,Third round,H,Millwall,,2,1,,,Wikipedia: 1978–79 FA Cup
+1978-79,1979-01-30,FA Cup,Fourth round,A,Liverpool,,0,1,,,Wikipedia: 1978–79 FA Cup
+1979-80,1979-11-24,FA Cup,First round,A,Kidderminster Harriers,,2,0,,,Wikipedia: 1979–80 FA Cup
+1979-80,1979-12-17,FA Cup,Second round,H,Stafford Rangers,,2,0,,,Wikipedia: 1979–80 FA Cup
+1979-80,1980-01-08,FA Cup,Third round,H,Fulham,,1,1,,,Wikipedia: 1979–80 FA Cup
+1979-80,1980-01-15,FA Cup,Third round replay,A,Fulham,,1,0,,,Wikipedia: 1979–80 FA Cup
+1979-80,1980-01-26,FA Cup,Fourth round,H,Coventry City,,1,0,,,Wikipedia: 1979–80 FA Cup
+1979-80,1980-02-16,FA Cup,Fifth round,H,Aston Villa,,1,1,,,Wikipedia: 1979–80 FA Cup
+1979-80,1980-02-20,FA Cup,Fifth round replay,A,Aston Villa,,0,1,,,Wikipedia: 1979–80 FA Cup
+1980-81,1981-01-03,FA Cup,Third round,A,Notts County,,1,2,,,Wikipedia: 1980–81 FA Cup
+1981-82,1982-01-02,FA Cup,Third round,A,West Bromwich Albion,,2,3,,,Wikipedia: 1981–82 FA Cup
+1982-83,1983-01-08,FA Cup,Third round,H,Liverpool,,1,2,,,Wikipedia: 1982–83 FA Cup
+1983-84,1984-01-07,FA Cup,Third round,H,Chelsea,,1,0,,,Wikipedia: 1983–84 FA Cup
+1983-84,1984-01-28,FA Cup,Fourth round,A,Swindon Town,,2,1,,,Wikipedia: 1983–84 FA Cup
+1983-84,1984-02-17,FA Cup,Fifth round,H,Southampton,,0,1,,,Wikipedia: 1983–84 FA Cup
+1984-85,1985-01-05,FA Cup,Third round,A,Portsmouth,,0,0,,,Wikipedia: 1984–85 FA Cup
+1984-85,1985-01-26,FA Cup,Third round replay,H,Portsmouth,,2,1,,,Wikipedia: 1984–85 FA Cup
+1984-85,1985-01-30,FA Cup,Fourth round,A,Oxford United,,1,0,,,Wikipedia: 1984–85 FA Cup
+1984-85,1985-02-15,FA Cup,Fifth round,H,Manchester United,,0,2,,,Wikipedia: 1984–85 FA Cup
+1985-86,1986-01-04,FA Cup,Third round,A,Nottingham Forest,,1,1,,,Wikipedia: 1985–86 FA Cup
+1985-86,1986-01-13,FA Cup,Third round replay,H,Nottingham Forest,,3,2,,,Wikipedia: 1985–86 FA Cup
+1985-86,1986-01-25,FA Cup,Fourth round,A,Everton,,1,3,,,Wikipedia: 1985–86 FA Cup
+1986-87,1987-01-10,FA Cup,Third round,A,Portsmouth,,0,2,,,Wikipedia: 1986–87 FA Cup
+1987-88,1988-01-09,FA Cup,Third round,H,Portsmouth,,1,2,,,Wikipedia: 1987–88 FA Cup
+1988-89,1989-01-07,FA Cup,Third round,A,Welling United,,1,0,,,Wikipedia: 1988–89 FA Cup
+1988-89,1989-01-28,FA Cup,Fourth round,H,Sheffield Wednesday,,2,1,,,Wikipedia: 1988–89 FA Cup
+1988-89,1989-02-18,FA Cup,Fifth round,H,Brentford,,0,2,,,Wikipedia: 1988–89 FA Cup
+1989-90,1990-01-06,FA Cup,Third round,H,Aston Villa,,2,2,,,Wikipedia: 1989–90 FA Cup
+1989-90,1990-01-10,FA Cup,Third round replay,A,Aston Villa,,1,3,,,Wikipedia: 1989–90 FA Cup
+1990-91,,FA Cup,Third round,H,Liverpool,,1,1,,,Wikipedia: 1990–91 FA Cup
+1990-91,,FA Cup,Third round replay,A,Liverpool,,0,3,,,Wikipedia: 1990–91 FA Cup
+1991-92,,FA Cup,Third round,H,Kettering Town,,4,1,,,Wikipedia: 1991–92 FA Cup
+1991-92,,FA Cup,Fourth round,A,Notts County,,1,2,,,Wikipedia: 1991–92 FA Cup
+1992-93,,FA Cup,Third round,H,AFC Bournemouth,,3,1,,,Wikipedia: 1992–93 FA Cup
+1992-93,,FA Cup,Fourth round,A,Crewe Alexandra,,3,0,,,Wikipedia: 1992–93 FA Cup
+1992-93,,FA Cup,Fifth round,H,Newcastle United,,1,0,,,Wikipedia: 1992–93 FA Cup
+1992-93,,FA Cup,Sixth round,H,Sheffield United,,0,0,,,Wikipedia: 1992–93 FA Cup
+1992-93,,FA Cup,Sixth round replay,A,Sheffield United,,2,2,lost 3–5 on penalties,,Wikipedia: 1992–93 FA Cup
+1993-94,,FA Cup,Third round,H,Portsmouth,,3,3,,,Wikipedia: 1993–94 FA Cup
+1993-94,,FA Cup,Third round replay,A,Portsmouth,,3,1,,,Wikipedia: 1993–94 FA Cup
+1993-94,,FA Cup,Fourth round,A,Charlton Athletic,,0,0,,,Wikipedia: 1993–94 FA Cup
+1993-94,,FA Cup,Fourth round replay,H,Charlton Athletic,,0,1,,,Wikipedia: 1993–94 FA Cup
+1994-95,1995-01-08,FA Cup,Third round,A,Newcastle United,,1,1,,,Wikipedia: 1994–95 FA Cup
+1994-95,1995-01-18,FA Cup,Third round replay,H,Newcastle United,,1,2,,,Wikipedia: 1994–95 FA Cup
+1995-96,1996-01-06,FA Cup,Third round,A,Ipswich Town,,0,0,,,Wikipedia: 1995–96 FA Cup
+1995-96,1996-01-16,FA Cup,Third round replay,H,Ipswich Town,,0,1,,,Wikipedia: 1995–96 FA Cup
+1996-97,1997-01-04,FA Cup,Third round,H,Port Vale,,1,0,,,Wikipedia: 1996–97 FA Cup
+1996-97,1997-02-15,FA Cup,Fourth round,H,Coventry City,,1,2,,,Wikipedia: 1996–97 FA Cup
+1997-98,1998-01-03,FA Cup,Third round,H,Wigan Athletic,,4,2,,,Wikipedia: 1997–98 FA Cup
+1997-98,1998-01-26,FA Cup,Fourth round,A,Sheffield Wednesday,,3,0,,,Wikipedia: 1997–98 FA Cup
+1997-98,1998-02-14,FA Cup,Fifth round,A,West Ham United,,2,2,,,Wikipedia: 1997–98 FA Cup
+1997-98,1998-02-25,FA Cup,Fifth round replay,H,West Ham United,,1,1,lost 4–5 on penalties,,Wikipedia: 1997–98 FA Cup
+1998-99,1999-01-02,FA Cup,Third round,H,Charlton Athletic,,2,0,,,Wikipedia: 1998–99 FA Cup
+1998-99,1999-01-23,FA Cup,Fourth round,H,Sunderland,,1,0,,,Wikipedia: 1998–99 FA Cup
+1998-99,1999-02-14,FA Cup,Fifth round,A,Newcastle United,,0,0,,,Wikipedia: 1998–99 FA Cup
+1998-99,1999-02-24,FA Cup,Fifth round replay,H,Newcastle United,,0,1,,,Wikipedia: 1998–99 FA Cup
+1999-00,1999-12-11,FA Cup,Third round,A,West Bromwich Albion,,2,2,,,Wikipedia: 1999–2000 FA Cup
+1999-00,1999-12-22,FA Cup,Third round replay,H,West Bromwich Albion,,2,0,a.e.t.,,Wikipedia: 1999–2000 FA Cup
+1999-00,2000-01-10,FA Cup,Fourth round,A,Liverpool,,1,0,,,Wikipedia: 1999–2000 FA Cup
+1999-00,2000-01-31,FA Cup,Fifth round,H,Newcastle United,,1,2,,,Wikipedia: 1999–2000 FA Cup
+2000-01,2001-01-06,FA Cup,Third round,H,Chester City,,2,0,,,Wikipedia: 2000–01 FA Cup
+2000-01,2001-01-27,FA Cup,Fourth round,H,Derby County,,0,0,,,Wikipedia: 2000–01 FA Cup
+2000-01,2001-02-07,FA Cup,Fourth round replay,A,Derby County,,5,2,,,Wikipedia: 2000–01 FA Cup
+2000-01,2001-02-17,FA Cup,Fifth round,A,Bolton Wanderers,,1,1,,,Wikipedia: 2000–01 FA Cup
+2000-01,2001-03-07,FA Cup,Fifth round replay,H,Bolton Wanderers,,3,0,,,Wikipedia: 2000–01 FA Cup
+2000-01,2001-03-10,FA Cup,Sixth round,A,Arsenal,,0,3,,,Wikipedia: 2000–01 FA Cup
+2001-02,,FA Cup,Third round,A,Barnsley,,1,1,,,Wikipedia: 2001–02 FA Cup
+2001-02,,FA Cup,Third round replay,H,Barnsley,,3,1,,,Wikipedia: 2001–02 FA Cup
+2001-02,,FA Cup,Fourth round,A,Millwall,,1,0,,,Wikipedia: 2001–02 FA Cup
+2001-02,,FA Cup,Fifth round,A,Middlesbrough,,0,1,,,Wikipedia: 2001–02 FA Cup
+2002-03,2003-01-04,FA Cup,Third round,A,Aston Villa,,4,1,,"23,884",Wikipedia: 2002–03 FA Cup
+2002-03,2003-01-25,FA Cup,Fourth round,H,Sunderland,,3,3,,"14,315",Wikipedia: 2002–03 FA Cup
+2002-03,2003-02-05,FA Cup,Fourth round replay,A,Sunderland,,2,2,lost 0–3 on penalties,"15,745",Wikipedia: 2002–03 FA Cup
+2003-04,2004-01-03,FA Cup,Third round,A,Birmingham City,,0,4,date of the round; exact date not in source,,Wikipedia: 2003–04 FA Cup
+2004-05,2005-01-08,FA Cup,Third round,A,Cardiff City,,1,1,date of the round; exact date not in source,"14,145",Wikipedia: 2004–05 FA Cup
+2004-05,2005-01-08,FA Cup,Third round replay,H,Cardiff City,,3,2,date of the round; exact date not in source,"9,140",Wikipedia: 2004–05 FA Cup
+2004-05,2005-01-29,FA Cup,Fourth round,H,Colchester United,,3,0,date of the round; exact date not in source,"10,634",Wikipedia: 2004–05 FA Cup
+2004-05,2005-02-19,FA Cup,Fifth round,A,Burnley,,0,0,date of the round; exact date not in source,"21,468",Wikipedia: 2004–05 FA Cup
+2004-05,2005-02-19,FA Cup,Fifth round replay,H,Burnley,,2,1,date of the round; exact date not in source,"28,691",Wikipedia: 2004–05 FA Cup
+2004-05,2005-03-13,FA Cup,Sixth round,H,Leicester City,,1,0,,,Wikipedia: 2004–05 FA Cup
+2004-05,2005-04-16,FA Cup,Semi-final,N,Arsenal,,0,3,,,Wikipedia: 2004–05 FA Cup
+2005-06,2006-01-07,FA Cup,Third round,H,Queens Park Rangers,,3,0,date of the round; exact date not in source,"12,705",Wikipedia: 2005–06 FA Cup
+2005-06,2006-01-28,FA Cup,Fourth round,A,West Ham United,,2,4,date of the round; exact date not in source,"23,700",Wikipedia: 2005–06 FA Cup
+2006-07,2007-01-06,FA Cup,Third round,A,Everton,,4,1,date of the round; exact date not in source,"24,426",Wikipedia: 2006–07 FA Cup
+2006-07,2007-01-27,FA Cup,Fourth round,A,Luton Town,,4,0,date of the round; exact date not in source,"5,887",Wikipedia: 2006–07 FA Cup
+2006-07,2007-02-17,FA Cup,Fifth round,A,Arsenal,,0,0,date of the round; exact date not in source,"56,761",Wikipedia: 2006–07 FA Cup
+2006-07,2007-02-17,FA Cup,Fifth round replay,H,Arsenal,,1,0,date of the round; exact date not in source,"18,882",Wikipedia: 2006–07 FA Cup
+2006-07,2007-03-11,FA Cup,Sixth round,H,Manchester City,,2,0,,,Wikipedia: 2006–07 FA Cup
+2006-07,2007-04-15,FA Cup,Semi-final,N,Chelsea,,1,2,a.e.t.,,Wikipedia: 2006–07 FA Cup
+2007-08,2008-01-05,FA Cup,Third round,H,Coventry City,,1,4,date of the round; exact date not in source,"14,421",Wikipedia: 2007–08 FA Cup
+2008-09,2009-01-03,FA Cup,Third round,A,Blyth Spartans,,1,0,date of the round; exact date not in source,"3,445",Wikipedia: 2008–09 FA Cup
+2008-09,2009-01-24,FA Cup,Fourth round,A,Sunderland,,0,0,date of the round; exact date not in source,"22,634",Wikipedia: 2008–09 FA Cup
+2008-09,2009-01-24,FA Cup,Fourth round replay,H,Sunderland,,2,1,†; date of the round; exact date not in source,"10,112",Wikipedia: 2008–09 FA Cup
+2008-09,2009-02-14,FA Cup,Fifth round,H,Coventry City,,2,2,date of the round; exact date not in source,"15,053",Wikipedia: 2008–09 FA Cup
+2008-09,2009-02-14,FA Cup,Fifth round replay,A,Coventry City,,0,1,date of the round; exact date not in source,"22,793",Wikipedia: 2008–09 FA Cup
+2009-10,2010-01-02,FA Cup,Third round,A,Aston Villa,,1,3,date of the round; exact date not in source,"25,453",Wikipedia: 2009–10 FA Cup
+2010-11,2011-01-08,FA Cup,Third round proper,H,Queens Park Rangers,,1,0,,,Wikipedia: 2010–11 FA Cup
+2010-11,2011-01-29,FA Cup,Fourth round proper,A,Aston Villa,,1,3,,,Wikipedia: 2010–11 FA Cup
+2011-12,2012-01-07,FA Cup,Third round,A,Newcastle United,,1,2,,,Wikipedia: 2011–12 FA Cup
+2012-13,2013-01-05,FA Cup,Third round,H,Bristol City,,2,0,,,Wikipedia: 2012–13 FA Cup
+2012-13,2013-01-26,FA Cup,Fourth round,A,Derby County,,3,0,,,Wikipedia: 2012–13 FA Cup
+2012-13,2013-02-16,FA Cup,Fifth round,A,Arsenal,,1,0,,,Wikipedia: 2012–13 FA Cup
+2012-13,2013-03-10,FA Cup,Sixth round,A,Millwall,,0,0,,,Wikipedia: 2012–13 FA Cup
+2012-13,2013-03-13,FA Cup,Sixth round replay,H,Millwall,,0,1,,,Wikipedia: 2012–13 FA Cup
+2013-14,2014-01-04,FA Cup,Third round proper,H,Manchester City,,1,1,,,Wikipedia: 2013–14 FA Cup
+2013-14,2014-01-15,FA Cup,Third round proper replay,A,Manchester City,,0,5,,,Wikipedia: 2013–14 FA Cup
+2014-15,2015-01-03,FA Cup,Third round,A,Charlton Athletic,,2,1,,,Wikipedia: 2014–15 FA Cup
+2014-15,2015-01-24,FA Cup,Fourth round,H,Swansea City,,3,1,,,Wikipedia: 2014–15 FA Cup
+2014-15,2015-02-14,FA Cup,Fifth round,H,Stoke City,,4,1,,,Wikipedia: 2014–15 FA Cup
+2014-15,2015-03-08,FA Cup,Sixth round,A,Liverpool,,0,0,,,Wikipedia: 2014–15 FA Cup
+2014-15,2015-04-08,FA Cup,Sixth round replay,H,Liverpool,,0,1,,,Wikipedia: 2014–15 FA Cup
+2015-16,2016-01-18,FA Cup,Third round,A,Newport County,,2,1,,,Wikipedia: 2015–16 FA Cup
+2015-16,2016-01-30,FA Cup,Fourth round,A,Oxford United,,3,0,,,Wikipedia: 2015–16 FA Cup
+2015-16,2016-02-21,FA Cup,Fifth round,H,West Ham United,,1,5,,,Wikipedia: 2015–16 FA Cup
+2016-17,2017-01-07,FA Cup,Third round,A,Queens Park Rangers,,2,1,,,Wikipedia: 2016–17 FA Cup
+2016-17,2017-01-28,FA Cup,Fourth round,H,Blackpool,,2,0,,,Wikipedia: 2016–17 FA Cup
+2016-17,2017-02-19,FA Cup,Fifth round,H,Manchester United,,1,2,,,Wikipedia: 2016–17 FA Cup
+2017-18,2017-11-04,FA Cup,First round,H,Barnet,,3,1,,,Wikipedia: 2017–18 FA Cup
+2017-18,2017-12-03,FA Cup,Second round,H,Crewe Alexandra,,3,3,,,Wikipedia: 2017–18 FA Cup
+2017-18,2017-12-13,FA Cup,Second round replay,A,Crewe Alexandra,,1,0,,,Wikipedia: 2017–18 FA Cup
+2017-18,2018-01-06,FA Cup,Third round,H,Hull City,,0,1,,,Wikipedia: 2017–18 FA Cup
+2018-19,2019-01-05,FA Cup,Third round,A,Newcastle United,,1,1,,,Wikipedia: 2018–19 FA Cup
+2018-19,2019-01-15,FA Cup,Third round replay,H,Newcastle United,,2,4,a.e.t.,,Wikipedia: 2018–19 FA Cup
+2019-20,2020-01-04,FA Cup,Third round,A,Birmingham City,,1,2,,,Wikipedia: 2019–20 FA Cup
+2020-21,2021-01-09,FA Cup,Third round,H,Doncaster Rovers,,0,1,,,Wikipedia: 2020–21 FA Cup
+2021-22,2022-01-08,FA Cup,Third round,A,Wigan Athletic,,2,3,,,Wikipedia: 2021–22 FA Cup
+2022-23,2023-01-08,FA Cup,Third round,A,Norwich City,,1,0,,,Wikipedia: 2022–23 FA Cup
+2022-23,2023-01-28,FA Cup,Fourth round,H,Birmingham City,,2,2,,,Wikipedia: 2022–23 FA Cup
+2022-23,2023-01-31,FA Cup,Fourth round replay,A,Birmingham City,,1,0,a.e.t.,,Wikipedia: 2022–23 FA Cup
+2022-23,2023-02-28,FA Cup,Fifth round,A,Leicester City,,2,1,,,Wikipedia: 2022–23 FA Cup
+2022-23,2023-03-19,FA Cup,Quarter-final,A,Sheffield United,,2,3,,,Wikipedia: 2022–23 FA Cup
+2023-24,2024-01-06,FA Cup,Third round,H,Cambridge United,,5,2,,,Wikipedia: 2023–24 FA Cup
+2023-24,2024-01-29,FA Cup,Fourth round,H,Wrexham,,4,1,,,Wikipedia: 2023–24 FA Cup
+2023-24,2024-02-27,FA Cup,Fifth round,H,Newcastle United,,1,1,a.e.t. ) ( 3–4 p,,Wikipedia: 2023–24 FA Cup
+2024-25,2025-01-11,FA Cup,Third round,A,Middlesbrough,,1,0,,,Wikipedia: 2024–25 FA Cup
+2024-25,2025-02-09,FA Cup,Fourth round,H,Wolverhampton Wanderers,,0,2,,,Wikipedia: 2024–25 FA Cup
+2025-26,2026-01-11,FA Cup,Third round,A,Hull City,,0,0,a.e.t. ) ( 4–3 p,,Wikipedia: 2025–26 FA Cup

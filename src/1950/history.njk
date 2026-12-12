@@ -1,0 +1,87 @@
+---
+title: "75 Years"
+description: "Seventy-five years of Blackburn Rovers, 1875 to 1950: the Cup years, the Championships, Wembley in 1928, the War Cup final and the long road back."
+---
+{%- set e = editions["1950"] -%}
+<p class="strap">Diamond Jubilee Supplement · Page 2</p>
+<h2 class="banner">Seventy-Five Years of the Rovers</h2>
+<p class="byline">The story of the club, from a hotel meeting in 1875 to third place tonight</p>
+
+<div class="grid">
+  <div class="g8">
+    <div class="chap"><div class="yr">1875<small>–1884</small></div><div>
+      <h3>Old boys at the St. Leger</h3>
+      <p>The club was born at a meeting in the St. Leger Hotel on the 5th of November, 1875, called by John Lewis and Arthur Constantine, two young men who had learned the dribbling game at school. For years the Rovers had no ground of their own: they played at Oozehead, at Pleasington and at Alexandra Meadows, among others. They were the first club from the North to reach the English Cup Final, in 1882, and lost it to the Old Etonians by a single goal.</p>
+    </div></div>
+
+    <div class="chap"><div class="yr">1884<small>–1891</small></div><div>
+      <h3>Five Cups in eight years</h3>
+      <p>Then came the years that made the name. The Cup was won three seasons running, 1884, 1885 and 1886, and twice more in 1890 and 1891. William Townley’s three goals against Sheffield Wednesday in 1890 made the first hat-trick in a Cup Final. In 1888 the Rovers were among the twelve founders of the Football League, and in 1890 they moved to Ewood Park.</p>
+    </div></div>
+
+    <div class="chap"><div class="yr">1891<small>–1914</small></div><div>
+      <h3>Champions of England</h3>
+      <p>Lean seasons followed the Cup years, but the club rebuilt around Bob Crompton, a Blackburn lad who won forty-one England caps. With Jock Simpson, Danny Shea and Eddie Latheron in the forward line, the Rovers won the League Championship in 1911–12 and again in 1913–14. The Nuttall Street Stand opened on New Year’s Day, 1907, and remains the finest seat in the county.</p>
+    </div></div>
+
+    <div class="chap"><div class="yr">1928</div><div>
+      <h3>Wembley: the sixth Cup</h3>
+      {%- for m in results.matches %}{% if m.competition == "FA Cup" and m.round == "Final" and m.season == "1927-28" %}
+      <p>On {{ m.date | longDate }}, at the new Empire Stadium, the Rovers beat {{ m.opponent }} by {{ m.goals_for }} goals to {{ m.goals_against }}. Jack Roscamp scored inside the first minute and again late on; Tommy McLean got the other. Harry Healless lifted the Cup, and Blackburn turned out in its thousands to welcome the team home.</p>
+      {%- endif %}{% endfor %}
+    </div></div>
+
+    <div class="chap"><div class="yr">1936<small>–1939</small></div><div>
+      <h3>Down — and back as champions</h3>
+      <p>In 1936, after forty-four seasons of League football, every one of them in the top flight, the Rovers lost their place in the First Division for the first time. They were not gone long. Under Bob Crompton, back at Ewood as manager, the side of 1938–39 won the Second Division Championship, scoring {% for s in e.seasons %}{% if s.season == "1938-39" %}{{ s.goals_for }} League goals and finishing with {{ s.points }} points{% endif %}{% endfor %}. War broke out that September.</p>
+    </div></div>
+
+    <div class="chap"><div class="yr">1940</div><div>
+      <h3>The War Cup final</h3>
+      {%- for m in results.matches %}{% if m.competition == "War Cup" %}
+      <p>Wartime football went on, and the Rovers reached the final of the Football League War Cup. They met {{ m.opponent }} at Wembley on {{ m.date | longDate }}, four days after the last of the little ships came home from Dunkirk, and lost {{ m.goals_for }}–{{ m.goals_against }}. Bob Crompton, who had given the club half a century, died the following March.</p>
+      {%- endif %}{% endfor %}
+    </div></div>
+
+    <div class="chap"><div class="yr">1946<small>–1950</small></div><div>
+      <h3>The long road back</h3>
+      <p>League football returned in 1946, but the side could not hold its place in the First Division and went down in 1948. The following seasons were hard, and last season’s {{ (e.previousTable | rowFor("Blackburn Rovers")).position | ordinal }} place equalled the lowest finish in the club’s history. This autumn Jackie Bestall’s side has turned the corner. On the eve of the Jubilee the Rovers stand {{ (e.table | rowFor("Blackburn Rovers")).position | ordinal }} in the Second Division, and Ewood dares to hope.</p>
+    </div></div>
+  </div>
+
+  <aside class="g4 ruled-l">
+    <figure class="cut"><img src="img/cup.svg" alt="Drawing of the English Cup with blue and white ribbons"><figcaption>The Cup, 1928: the sixth time on the Ewood sideboard</figcaption></figure>
+
+    <div class="boxed black">
+      <h4>The Cup Finals</h4>
+      <table class="res" style="color:inherit">
+        <tbody>
+        {%- for m in results.matches %}{% if m.competition in ["FA Cup", "War Cup"] and m.round.indexOf("Final") == 0 and m.sortKey < e.date %}{% set o = m | outcome %}
+          <tr><td>{{ m.date | year }}{% if "replay" in m.round %}<br><small>replay</small>{% endif %}{% if m.competition == "War Cup" %}<br><small>War Cup</small>{% endif %}</td><td>{{ m.opponent }}</td><td class="n" style="color:{{ '#fff' if o == 'W' else '#f4c3b8' }}">{{ {"W": "Won", "D": "Drew", "L": "Lost"}[o] }} {{ m | score }}</td></tr>
+        {%- endif %}{% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="boxed">
+      <h4>Champions</h4>
+      {%- for s in e.seasons %}{% if s.position == "1" %}
+      <div class="fact"><span>{{ s.season | season }} · {{ "First Division" if s.division == "Football League" else s.division }}</span><b>{{ s.points }} pts</b></div>
+      {%- endif %}{% endfor %}
+    </div>
+
+    <div class="boxed">
+      <h4>Charity Shield</h4>
+      {%- for m in results.matches %}{% if m.competition == "Charity Shield" and m.sortKey < e.date %}{% set o = m | outcome %}
+      <div class="fact"><span>{{ m.date | year }} v {{ m.opponent }}</span><b>{{ {"W": "Won", "D": "Drew", "L": "Lost"}[o] }} {{ m | score }}</b></div>
+      {%- endif %}{% endfor %}
+    </div>
+
+    <div class="boxed">
+      <h4>Lancashire Cup winners</h4>
+      <p style="font-size:14px;text-align:left">
+      {%- set seen = "" %}{% for m in results.matches %}{% if m.competition == "Lancashire Senior Cup" and m.sortKey < e.date and m.goals_for > m.goals_against and m.season != seen %}{% if seen %}, {% endif %}{% set seen = m.season %}{{ m.season | season }}{% endif %}{% endfor %}.</p>
+      <p style="font-size:12px;text-align:left">Finals won, as far as our records go.</p>
+    </div>
+  </aside>
+</div>

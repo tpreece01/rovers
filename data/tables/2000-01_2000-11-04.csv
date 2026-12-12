@@ -1,0 +1,25 @@
+position,club,played,won,drawn,lost,goals_for,goals_against,goal_average,goal_difference,points
+1,Watford,15,12,3,0,34,11,3.091,23,39
+2,Fulham,15,12,2,1,37,10,3.700,27,38
+3,Birmingham City,16,9,4,3,25,13,1.923,12,31
+4,Bolton Wanderers,17,8,6,3,27,19,1.421,8,30
+5,Burnley,16,8,5,3,17,17,1.000,0,29
+6,Preston North End,16,8,4,4,19,14,1.357,5,28
+7,West Bromwich Albion,17,8,4,5,19,19,1.000,0,28
+8,Blackburn Rovers,15,8,3,4,24,16,1.500,8,27
+9,Nottingham Forest,15,8,3,4,22,17,1.294,5,27
+10,Sheffield United,15,7,3,5,17,15,1.133,2,24
+11,Portsmouth,17,5,7,5,19,20,0.950,-1,22
+12,Barnsley,15,5,4,6,23,25,0.920,-2,19
+13,Gillingham,17,4,7,6,20,24,0.833,-4,19
+14,Wimbledon,14,4,6,4,21,14,1.500,7,18
+15,Crewe Alexandra,17,5,3,9,12,20,0.600,-8,18
+16,Norwich City,14,4,5,5,14,16,0.875,-2,17
+17,Grimsby Town,15,5,2,8,11,19,0.579,-8,17
+18,Wolverhampton Wanderers,16,3,7,6,15,17,0.882,-2,16
+19,Tranmere Rovers,17,4,4,9,18,26,0.692,-8,16
+20,Queens Park Rangers,16,2,7,7,16,25,0.640,-9,13
+21,Crystal Palace,16,3,3,10,17,25,0.680,-8,12
+22,Sheffield Wednesday,16,3,3,10,15,31,0.484,-16,12
+23,Stockport County,17,2,5,10,18,32,0.562,-14,11
+24,Huddersfield Town,16,1,4,11,10,25,0.400,-15,7

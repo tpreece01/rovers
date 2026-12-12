@@ -1,0 +1,14 @@
+{
+  "layout": "2000.njk",
+  "permalink": "{{ page.filePathStem }}.html",
+  "pages2000": [
+    { "slug": "home", "file": "home.html", "title": "Home" },
+    { "slug": "walker", "file": "walker.html", "title": "Jack Walker 1929–2000" },
+    { "slug": "history", "file": "history.html", "title": "125 Years" },
+    { "slug": "squad", "file": "squad.html", "title": "The Squad" },
+    { "slug": "fixtures", "file": "fixtures.html", "title": "Fixtures & Results" },
+    { "slug": "stats", "file": "stats.html", "title": "Stats Zone" },
+    { "slug": "ewood", "file": "ewood.html", "title": "Ewood Park" },
+    { "slug": "megastore", "file": "megastore.html", "title": "Megastore" }
+  ]
+}

@@ -1,0 +1,73 @@
+---
+title: "The Record Book"
+description: "Every League season of the Blackburn Rovers Football Club from 1888 to 1925, with the Club's greatest victories and the record against Burnley."
+---
+{%- set e = editions["1925"] -%}
+<div class="kicker">Compiled from the Club’s Books</div>
+<h2 class="headline">The Record Book</h2>
+<p class="deck">Every Season in the League since its Foundation. — The Greatest Victories and the Heaviest Defeats. — The Record against Burnley. — Our Most Frequent Opponents.</p>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+  <section class="s7">
+    <div class="table-wrap">
+    <table class="deco">
+      <caption>Every Season in the Football League</caption>
+      <thead><tr><th>Season</th><th class="num">Pos.</th><th class="num">P</th><th class="num">W</th><th class="num">D</th><th class="num">L</th><th class="num">F</th><th class="num">A</th><th class="num">Pts</th><th>English Cup</th></tr></thead>
+      <tbody>
+      {%- for s in e.seasons %}
+        {%- if s.division in ["Football League", "First Division", "Second Division"] %}
+        <tr{% if s.position == "1" %} class="ours"{% endif %}><td>{{ s.season | season }}</td><td class="num">{{ s.position | ordinal }}</td><td class="num">{{ s.played }}</td><td class="num">{{ s.won }}</td><td class="num">{{ s.drawn }}</td><td class="num">{{ s.lost }}</td><td class="num">{{ s.goals_for }}</td><td class="num">{{ s.goals_against }}</td><td class="num">{{ s.points }}</td><td>{{ {"W": "Winners", "Win": "Winners", "F": "Final", "Final": "Final", "SF": "Semi-final", "QF": "Quarter-final"}[s.fa_cup_round] or s.fa_cup_round | replace("Rd ", "Round ") }}</td></tr>
+        {%- else %}
+        <tr class="month"><td colspan="10">{{ s.season | season }} — Wartime: {{ s.division }}</td></tr>
+        {%- endif %}
+      {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="muted" style="font-size:13px"><i>Champions are shewn in gold. During the War the League gave way to regional competitions, whose games are not counted in the Club’s League record.</i></p>
+  </section>
+
+  <aside class="s5">
+    <div class="frame navy">
+      <h3 style="margin-top:0">The Greatest Victories</h3>
+      <ul class="roll">
+      {%- for m in e.bigWins %}
+        <li><span>{{ m.opponent }}, {{ m.date | year }}</span><span class="lead"></span><span class="yr">{{ m | score }}</span></li>
+      {%- endfor %}
+      </ul>
+      <p style="font-size:13px;margin-top:8px">All at Ewood Park, and all in the League.</p>
+    </div>
+
+    <div class="frame" style="margin-top:26px">
+      <h3 style="margin-top:0">The Heaviest Defeats</h3>
+      <ul class="roll">
+      {%- for m in e.bigDefeats %}
+        <li><span>{{ m.opponent }} ({{ "home" if m.venue == "H" else "away" }}), {{ m.date | year }}</span><span class="lead"></span><span class="yr">{{ m | score }}</span></li>
+      {%- endfor %}
+      </ul>
+    </div>
+
+    <div class="frame navy" style="margin-top:26px">
+      <h3 style="margin-top:0">The Old Enemy</h3>
+      <p class="small-caps" style="color:#e9dcbf">Against Burnley, all matches</p>
+      <p class="big-figure" style="color:#fff">{{ e.burnley.won }}<span style="font-size:20px"> wins</span></p>
+      <p style="font-size:14px">Played {{ e.burnley.played }}, won {{ e.burnley.won }}, drawn {{ e.burnley.drawn }}, lost {{ e.burnley.lost }}. Goals: Rovers {{ e.burnley.goals_for }}, Burnley {{ e.burnley.goals_against }}.</p>
+    </div>
+
+    <div class="frame" style="margin-top:26px">
+      <h3 style="margin-top:0">Most Frequent Opponents</h3>
+      <ul class="roll">
+      {%- for o in e.opponents %}
+        <li><span>{{ o[0] }}</span><span class="lead"></span><span class="yr">{{ o[1] }} matches</span></li>
+      {%- endfor %}
+      </ul>
+    </div>
+
+    <div class="frame" style="margin-top:26px">
+      <h3 style="margin-top:0">All Competitions</h3>
+      <p style="font-size:14px">In the League, the English Cup, the Charity Shield and the Final Ties of the Lancashire Cup, the Rovers have played <b>{{ e.all.played }}</b> matches, winning {{ e.all.won }}, drawing {{ e.all.drawn }} and losing {{ e.all.lost }}, and scoring {{ e.all.goals_for }} goals against {{ e.all.goals_against }}.</p>
+    </div>
+  </aside>
+</div>

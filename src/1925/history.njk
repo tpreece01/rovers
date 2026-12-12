@@ -1,0 +1,91 @@
+---
+title: "Fifty Years"
+description: "The history of the Blackburn Rovers Football Club from its foundation in 1875 to its Golden Jubilee in 1925, decade by decade."
+---
+{%- set e = editions["1925"] -%}
+<div class="kicker">The Story of the Club</div>
+<h2 class="headline">Fifty Years in Five Chapters</h2>
+<p class="deck">From a Meeting at the St. Leger Hotel to the First Division of the League. — A Chronicle in Five Decades, with the Final Ties and the Championship Seasons set out in full.</p>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+  <article class="s8">
+    <h3 class="gold">I. — 1875 to 1885: The Rovers Find Their Feet</h3>
+    <p class="dropcap">The Club was formed on the 5th of November, 1875, by young men of the town who had learned the Association game at school. For some seasons it had no settled home: Oozehead, Pleasington and Alexandra Meadows all served in turn, and it is said that the Club’s name came from these wanderings. By 1882 the Rovers were the first club from the North to reach the Final Tie of the English Cup, losing at the Oval to the Old Etonians by a single goal, and within two more years they had the Cup itself.</p>
+
+    <h3 class="gold">II. — 1885 to 1895: The Cup Years</h3>
+    <p>Three successive victories in the English Cup — over Queen’s Park in 1884 and 1885, and West Bromwich Albion, after a replay at Derby, in 1886 — made the Rovers the most celebrated club in England. The Cup came home twice more, in 1890 and 1891, the first of those finals bringing a hat-trick from William Townley, the first ever scored in a Final Tie. In 1888 the Club joined eleven others to found the Football League, and in 1890 moved to Ewood Park, which has been its home ever since.</p>
+
+    <h3 class="gold">III. — 1895 to 1905: Lean Seasons</h3>
+    <p>The turn of the century found the Rovers struggling. The great Cup side broke up, the professional clubs of the Midlands and the North-East grew stronger, and more than one season ended with anxious glances at the foot of the table. Yet these years also brought young Robert Crompton into the team — a Blackburn lad who would win forty-one caps for England and captain his country twenty-two times.</p>
+
+    <h3 class="gold">IV. — 1905 to 1915: Champions of England</h3>
+    <p>Under the chairmanship of Mr. Laurence Cotton and the management of Mr. Robert Middleton, the Club was rebuilt from top to bottom. Ewood Park was given its great Nuttall Street Stand, opened on New Year’s Day, 1907, and the team was strengthened with the best players that money and judgment could find: Jock Simpson from Falkirk, Danny Shea from West Ham, and Eddie Latheron, discovered playing for Grangetown. The reward was the League Championship of 1911–12 and again of 1913–14, when Shea’s twenty-seven goals carried all before them.</p>
+
+    <h3 class="gold">V. — 1915 to 1925: War and Peace</h3>
+    <p>The War stopped League football for four seasons, and a regional competition took its place. Crompton retired in 1920 after more than five hundred League games for his only club; Latheron gave his life in Flanders. Since the Peace the Rovers have been rebuilding again, under Mr. Jack Carr, the former Newcastle United player, as Secretary-Manager since 1922. Last spring the side reached the Semi-final of the English Cup, and this season its forwards are scoring as freely as any in the land.</p>
+  </article>
+
+  <aside class="s4">
+    <div class="frame navy">
+      <h3 style="margin-top:0">The Club in Figures</h3>
+      <p class="small-caps" style="color:#e9dcbf">League matches, 1888 to this week</p>
+      <p class="big-figure" style="color:#fff">{{ e.league.played }}</p>
+      <ul class="roll">
+        <li><span>Won</span><span class="lead"></span><span class="yr">{{ e.league.won }}</span></li>
+        <li><span>Drawn</span><span class="lead"></span><span class="yr">{{ e.league.drawn }}</span></li>
+        <li><span>Lost</span><span class="lead"></span><span class="yr">{{ e.league.lost }}</span></li>
+        <li><span>Goals for</span><span class="lead"></span><span class="yr">{{ e.league.goals_for }}</span></li>
+        <li><span>Goals against</span><span class="lead"></span><span class="yr">{{ e.league.goals_against }}</span></li>
+      </ul>
+      <p class="small-caps" style="color:#e9dcbf;margin-top:14px">English Cup ties, 1879 to date</p>
+      <p class="big-figure" style="color:#fff">{{ e.faCup.played }}</p>
+      <p style="font-size:14px">Won {{ e.faCup.won }}, drawn {{ e.faCup.drawn }}, lost {{ e.faCup.lost }}; {{ e.faCup.goals_for }} goals scored.</p>
+      <p style="font-size:13px"><a href="records.html">The complete Record Book</a></p>
+    </div>
+    <figure class="plate" style="margin-top:26px">
+      <span class="mount"><img src="img/ewood.svg" alt="Drawing of the Nuttall Street Stand at Ewood Park" width="300"></span>
+      <figcaption><b>Ewood Park</b><br>The Nuttall Street Stand, opened on New Year’s Day, 1907.</figcaption>
+    </figure>
+  </aside>
+</div>
+
+<div class="chevrons" aria-hidden="true"></div>
+
+<div class="grid">
+  <section class="s6">
+    <div class="table-wrap">
+    <table class="deco">
+      <caption>The Final Ties of the English Cup</caption>
+      <thead><tr><th>Date</th><th>Opponents</th><th class="num">Result</th></tr></thead>
+      <tbody>
+      {%- for m in results.matches %}{% if m.competition == "FA Cup" and m.round.indexOf("Final") == 0 and m.sortKey < e.date %}{% set o = m | outcome %}
+        <tr><td>{{ m.date | longDate }}{% if "replay" in m.round %} <i>(replay)</i>{% endif %}</td><td>{{ m.opponent }}</td><td class="num {{ 'won' if o == 'W' else ('lost' if o == 'L') }}">{{ {"W": "Won", "D": "Drawn", "L": "Lost"}[o] }} {{ m | score }}</td></tr>
+      {%- endif %}{% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </section>
+  <section class="s6">
+    <div class="table-wrap">
+    <table class="deco">
+      <caption>The Championship Seasons</caption>
+      <thead><tr><th>Season</th><th class="num">P</th><th class="num">W</th><th class="num">D</th><th class="num">L</th><th class="num">F</th><th class="num">A</th><th class="num">Pts</th></tr></thead>
+      <tbody>
+      {%- for s in e.seasons %}{% if s.position == "1" %}
+        <tr class="ours"><td>{{ s.season | season }}</td><td class="num">{{ s.played }}</td><td class="num">{{ s.won }}</td><td class="num">{{ s.drawn }}</td><td class="num">{{ s.lost }}</td><td class="num">{{ s.goals_for }}</td><td class="num">{{ s.goals_against }}</td><td class="num">{{ s.points }}</td></tr>
+      {%- endif %}{% endfor %}
+      </tbody>
+    </table>
+    </div>
+    <table class="deco">
+      <caption>The Lancashire Cup — Final Ties Won</caption>
+      <tbody>
+      {%- for m in results.matches %}{% if m.competition == "Lancashire Senior Cup" and m.sortKey < e.date and m.goals_for > m.goals_against %}
+        <tr><td>{{ m.season | season }}</td><td>{{ m.opponent }}</td><td class="num won">{{ m | score }}</td></tr>
+      {%- endif %}{% endfor %}
+      </tbody>
+    </table>
+  </section>
+</div>

@@ -1,0 +1,74 @@
+---
+title: "Fixtures & Results"
+description: "Blackburn Rovers 2000-01 results and fixtures, with scorers and attendances, and the Nationwide League Division One table after Saturday 4 November 2000."
+---
+{%- set e = editions["2000"] -%}
+{%- set ours = e.table | rowFor("Blackburn Rovers") -%}
+{%- set lastGame = e.current.played | last -%}
+<p class="crumb"><a href="home.html">Home</a> » Fixtures &amp; Results</p>
+<h1 class="pagehead">Fixtures &amp; Results <small>Season {{ e.season | season }}</small></h1>
+
+<table class="grid">
+  <caption>Results so far: Nationwide League Division One and Worthington Cup</caption>
+  <thead><tr><th>Date</th><th>Opponents</th><th class="c">H/A</th><th class="c">Comp</th><th class="c">Result</th><th>Rovers scorers</th><th class="n">Att</th></tr></thead>
+  <tbody>
+  {%- set month = "" %}
+  {%- for m in e.current.played %}
+    {%- set mk = m.date | monthKey %}
+    {%- if mk != month %}{% set month = mk %}<tr class="mon"><td colspan="7">{{ m.date | monthHeading }}</td></tr>{% endif %}
+    {%- set o = m | outcome %}
+    {%- set d = details2000[m.date] %}
+    <tr{% if m == lastGame %} class="today"{% endif %}>
+      <td>{{ m.date | shortDay }}</td>
+      <td>{{ m.opponent }}{% if d and d.note %} <small>({{ d.note }})</small>{% endif %}</td>
+      <td class="c">{{ m.venue }}</td>
+      <td class="c">{{ "Lge" if m.competition == "League" else ("WC " + m.round | replace("First round", "R1") | replace("Second round", "R2") | replace("Third round", "R3")) }}</td>
+      <td class="c {{ o | lower }}">{{ o }} {{ m | score }}</td>
+      <td>{{ d.scorers if d else "" }}</td>
+      <td class="n">{{ d.attendance if d else "" }}</td>
+    </tr>
+  {%- endfor %}
+  </tbody>
+</table>
+<p class="note">WC = Worthington Cup (the Football League Cup). Rovers went out to West Ham United in the third round. Scorers and attendances for the games at Crewe and Fulham to follow.</p>
+
+<div class="twocol" style="margin-top:12px">
+<div class="main">
+  <table class="grid">
+    <caption>Nationwide League Division One · after Saturday 4 November</caption>
+    <thead><tr><th class="n">#</th><th>Team</th><th class="n">P</th><th class="n">W</th><th class="n">D</th><th class="n">L</th><th class="n">F</th><th class="n">A</th><th class="n">GD</th><th class="n">Pts</th></tr></thead>
+    <tbody>
+    {%- for r in e.table %}
+      <tr class="{{ 'ours' if r.club == 'Blackburn Rovers' }}{{ ' promo' if r.position == 2 }}{{ ' playoff' if r.position == 6 }}"><td class="n">{{ r.position }}</td><td>{{ r.club }}</td><td class="n">{{ r.played }}</td><td class="n">{{ r.won }}</td><td class="n">{{ r.drawn }}</td><td class="n">{{ r.lost }}</td><td class="n">{{ r.goals_for }}</td><td class="n">{{ r.goals_against }}</td><td class="n">{{ "+" if r.goal_difference > 0 }}{{ r.goal_difference }}</td><td class="n"><b>{{ r.points }}</b></td></tr>
+    {%- endfor %}
+    </tbody>
+  </table>
+  <p class="note">Three points for a win. Teams level on points are separated by goal difference, then goals scored. The top two are promoted to the Premiership; 3rd to 6th go into the play-offs; the bottom three are relegated.</p>
+  <div class="panel" style="margin-top:12px">
+    <h3>Yesterday’s Division One Scores</h3>
+    <table class="grid" style="white-space:nowrap">
+      <tbody>
+      {%- for r in e.dayResults %}
+        <tr{% if r.home == "Blackburn Rovers" or r.away == "Blackburn Rovers" %} class="ours"{% endif %}><td>{{ r.home }}</td><td class="c">{{ r.home_goals }}-{{ r.away_goals }}</td><td>{{ r.away }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="side">
+  <div class="panel">
+    <h3>Remaining League Fixtures</h3>
+    <table class="grid">
+      <tbody>
+      {%- set month = "" %}
+      {%- for m in e.current.toCome %}
+        {%- set mk = m.date | monthKey %}
+        {%- if mk != month %}{% set month = mk %}<tr class="mon"><td colspan="3">{{ m.date | monthHeading }}</td></tr>{% endif %}
+        <tr><td>{{ m.date | shortDay }}</td><td>{{ m.opponent }}</td><td class="c">{{ m.venue }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    <p class="note" style="padding:3px 6px;margin:0">{{ e.current.toCome | length }} games to play. All fixtures subject to change for live TV coverage.</p>
+  </div>
+</div>
+</div>
