@@ -1,0 +1,126 @@
+---
+title: "Fixtures & Results"
+description: "The complete results of the Blackburn Rovers Football Club for the season 1900-01, with the final table of the First Division."
+competitionNames:
+  League: League
+  FA Cup: F.A. Cup
+  Lancashire Senior Cup: Lancashire Cup
+remarks:
+  "1900-10-29": "Monday."
+  "1901-01-01": "New Year’s Day."
+  "1901-04-06": "Easter Saturday."
+  "1901-04-08": "Easter Monday."
+  "1901-02-09": "First Round Proper, at the Manor Ground, Plumstead."
+before:
+  "1901-02-09":
+    day: "Sat. 2"
+    text: "No match. The funeral of Her late Majesty Queen Victoria; all football in the Kingdom postponed."
+---
+<div class="kicker">Season 1900–1901</div>
+<h2 class="headline">Fixtures &amp; Results.</h2>
+<p class="deck">The First Team’s Engagements in the League, the English Cup and the County Cup. — This Department of the Gazette is corrected by Telegraph after every Match, and is here shewn as it stood at the Close of the Season, 1901.</p>
+<hr class="rule-thin">
+
+<div class="grid">
+  <div class="bill">
+    <p class="small">League Record · Final</p>
+    <p class="big" style="font-size:24px">P34 · W12 · D9 · L13</p>
+    <p class="wood">Goals 39 for, 47 against</p>
+    <p class="small">Points, 33 · Ninth in the First Division</p>
+  </div>
+  <div class="bill">
+    <p class="small">The English Cup · First Round</p>
+    <p class="big" style="font-size:24px">Woolwich Arsenal 2</p>
+    <p class="wood blue">Rovers 0</p>
+    <p class="small">At Plumstead · February 9th, 1901</p>
+  </div>
+  <div class="bill">
+    <p class="small">The Season’s Best</p>
+    <p class="wood">Manchester City 1</p>
+    <p class="big blue">ROVERS 3</p>
+    <p class="small">Away · January 19th, 1901</p>
+  </div>
+</div>
+
+<div class="table-scroll">
+<table class="ledger">
+  <caption>First Team Fixtures &amp; Results, 1900–01</caption>
+  <thead>
+    <tr><th class="num">Date</th><th>Opponents</th><th>Venue</th><th>Competition</th><th class="num">Result</th><th>Remarks</th></tr>
+  </thead>
+  <tbody>
+{%- set season = results.bySeason["1900-01"] %}
+{%- set month = "" %}
+{%- for m in season.matches %}
+{%- if m.date | monthKey != month %}{% set month = m.date | monthKey %}
+<tr class="month"><td colspan="6">{{ m.date | monthHeading if m.date else "THE COUNTY CUP" }}</td></tr>
+{%- endif %}
+{%- if before[m.date] %}
+<tr class="mourning"><td class="num">{{ before[m.date].day }}</td><td colspan="5"><i>{{ before[m.date].text }}</i></td></tr>
+{%- endif %}
+{%- set o = m | outcome %}
+<tr class="{{ 'home' if m.venue == 'H' }}{{ ' cup' if m.competition != 'League' }}"><td class="num">{{ m.date | shortDay }}</td><td>{{ m.opponent }}</td><td class="venue">{{ "Ewood Park" if m.venue == "H" else ((m.extra | replace("at ", "", 1)) if m.venue == "N" and m.extra else ("Neutral" if m.venue == "N" else "Away")) }}</td><td>{{ competitionNames[m.competition] or m.competition }}</td><td class="res {{ 'won' if o == 'W' else ('lost' if o == 'L') }}">{{ {"W": "Won", "D": "Drawn", "L": "Lost"}[o] }} {{ m.goals_for }}–{{ m.goals_against }}</td><td><i>{{ remarks[m.date] if m.date else (m.round + " Tie. " + m.attendance + " present.") }}</i></td></tr>
+{%- endfor %}
+  </tbody>
+</table>
+</div>
+
+<div class="grid">
+  <article class="span-2">
+    <h3 class="col-head">The Season in Review.</h3>
+    <div class="columns two">
+      <p>It cannot be pretended that the Jubilee season opened happily. A heavy defeat at Anfield on the first day of September, a single point from the first three matches, and a home reverse at the hands of Nottingham Forest gave the critics their opportunity, and the side did not win at Ewood until the visit of Manchester City on September 22nd.</p>
+      <p>The Anniversary itself was marked by a goalless draw at Goodison Park, and November proved a cheerless month, Sunderland winning at Ewood and Derby County putting four goals past us at the Baseball Ground. The Christmas season brought better things: Liverpool, who were to finish as Champions, were beaten by three goals to one at Ewood on December 29th, and Preston North End by the same score upon New Year’s Day.</p>
+      <p>The New Year opened in sorrow for the whole nation with the death of Her Majesty, and no football was played upon the day of her funeral. In the English Cup our men were drawn away to Woolwich Arsenal, and returned from Plumstead beaten by two goals.</p>
+      <p>The League campaign closed creditably. Everton, Derby County and Stoke were all beaten at Ewood, Nottingham Forest were beaten on their own ground on Easter Monday, and a victory over Wolverhampton Wanderers on the final day lifted the Club to <b>ninth place</b> in the table, one place above our friends at Bolton on goal average.</p>
+      <p>And the season ended with silver. In the Final Tie of the <b>Lancashire Cup</b>, played at Hyde Road, Manchester, before some eight thousand spectators, our old rivals Burnley were beaten by <b>four goals to none</b>, and the County Cup returns to Blackburn for the sixth time.</p>
+    </div>
+  </article>
+  <aside class="col-rule">
+    <div class="box">
+      <h4>At Ewood Park</h4>
+      <ul class="roll smaller">
+        <li><span>Home matches</span><span class="lead"></span><span>17</span></li>
+        <li><span>Won · Drawn · Lost</span><span class="lead"></span><span>9 · 4 · 4</span></li>
+        <li><span>Goals for · against</span><span class="lead"></span><span>24 · 18</span></li>
+        <li><span>Total attendance</span><span class="lead"></span><span>106,000</span></li>
+        <li><span>Average gate</span><span class="lead"></span><span>6,235</span></li>
+      </ul>
+      <h4 style="margin-top:10px">Upon our Travels</h4>
+      <ul class="roll smaller">
+        <li><span>Won · Drawn · Lost</span><span class="lead"></span><span>3 · 5 · 9</span></li>
+        <li><span>Goals for · against</span><span class="lead"></span><span>15 · 29</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<hr class="rule-thick"><hr class="rule-thin">
+
+<div class="table-scroll">
+<table class="ledger standings">
+  <caption>The Football League, First Division · Final Table, 1900–01</caption>
+  <thead><tr><th class="num">Pos.</th><th>Club</th><th class="num">P</th><th class="num">W</th><th class="num">D</th><th class="num">L</th><th class="num">F</th><th class="num">A</th><th class="num">Pts</th></tr></thead>
+  <tbody>
+<tr><td class="num">1</td><td class="venue">Liverpool</td><td class="num">34</td><td class="num">19</td><td class="num">7</td><td class="num">8</td><td class="num">59</td><td class="num">35</td><td class="num">45</td></tr>
+<tr><td class="num">2</td><td class="venue">Sunderland</td><td class="num">34</td><td class="num">15</td><td class="num">13</td><td class="num">6</td><td class="num">57</td><td class="num">26</td><td class="num">43</td></tr>
+<tr><td class="num">3</td><td class="venue">Notts County</td><td class="num">34</td><td class="num">18</td><td class="num">4</td><td class="num">12</td><td class="num">54</td><td class="num">46</td><td class="num">40</td></tr>
+<tr><td class="num">4</td><td class="venue">Nottingham Forest</td><td class="num">34</td><td class="num">16</td><td class="num">7</td><td class="num">11</td><td class="num">53</td><td class="num">36</td><td class="num">39</td></tr>
+<tr><td class="num">5</td><td class="venue">Bury</td><td class="num">34</td><td class="num">16</td><td class="num">7</td><td class="num">11</td><td class="num">53</td><td class="num">37</td><td class="num">39</td></tr>
+<tr><td class="num">6</td><td class="venue">Newcastle United</td><td class="num">34</td><td class="num">14</td><td class="num">10</td><td class="num">10</td><td class="num">42</td><td class="num">37</td><td class="num">38</td></tr>
+<tr><td class="num">7</td><td class="venue">Everton</td><td class="num">34</td><td class="num">16</td><td class="num">5</td><td class="num">13</td><td class="num">55</td><td class="num">42</td><td class="num">37</td></tr>
+<tr><td class="num">8</td><td class="venue">The Wednesday</td><td class="num">34</td><td class="num">13</td><td class="num">10</td><td class="num">11</td><td class="num">52</td><td class="num">42</td><td class="num">36</td></tr>
+<tr class="home"><td class="num">9</td><td class="venue">Blackburn Rovers</td><td class="num">34</td><td class="num">12</td><td class="num">9</td><td class="num">13</td><td class="num">39</td><td class="num">47</td><td class="num">33</td></tr>
+<tr><td class="num">10</td><td class="venue">Bolton Wanderers</td><td class="num">34</td><td class="num">13</td><td class="num">7</td><td class="num">14</td><td class="num">39</td><td class="num">55</td><td class="num">33</td></tr>
+<tr><td class="num">11</td><td class="venue">Manchester City</td><td class="num">34</td><td class="num">13</td><td class="num">6</td><td class="num">15</td><td class="num">48</td><td class="num">58</td><td class="num">32</td></tr>
+<tr><td class="num">12</td><td class="venue">Derby County</td><td class="num">34</td><td class="num">12</td><td class="num">7</td><td class="num">15</td><td class="num">55</td><td class="num">42</td><td class="num">31</td></tr>
+<tr><td class="num">13</td><td class="venue">Wolverhampton Wanderers</td><td class="num">34</td><td class="num">9</td><td class="num">13</td><td class="num">12</td><td class="num">39</td><td class="num">55</td><td class="num">31</td></tr>
+<tr><td class="num">14</td><td class="venue">Sheffield United</td><td class="num">34</td><td class="num">12</td><td class="num">7</td><td class="num">15</td><td class="num">35</td><td class="num">52</td><td class="num">31</td></tr>
+<tr><td class="num">15</td><td class="venue">Aston Villa</td><td class="num">34</td><td class="num">10</td><td class="num">10</td><td class="num">14</td><td class="num">45</td><td class="num">51</td><td class="num">30</td></tr>
+<tr><td class="num">16</td><td class="venue">Stoke</td><td class="num">34</td><td class="num">11</td><td class="num">5</td><td class="num">18</td><td class="num">46</td><td class="num">57</td><td class="num">27</td></tr>
+<tr><td class="num">17</td><td class="venue">Preston North End</td><td class="num">34</td><td class="num">9</td><td class="num">7</td><td class="num">18</td><td class="num">49</td><td class="num">75</td><td class="num">25</td></tr>
+<tr><td class="num">18</td><td class="venue">West Bromwich Albion</td><td class="num">34</td><td class="num">7</td><td class="num">8</td><td class="num">19</td><td class="num">35</td><td class="num">62</td><td class="num">22</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="noindent smaller center fell"><i>Clubs level on points are separated by goal average. Preston North End and West Bromwich Albion go down to the Second Division.</i></p>

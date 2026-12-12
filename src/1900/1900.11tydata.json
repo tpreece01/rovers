@@ -1,0 +1,42 @@
+{
+  "layout": "1900.njk",
+  "permalink": "{{ page.filePathStem }}.html",
+  "pages1900": [
+    {
+      "slug": "index",
+      "file": "index.html",
+      "title": "Front Page"
+    },
+    {
+      "slug": "annals",
+      "file": "annals.html",
+      "title": "Annals & Honours"
+    },
+    {
+      "slug": "players",
+      "file": "players.html",
+      "title": "Famous Players"
+    },
+    {
+      "slug": "grounds",
+      "file": "grounds.html",
+      "title": "The Grounds"
+    },
+    {
+      "slug": "colours",
+      "file": "colours.html",
+      "title": "The Colours"
+    },
+    {
+      "slug": "fixtures",
+      "file": "fixtures.html",
+      "title": "Fixtures & Results"
+    },
+    {
+      "slug": "emporium",
+      "file": "emporium.html",
+      "title": "The Club Emporium"
+    }
+  ],
+  "ticker": "<b>BY ELECTRIC TELEGRAPH.</b> &nbsp;—&nbsp; LATEST RESULT: EVERTON 0, ROVERS 0, AT GOODISON PARK. &nbsp;·&nbsp; NEXT: ROVERS v. SUNDERLAND, SATURDAY 10TH INST., AT EWOOD PARK. &nbsp;·&nbsp; THE CLUB IS FIVE-AND-TWENTY YEARS OLD THIS DAY. &nbsp;·&nbsp; ANNIVERSARY DINNER THIS EVENING, 7 O'CLOCK. &nbsp;·&nbsp; FIVE TIMES WINNERS OF THE ENGLISH CUP. &nbsp;·&nbsp; MUFFLERS IN THE CLUB COLOURS NOW ON SALE AT THE OFFICES, 1s. 11d. &nbsp;·&nbsp; THE COMMITTEE SEND LOYAL GREETINGS TO ALL BLACKBURN MEN SERVING WITH HER MAJESTY'S FORCES IN SOUTH AFRICA. &nbsp;·&nbsp; GOD SAVE THE QUEEN."
+}
