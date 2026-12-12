@@ -37,9 +37,9 @@ files. The site's pages read these files when they are built (see `src/_data/res
 | Football League, 1888–89 to 2025–26 | 5,132 | **Complete**: every match, date and score, checked against each season's final table. No scorers or crowds. | englishfootballleaguetables.co.uk |
 | FA Cup, 1879–80 onwards | 427 | **Complete**. 17 ties of the 1990s and 2000s have no date in the source; 19 more carry only the date of their round. Few crowds. | Wikipedia, one article per season |
 | League Cup, 1960–61 onwards | 190 | **Complete**. 23 ties have no date in the source. | Wikipedia, one article per season |
-| Europe, 1994–95 to 2007–08 | 34 | **Complete**, with crowds. Most have no date. | Wikipedia: *Blackburn Rovers F.C. in European football*, with dates from the per-season articles where they give them |
+| Europe, 1994–95 to 2007–08 | 30 | **Complete**, with crowds. Most have no date. | Wikipedia: *Blackburn Rovers F.C. in European football*, with dates from the per-season articles where they give them |
 | Anglo-Scottish Cup, 1975–81 | 22 | **Complete**, mostly undated | The same article |
-| Play-offs, Charity Shields, Full Members' Cup | 21 | Complete for the seasons the club took part | Wikipedia, one article per competition season |
+| Play-offs, Charity Shields, Full Members' Cup | 25 | Complete for the seasons the club took part | Wikipedia, one article per competition season |
 | Lancashire Senior Cup | 43 | **Finals only**, without dates | Wikipedia's list of finals |
 | Wartime, 1915–19 and 1939–46 | — | **Season totals only** (in `seasons.csv`): no individual matches | englishfootballleaguetables.co.uk |
 | 1939–40 | — | The three League matches played before war stopped the season are not in the data | — |
