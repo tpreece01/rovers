@@ -134,6 +134,24 @@ def table_tie(cells):
     return None
 
 
+def two_leg_ties(cells):
+    """A two-legged tie on one row: team, first leg, second leg, aggregate, team, dates.
+
+    Both legs' scores are given from the first team's side; the first team was at home in the
+    first leg."""
+    for i in range(1, len(cells) - 3):
+        if all(SCORE.match(c) for c in cells[i:i + 3]):
+            one, two = cells[i - 1], cells[i + 3]
+            dates = [iso_date(c) for c in cells[i + 4:] if iso_date(c)] + ["", ""]
+            back = SCORE.match(cells[i + 1])
+            return [
+                {"home": one, "score": cells[i], "away": two, "date": dates[0], "attendance": "", "ground": ""},
+                {"home": two, "score": f"{back.group(2)}–{back.group(1)} {back.group(3)}".strip(),
+                 "away": one, "date": dates[1], "attendance": "", "ground": ""},
+            ]
+    return []
+
+
 def is_club(name):
     return name.startswith(CLUB) or name == "Blackburn"
 
@@ -175,6 +193,7 @@ def extract(path, competition):
             continue
         if "footballbox" in m.group(0) and m.group(0).startswith("<div"):
             tie, skip_until = football_box(page, m.start())
+            ties = [tie] if tie else []
         else:
             cells = [text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", m.group(3) or "", re.S)]
             row_date = next((iso_date(c) for c in cells if iso_date(c)), "")
@@ -184,14 +203,17 @@ def extract(path, competition):
                 continue
             if row_date:
                 last_date = row_date
-            tie = table_tie(cells)
-            if tie and not tie["date"]:
-                tie["date"] = row_date or last_date
-                if not tie["date"] and calendar.get(rnd):
-                    tie["date"], tie["note"] = calendar[rnd], "date of the round; exact date not in source"
-            if tie and any("replay" in c.lower() for c in cells[:2]):
-                tie["replay"] = True
-        if not tie and prev_ours and m.group(3):
+            ties = two_leg_ties(cells)
+            if not ties:
+                tie = table_tie(cells)
+                ties = [tie] if tie else []
+                if tie and not tie["date"]:
+                    tie["date"] = row_date or last_date
+                    if not tie["date"] and calendar.get(rnd):
+                        tie["date"], tie["note"] = calendar[rnd], "date of the round; exact date not in source"
+                if tie and any("replay" in c.lower() for c in cells[:2]):
+                    tie["replay"] = True
+        if not ties and prev_ours and m.group(3):
             # A shoot-out is often given on its own row under the tie it settled.
             pens = re.search(r"([A-Z][\w .&'-]+?) won (\d+)\s*[–-]\s*(\d+) on penalties", " ".join(cells))
             if pens:
@@ -202,35 +224,40 @@ def extract(path, competition):
                 last["extra"] = "; ".join(x for x in (last["extra"], f"{won} {score} on penalties") if x)
             prev_ours = False
             continue
-        if not tie or not rnd:
+        if competition == "Charity Shield" and not rnd:
+            rnd = "Match"  # a single match, with no round headings in its article
+        if not ties or not rnd:
             continue
-        home, away = tie["home"], tie["away"]
-        prev_ours = is_club(home) or is_club(away)
-        if not (is_club(home) or is_club(away)):
-            continue
-        sm = SCORE.match(tie["score"])
-        if not sm:
-            continue
-        hg, ag, rest = int(sm.group(1)), int(sm.group(2)), sm.group(3).strip(" ()")
-        at_home = is_club(home)
-        stage = rnd
-        if "replay" in sub.lower() or tie.get("replay"):
-            stage += " replay"
-        neutral = re.search(r"semi|final", rnd, re.I) and not re.search(r"quarter", rnd, re.I)
-        out.append({
-            "season": season,
-            "date": tie["date"],
-            "competition": competition,
-            "round": stage,
-            "venue": "N" if neutral else ("H" if at_home else "A"),
-            "opponent": club_name(away if at_home else home),
-            "opponent_now": "",
-            "goals_for": hg if at_home else ag,
-            "goals_against": ag if at_home else hg,
-            "extra": "; ".join(x for x in (rest, tie.get("note", "")) if x),
-            "attendance": tie["attendance"],
-            "source": "Wikipedia: " + os.path.basename(path)[:-5].replace("_", " "),
-        })
+        for tie in ties:
+            home, away = tie["home"], tie["away"]
+            prev_ours = is_club(home) or is_club(away)
+            if not (is_club(home) or is_club(away)):
+                continue
+            sm = SCORE.match(tie["score"])
+            if not sm:
+                continue
+            hg, ag, rest = int(sm.group(1)), int(sm.group(2)), sm.group(3).strip(" ()")
+            at_home = is_club(home)
+            stage = rnd
+            if "replay" in sub.lower() or tie.get("replay"):
+                stage += " replay"
+            neutral = (re.search(r"semi|final", rnd, re.I) and not re.search(r"quarter", rnd, re.I)
+                       or competition == "Charity Shield")
+            out.append({
+                "season": season,
+                "date": tie["date"],
+                "competition": competition,
+                "round": stage,
+                "venue": "N" if neutral else ("H" if at_home else "A"),
+                "opponent": club_name(away if at_home else home),
+                "opponent_now": "",
+                "goals_for": hg if at_home else ag,
+                "goals_against": ag if at_home else hg,
+                "extra": "; ".join(x for x in (rest, tie.get("note", "")) if x),
+                "attendance": tie["attendance"],
+                "source": "Wikipedia: " + os.path.basename(path)[:-5].replace("_", " "),
+                "_home": at_home,
+            })
     # The same tie can appear twice (in a bracket and in the round list): keep the first.
     seen, unique = set(), []
     for r in out:
@@ -238,6 +265,18 @@ def extract(path, competition):
         if k not in seen:
             seen.add(k)
             unique.append(r)
+    # Semi-finals and finals are neutral in the FA Cup, but in other competitions they were
+    # often played over two legs: two games with the same opponent in one round, with home and
+    # away swapped, are legs and get their real venues.
+    if competition != "FA Cup":
+        for r in unique:
+            base = r["round"].replace(" replay", "")
+            legs = [x for x in unique if x["round"].replace(" replay", "") == base
+                    and x["opponent"] == r["opponent"] and x["season"] == r["season"]]
+            if r["venue"] == "N" and len({x["_home"] for x in legs}) == 2:
+                r["venue"] = "H" if r["_home"] else "A"
+    for r in unique:
+        del r["_home"]
     return unique
 
 
@@ -245,7 +284,9 @@ def main(cache, competition, out_path):
     rows = []
     for path in sorted(glob.glob(os.path.join(cache, "*.html"))):
         rows.extend(extract(path, competition))
-    rows.sort(key=lambda r: (r["season"], r["date"] or "9999"))
+    # By season only: within a season, rows stay in the order of their article, which runs
+    # round by round, so undated ties keep their place.
+    rows.sort(key=lambda r: r["season"])
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))

@@ -27,15 +27,30 @@ def load():
     return matches, seasons
 
 
+def round_rank(name):
+    """How far into a competition a round is, for finding the furthest one reached."""
+    r = name.lower()
+    if r.startswith("final"):
+        return 100
+    if r.startswith("semi"):
+        return 90
+    if r.startswith("quarter"):
+        return 80
+    m = re.match(r"(\w+) round", r)
+    if m and m.group(1) in WORDS:
+        return WORDS[m.group(1)]
+    return 0
+
+
 def reached(ties):
     """The furthest round in a season's cup ties, as the season tables write it (Rd 3, QF, SF, F, W)."""
     if not ties:
         return ""
-    last = ties[-1]
+    last = max(reversed(ties), key=lambda t: round_rank(t["round"]))
     r = last["round"].lower().replace(" replay", "").replace("second replay", "").strip()
     if r.startswith("final"):
         # Won if the last match of the final (after any replays) was won.
-        won = int(last["goals_for"]) > int(last["goals_against"]) or "pens" in last.get("extra", "") and "won" in last.get("extra", "")
+        won = int(last["goals_for"]) > int(last["goals_against"]) or "won" in last.get("extra", "") and "penalties" in last.get("extra", "")
         return "W" if won else "F"
     if r.startswith("semi"):
         return "SF"
