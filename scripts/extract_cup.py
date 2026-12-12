@@ -145,6 +145,10 @@ def extract(path, competition):
     page = page[page.find('id="mw-content-text"'):] if 'id="mw-content-text"' in page else page
     season = season_from(path)
     rnd, sub, last_date, out = "", "", "", []
+    # Many articles open with a "Calendar" or "Schedule" table giving each round's date, and
+    # then list the ties without dates. Those dates are kept here, by round, for such ties.
+    calendar, in_calendar = {}, False
+    prev_ours = False
     skip_until = 0
     for m in TOKEN.finditer(page):
         if m.start() < skip_until:
@@ -155,7 +159,11 @@ def extract(path, competition):
             # round or final sets the round; any other level-2 heading ends the previous round.
             level, h = int(m.group(1)), text(m.group(2))
             hl = h.lower()
-            if hl.startswith(("references", "notes", "see also", "external links", "bracket", "qualifying")):
+            in_calendar = hl.startswith(("calendar", "schedule", "dates"))
+            last_date = ""
+            if in_calendar:
+                rnd, sub = "", ""
+            elif hl.startswith(("references", "notes", "see also", "external links", "bracket", "qualifying")):
                 rnd, sub = "", ""
             elif re.search(r"round|final", hl):
                 rnd = round_name(re.sub(r"\s*replays?$", "", h, flags=re.I))
@@ -170,16 +178,34 @@ def extract(path, competition):
         else:
             cells = [text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", m.group(3) or "", re.S)]
             row_date = next((iso_date(c) for c in cells if iso_date(c)), "")
+            if in_calendar:
+                if cells and row_date and re.search(r"round|final", cells[0], re.I):
+                    calendar.setdefault(round_name(cells[0]), row_date)
+                continue
             if row_date:
                 last_date = row_date
             tie = table_tie(cells)
             if tie and not tie["date"]:
                 tie["date"] = row_date or last_date
+                if not tie["date"] and calendar.get(rnd):
+                    tie["date"], tie["note"] = calendar[rnd], "date of the round; exact date not in source"
             if tie and any("replay" in c.lower() for c in cells[:2]):
                 tie["replay"] = True
+        if not tie and prev_ours and m.group(3):
+            # A shoot-out is often given on its own row under the tie it settled.
+            pens = re.search(r"([A-Z][\w .&'-]+?) won (\d+)\s*[–-]\s*(\d+) on penalties", " ".join(cells))
+            if pens:
+                won = "won" if is_club(pens.group(1)) else "lost"
+                last = out[-1]
+                hi, lo = sorted((int(pens.group(2)), int(pens.group(3))), reverse=True)
+                score = f"{hi}–{lo}" if won == "won" else f"{lo}–{hi}"
+                last["extra"] = "; ".join(x for x in (last["extra"], f"{won} {score} on penalties") if x)
+            prev_ours = False
+            continue
         if not tie or not rnd:
             continue
         home, away = tie["home"], tie["away"]
+        prev_ours = is_club(home) or is_club(away)
         if not (is_club(home) or is_club(away)):
             continue
         sm = SCORE.match(tie["score"])
@@ -201,7 +227,7 @@ def extract(path, competition):
             "opponent_now": "",
             "goals_for": hg if at_home else ag,
             "goals_against": ag if at_home else hg,
-            "extra": rest,
+            "extra": "; ".join(x for x in (rest, tie.get("note", "")) if x),
             "attendance": tie["attendance"],
             "source": "Wikipedia: " + os.path.basename(path)[:-5].replace("_", " "),
         })
