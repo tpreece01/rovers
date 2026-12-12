@@ -12,6 +12,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/**/img/**/*.{svg,jpg,png,gif}");
   eleventyConfig.addPassthroughCopy("src/**/fonts/*.{woff2,txt}");
   eleventyConfig.addPassthroughCopy("src/**/js/*.js");
+  // The custom domain for GitHub Pages.
+  eleventyConfig.addPassthroughCopy("CNAME");
 
   // --- Filters for writing dates and results in period style ---
 

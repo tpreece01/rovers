@@ -36,6 +36,12 @@ npm start
 `npm start` serves the site locally with live reload. `npm run check` checks the results
 database against the season-by-season League tables (see `data/README.md`).
 
+### Deployment
+
+`.github/workflows/static.yml` builds the site with Eleventy and publishes `_site/` to GitHub
+Pages on every push to `main`, at the custom domain in `CNAME`. The 1900 pages used to sit at
+the root of the site; their old addresses (`players.html` and so on) now forward to `/1900/`.
+
 ## Layout
 
 | Path | Contents |
