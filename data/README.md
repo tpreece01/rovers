@@ -10,9 +10,10 @@ files. The site's pages read these files when they are built (see `src/_data/res
 | `matches/league.csv` | Every Football League match, 1888–89 onwards (the Premier League included) |
 | `matches/fa-cup.csv` | Every FA Cup tie, 1879–80 onwards |
 | `matches/league-cup.csv` | Every League Cup tie, 1960–61 onwards |
-| `matches/other-cups.csv` | Play-offs, Charity Shields, European ties, Full Members' Cup, Anglo-Scottish Cup |
+| `matches/other-cups.csv` | Play-offs, Charity Shields, European ties, Full Members' Cup, Anglo-Scottish Cup, the 1940 War Cup final |
 | `matches/lancashire-cup.csv` | Lancashire Senior Cup **finals only** (earlier rounds are not online) |
 | `seasons.csv` | The club's row in the final League table each season, with the furthest round reached in each cup |
+| `tables/` | Whole League tables worked out from the match data, for the anniversary pages (see below) |
 
 ## Columns of the match files
 
@@ -39,7 +40,7 @@ files. The site's pages read these files when they are built (see `src/_data/res
 | League Cup, 1960–61 onwards | 190 | **Complete**. 23 ties have no date in the source. | Wikipedia, one article per season |
 | Europe, 1994–95 to 2007–08 | 30 | **Complete**, with crowds. Most have no date. | Wikipedia: *Blackburn Rovers F.C. in European football*, with dates from the per-season articles where they give them |
 | Anglo-Scottish Cup, 1975–81 | 22 | **Complete**, mostly undated | The same article |
-| Play-offs, Charity Shields, Full Members' Cup | 25 | Complete for the seasons the club took part | Wikipedia, one article per competition season |
+| Play-offs, Charity Shields, Full Members' Cup, War Cup final | 27 | Complete for the seasons the club took part (the 1940 War Cup final only; the earlier wartime rounds are not included) | Wikipedia, one article per competition season |
 | Lancashire Senior Cup | 43 | **Finals only**, without dates | Wikipedia's list of finals |
 | Wartime, 1915–19 and 1939–46 | — | **Season totals only** (in `seasons.csv`): no individual matches | englishfootballleaguetables.co.uk |
 | 1939–40 | — | The three League matches played before war stopped the season are not in the data | — |
@@ -82,3 +83,20 @@ skips any page already in the cache; a full download takes about an hour.
 `npm run check` (or `python3 scripts/check_data.py`) compares every season's League matches
 with its final League table (games, wins, draws, defeats, goals) and the last round of each cup
 run with the round the table says the club reached, and lists every disagreement.
+
+## League tables on a given day
+
+The anniversary editions show the League table as it stood on the anniversary, and last
+season's final table. `scripts/extract_tables.py` works these out from every match in the
+division (not just Rovers'), using the downloaded englishfootballleaguetables.co.uk pages:
+
+```bash
+python3 -I scripts/extract_tables.py CACHE/eflt 1925-26:1925-11-05 1924-25:final
+```
+
+It writes `tables/SEASON_DATE.csv` (or `SEASON_final.csv`) with columns `position, club, played,
+won, drawn, lost, goals_for, goals_against, goal_average, points`, ranked on two points for a win
+and goal average. For a date it also writes `tables/SEASON_DATE_results.csv`: every result in the
+division on the last day of matches before that date. Final tables are checked against the
+club's row in `seasons.csv`.
+

@@ -10,6 +10,8 @@ export default function (eleventyConfig) {
   // Each era keeps its own stylesheet and images beside its pages.
   eleventyConfig.addPassthroughCopy("src/**/css/*.css");
   eleventyConfig.addPassthroughCopy("src/**/img/**/*.{svg,jpg,png,gif}");
+  eleventyConfig.addPassthroughCopy("src/**/fonts/*.{woff2,txt}");
+  eleventyConfig.addPassthroughCopy("src/**/js/*.js");
 
   // --- Filters for writing dates and results in period style ---
 
